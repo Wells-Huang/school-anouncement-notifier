@@ -1,12 +1,12 @@
 {
-  "runId": "ab3f084f-167b-4481-be1e-1d4650c1f9e6",
+  "runId": "7f730456-ca1c-411b-a66d-8db1c3b53eb7",
   "execution": {
-    "startedAtUtc": "2026-11-29T06:51:55.805Z",
-    "completedAtUtc": "2026-11-29T06:52:51.222Z",
-    "executedAtTaipei": "2026/11/29 14:51:55",
+    "startedAtUtc": "2026-11-30T07:35:36.259Z",
+    "completedAtUtc": "2026-11-30T07:36:30.045Z",
+    "executedAtTaipei": "2026/11/30 15:35:36",
     "timezone": "Asia/Taipei",
-    "windowStartUtc": "2026-11-28T06:51:55.805Z",
-    "windowEndUtc": "2026-11-29T06:51:55.805Z"
+    "windowStartUtc": "2026-11-29T07:35:36.259Z",
+    "windowEndUtc": "2026-11-30T07:35:36.259Z"
   },
   "source": {
     "pageUrl": "https://www.gtes.tp.edu.tw/nss/p/index"
@@ -64,7 +64,7 @@
     "success": true,
     "sourceUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=sNYL9UH2305&vector=private&static=false",
     "itemCount": 100,
-    "lastBuildDate": "Sun, 29 Nov 2026 06:52:05 GMT"
+    "lastBuildDate": "Mon, 30 Nov 2026 07:35:44 GMT"
   },
   "email": {
     "attempted": false,
@@ -78,7 +78,7 @@
     "readError": "",
     "recordsBeforeImport": 313,
     "recordsAfterImport": 313,
-    "historicalLogsRead": 109,
+    "historicalLogsRead": 110,
     "historicalSuccessfulLogs": 74,
     "historicalVersionsImported": 0,
     "historicalVersionsRefreshed": 0,
@@ -94,7 +94,7 @@
   "noEmailReason": "公告頁讀取失敗／無法完整判斷；僅記錄 log，不寄送掃描狀態信",
   "failureReason": "公告表格未在等待時間內載入",
   "logFiles": {
-    "archivePath": "/home/runner/work/school-anouncement-notifier/school-anouncement-notifier/logs/2026-11-29/scan-2026-11-29-145155-ab3f084f-167b-4481-be1e-1d4650c1f9e6.json",
+    "archivePath": "/home/runner/work/school-anouncement-notifier/school-anouncement-notifier/logs/2026-11-30/scan-2026-11-30-153536-7f730456-ca1c-411b-a66d-8db1c3b53eb7.json",
     "latestPath": "/home/runner/work/school-anouncement-notifier/school-anouncement-notifier/logs/latest.json"
   }
 }
