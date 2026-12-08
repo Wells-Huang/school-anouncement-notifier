@@ -1,12 +1,12 @@
 {
-  "runId": "5d460e40-d09e-41a6-9b6e-abb56546230e",
+  "runId": "0b35d2fc-0b8d-43e1-b3af-a9dd2e0b8b26",
   "execution": {
-    "startedAtUtc": "2026-12-07T07:30:37.503Z",
-    "completedAtUtc": "2026-12-07T07:31:29.215Z",
-    "executedAtTaipei": "2026/12/07 15:30:37",
+    "startedAtUtc": "2026-12-08T10:36:32.242Z",
+    "completedAtUtc": "2026-12-08T10:37:27.060Z",
+    "executedAtTaipei": "2026/12/08 18:36:32",
     "timezone": "Asia/Taipei",
-    "windowStartUtc": "2026-12-06T07:30:37.503Z",
-    "windowEndUtc": "2026-12-07T07:30:37.503Z"
+    "windowStartUtc": "2026-12-07T10:36:32.242Z",
+    "windowEndUtc": "2026-12-08T10:36:32.242Z"
   },
   "source": {
     "pageUrl": "https://www.gtes.tp.edu.tw/nss/p/index"
@@ -21,7 +21,7 @@
     "announcementListSuccess": false,
     "responseStatus": 200,
     "jsShellDetected": false,
-    "jsShellSummary": "移至主要內容區 ::: 登入 網站導覽 首頁 Language 小 中 大 關於古亭 校園網頁 行政E化服務 教職員服務 家長資訊專區 資安管理 上一張 下一張 第 5 張,共 5 張:雙語學校祝賀 ::: 首頁 輸入標題、關鍵字後按下Enter查詢 發布單位: 全部 RSS訂閱 榮譽榜校務公告獎補助資訊公文公告活動/競賽研習進修人事服務音樂班聯招教師甄選 標題 單位 日期 賀!恭喜 六年六班蘇容嫺 參加 115年普特融合競技疊杯錦標賽 榮獲多項佳績! 學務處訓育組長 2026/12/01 賀!恭喜 五年四班李易宸 參加 2026臺灣繪果季國產水果趣味繪畫比賽 榮獲高年級組佳作佳績! 學務處…",
+    "jsShellSummary": "移至主要內容區 ::: 登入 網站導覽 首頁 Language 小 中 大 關於古亭 校園網頁 行政E化服務 教職員服務 家長資訊專區 資安管理 上一張 下一張 第 2 張,共 4 張:優質學校橫幅.png ::: 首頁 輸入標題、關鍵字後按下Enter查詢 發布單位: 全部 RSS訂閱 榮譽榜校務公告獎補助資訊公文公告活動/競賽研習進修人事服務音樂班聯招教師甄選 標題 單位 日期 賀!115年度「Cool English 字彙王比賽」得獎名單! 教務處教學組長 2026/12/08 賀!恭喜 六年六班蘇容嫺 參加 115年普特融合競技疊杯錦標賽 榮獲多項佳績! 學務處訓育組長 2026/1…",
     "rssUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=sNYL9UH2305&vector=private&static=false",
     "rssSuccess": true,
     "rssItemCount": 100,
@@ -64,7 +64,7 @@
     "success": true,
     "sourceUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=sNYL9UH2305&vector=private&static=false",
     "itemCount": 100,
-    "lastBuildDate": "Mon, 07 Dec 2026 07:30:43 GMT"
+    "lastBuildDate": "Tue, 08 Dec 2026 10:36:41 GMT"
   },
   "email": {
     "attempted": false,
@@ -78,7 +78,7 @@
     "readError": "",
     "recordsBeforeImport": 313,
     "recordsAfterImport": 313,
-    "historicalLogsRead": 116,
+    "historicalLogsRead": 117,
     "historicalSuccessfulLogs": 74,
     "historicalVersionsImported": 0,
     "historicalVersionsRefreshed": 0,
@@ -94,7 +94,7 @@
   "noEmailReason": "公告頁讀取失敗／無法完整判斷；僅記錄 log，不寄送掃描狀態信",
   "failureReason": "公告表格未在等待時間內載入",
   "logFiles": {
-    "archivePath": "/home/runner/work/school-anouncement-notifier/school-anouncement-notifier/logs/2026-12-07/scan-2026-12-07-153037-5d460e40-d09e-41a6-9b6e-abb56546230e.json",
+    "archivePath": "/home/runner/work/school-anouncement-notifier/school-anouncement-notifier/logs/2026-12-08/scan-2026-12-08-183632-0b35d2fc-0b8d-43e1-b3af-a9dd2e0b8b26.json",
     "latestPath": "/home/runner/work/school-anouncement-notifier/school-anouncement-notifier/logs/latest.json"
   }
 }
