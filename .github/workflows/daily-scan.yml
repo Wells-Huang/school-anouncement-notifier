@@ -2,9 +2,35 @@ name: 古亭國小公告每日掃描
 
 on:
   schedule:
-    # GitHub Actions uses UTC. 00:00 UTC is 08:00 Asia/Taipei.
-    - cron: "0 0 * * *"
+    # GitHub Actions uses UTC. Avoid top-of-hour congestion:
+    # 00:17 UTC is 08:17 Asia/Taipei (primary daily scan).
+    - cron: "17 0 * * *"
+    # 04:37 UTC is 12:37 Asia/Taipei (conditional backup scan if today has no healthy run).
+    - cron: "37 4 * * *"
   workflow_dispatch:
+    inputs:
+      scan_mode:
+        description: "掃描模式（rss：9 分類純 RSS，快且免疫改版；rendered：Playwright 網頁掃描）"
+        type: choice
+        options:
+          - rss
+          - rendered
+        default: rss
+      lookback_hours:
+        description: "自訂回溯小時數（留空則依預設 24 小時與中斷自動補掃；例如輸入 384 可補掃 16 天）"
+        required: false
+        default: ""
+      detail_scan_mode:
+        description: "詳細頁讀取模式（僅 rendered 模式適用）"
+        type: choice
+        options:
+          - recent
+          - all
+        default: recent
+      dry_run:
+        description: "乾跑模式（僅掃描與記錄日誌，不寄信、不寫入狀態）"
+        type: boolean
+        default: false
 
 concurrency:
   group: school-announcement-daily-scan
@@ -12,11 +38,12 @@ concurrency:
 
 permissions:
   contents: write
+  issues: write
 
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 25
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -24,28 +51,86 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 24.22.1
           cache: npm
 
+      - name: Decide whether to run scan
+        id: guard
+        env:
+          GITHUB_EVENT_NAME: ${{ github.event_name }}
+          GITHUB_SCHEDULE: ${{ github.event.schedule }}
+          BACKUP_CRON: "37 4 * * *"
+        run: node scripts/check-backup-schedule.js
+
       - name: Install dependencies
+        if: steps.guard.outputs.should_run == 'true'
         run: npm ci
 
-      - name: Install Chromium for rendered-page scanning
+      - name: Install Chromium (only when rendered mode is explicitly requested)
+        if: steps.guard.outputs.should_run == 'true' && github.event.inputs.scan_mode == 'rendered'
         run: npx playwright install --with-deps chromium
 
-      - name: Scan announcements and send only relevant summaries
+      - name: Scan announcements (primary 9-category RSS or requested mode)
+        if: steps.guard.outputs.should_run == 'true'
         env:
+          SCAN_MODE: ${{ github.event.inputs.scan_mode || 'rss' }}
           GMAIL_USERNAME: ${{ secrets.GMAIL_USERNAME }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           GMAIL_TO: ${{ secrets.GMAIL_TO }}
           SCHOOL_ANNOUNCEMENT_URL: https://www.gtes.tp.edu.tw/nss/p/index
-          LOOKBACK_HOURS: 24
-          # Only recent candidates need detail-page reads for the daily 24-hour scan.
+          LOOKBACK_HOURS: ${{ github.event.inputs.lookback_hours || '24' }}
+          MAX_CATCHUP_HOURS: "168"
+          CONTENT_WATCH_DAYS: "30"
+          DETAIL_SCAN_MODE: ${{ github.event.inputs.detail_scan_mode || 'recent' }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
+          ENABLE_RSS_FALLBACK: "true"
+          ENABLE_ALERT_EMAIL: "true"
+          # Defer failing the workflow until logs, state, fallback, and Issue alerts are handled.
+          FAIL_ON_UNHEALTHY: "false"
+        run: node src/main.js
+
+      - name: Check whether Playwright fallback is needed
+        id: fallback
+        if: steps.guard.outputs.should_run == 'true' && (github.event.inputs.scan_mode == '' || github.event.inputs.scan_mode == 'rss')
+        shell: bash
+        run: |
+          node -e '
+            const fs = require("node:fs");
+            const out = process.env.GITHUB_OUTPUT;
+            let need = false;
+            if (fs.existsSync("logs/latest.json")) {
+              const log = JSON.parse(fs.readFileSync("logs/latest.json", "utf8"));
+              const codes = (log?.health?.issues || []).map((i) => i.code);
+              need = !log?.health?.healthy && codes.some((c) => ["rss_all_failed", "partial_scan", "zero_notices_anomaly"].includes(c));
+            }
+            console.log("need_playwright_fallback=" + need);
+            if (out) fs.appendFileSync(out, "need_playwright_fallback=" + (need ? "true" : "false") + "\n");
+          '
+
+      - name: Install Chromium for automatic Playwright recovery
+        if: steps.guard.outputs.should_run == 'true' && steps.fallback.outputs.need_playwright_fallback == 'true'
+        run: npx playwright install --with-deps chromium
+
+      - name: Automatic Playwright recovery scan
+        if: steps.guard.outputs.should_run == 'true' && steps.fallback.outputs.need_playwright_fallback == 'true'
+        env:
+          SCAN_MODE: rendered
+          GMAIL_USERNAME: ${{ secrets.GMAIL_USERNAME }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          GMAIL_TO: ${{ secrets.GMAIL_TO }}
+          SCHOOL_ANNOUNCEMENT_URL: https://www.gtes.tp.edu.tw/nss/p/index
+          LOOKBACK_HOURS: ${{ github.event.inputs.lookback_hours || '24' }}
+          MAX_CATCHUP_HOURS: "168"
+          CONTENT_WATCH_DAYS: "30"
           DETAIL_SCAN_MODE: recent
+          DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
+          ENABLE_RSS_FALLBACK: "false"
+          ENABLE_ALERT_EMAIL: "true"
+          FAIL_ON_UNHEALTHY: "false"
         run: node src/main.js
 
       - name: Upload scan logs as workflow artifact
-        if: always()
+        if: always() && steps.guard.outputs.should_run == 'true'
         uses: actions/upload-artifact@v4
         with:
           name: school-announcement-scan-${{ github.run_id }}
@@ -56,12 +141,14 @@ jobs:
           retention-days: 90
 
       - name: Commit durable scan log
-        if: always()
+        if: always() && steps.guard.outputs.should_run == 'true'
         shell: bash
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add logs
+          if [ -d logs ]; then
+            git add logs
+          fi
           if [ -d state ]; then
             git add state
           fi
@@ -70,4 +157,97 @@ jobs:
             exit 0
           fi
           git commit -m "chore: record announcement scan"
-          git push
+          for attempt in 1 2 3; do
+            if git push; then
+              exit 0
+            fi
+            echo "git push failed on attempt ${attempt}; rebasing and retrying..."
+            git pull --rebase --autostash origin "${GITHUB_REF_NAME:-main}" || true
+            sleep $((attempt * 2))
+          done
+          exit 1
+
+      - name: Sync GitHub Issue alert (secondary alert channel)
+        if: always() && steps.guard.outputs.should_run == 'true' && github.event.inputs.dry_run != 'true'
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require("node:fs");
+            const latestPath = "logs/latest.json";
+            if (!fs.existsSync(latestPath)) return;
+            const log = JSON.parse(fs.readFileSync(latestPath, "utf8"));
+            const health = log?.health;
+            if (!health) return;
+
+            const issueTitle = "[監控告警] 古亭國小公告掃描異常";
+            const runUrl = `${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}`;
+            const { data: openIssues } = await github.rest.issues.listForRepo({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              state: "open",
+              per_page: 50,
+            });
+            const existing = openIssues.find((issue) => issue.title === issueTitle && !issue.pull_request);
+
+            if (!health.healthy) {
+              const issueLines = (health.issues || []).map((item) => `- \`${item.code}\`: ${item.message}`).join("\n");
+              const body = [
+                "### 古亭國小公告每日掃描偵測到異常",
+                "",
+                `- 執行時間（台北）：${log.execution?.executedAtTaipei || ""}`,
+                `- 掃描模式：\`${log.scanMode || "rss"}\`｜掃描狀態：\`${log.status}\``,
+                `- 連續異常次數：${health.consecutiveFailures || 1}`,
+                `- 首次異常時間（UTC）：${health.firstFailureAt || log.execution?.completedAtUtc || ""}`,
+                `- 分類成功：${log.categories?.successful?.length || 0}/${log.categories?.requested?.length || 0}｜掃描筆數：${log.counts?.scanned || 0}`,
+                `- 告警信寄送：${log.alert?.sent ? "已寄出" : `未寄出（${log.alert?.reason || "無"}）`}`,
+                `- Workflow Run：${runUrl}`,
+                "",
+                "#### 異常明細",
+                issueLines || `- ${health.summary}`,
+              ].join("\n");
+
+              if (!existing) {
+                await github.rest.issues.create({
+                  owner: context.repo.owner,
+                  repo: context.repo.repo,
+                  title: issueTitle,
+                  body,
+                });
+              } else {
+                const count = health.consecutiveFailures || 1;
+                if (count <= 3 || count % 3 === 0 || log.alert?.sent) {
+                  await github.rest.issues.createComment({
+                    owner: context.repo.owner,
+                    repo: context.repo.repo,
+                    issue_number: existing.number,
+                    body,
+                  });
+                }
+              }
+            } else if (existing) {
+              const recoveryBody = [
+                "### 古亭國小公告掃描已恢復正常",
+                "",
+                `- 恢復時間（台北）：${log.execution?.executedAtTaipei || ""}`,
+                `- 掃描模式：\`${log.scanMode || "rss"}\`｜掃描狀態：\`${log.status}\``,
+                `- 掃描總數：${log.counts?.scanned || 0} 筆｜新通知：${log.counts?.newRelevant || 0} 則`,
+                `- 回溯視窗：${log.recovery?.effectiveLookbackHours || 24} 小時${log.recovery?.catchupApplied ? "（已自動擴大補掃）" : ""}`,
+                `- Workflow Run：${runUrl}`,
+              ].join("\n");
+              await github.rest.issues.createComment({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                issue_number: existing.number,
+                body: recoveryBody,
+              });
+              await github.rest.issues.update({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                issue_number: existing.number,
+                state: "closed",
+              });
+            }
+
+      - name: Fail workflow when scan is unhealthy
+        if: steps.guard.outputs.should_run == 'true'
+        run: node scripts/check-run-health.js

@@ -211,6 +211,10 @@ function findDeadline(dates, text, now) {
 }
 
 export function getRecentState(notice, now = new Date(), hours = 24) {
+  if (notice.contentUpdated) {
+    return { recent: true, precision: "content-hash", source: "RSS content update" };
+  }
+
   if (notice.rss?.pubDate && isExactWithinRecentWindow(notice.rss.pubDate, now, hours)) {
     return { recent: true, precision: "timestamp", source: "RSS pubDate" };
   }
@@ -315,7 +319,9 @@ export function classifyNotice(notice, now = new Date()) {
     updatedDate: notice.detail?.lastUpdatedDate || notice.listDate || "",
     category: notice.category,
     unit: notice.unit || notice.detail?.unit || "",
-    reason,
+    reason: notice.contentUpdated
+      ? `【內容已更新】${reason}`
+      : reason,
     action,
     deadline: deadline?.display || "無明確截止日期",
     importantDates: dates.map((date) => ({ date: date.display, context: date.context })),
@@ -326,6 +332,9 @@ export function classifyNotice(notice, now = new Date()) {
     expired,
     detailRead: Boolean(notice.detail?.read),
     datePrecision: notice.recent?.precision || "date-only",
+    contentHash: notice.contentHash || "",
+    contentUpdated: Boolean(notice.contentUpdated),
+    attachments: notice.attachments || notice.detail?.attachments || [],
   };
 }
 

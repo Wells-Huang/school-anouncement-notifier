@@ -1,29 +1,46 @@
-import { chromium } from "playwright";
-import { mkdir, writeFile } from "node:fs/promises";
+import { appendFile, mkdir, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import { randomUUID } from "node:crypto";
 import { pathToFileURL } from "node:url";
 import { buildReport } from "./classify.js";
 import { loadConfig } from "./config.js";
-import { buildEmail, sendSummaryEmail } from "./email.js";
+import {
+  buildAlertEmail,
+  buildEmail,
+  buildRecoveryEmail,
+  sendAlertEmail,
+  sendSummaryEmail,
+} from "./email.js";
+import {
+  computeEffectiveLookbackHours,
+  evaluateRunHealth,
+  loadHealthState,
+  planHealthTransition,
+  recordAlertOutcome,
+  saveHealthState,
+} from "./health.js";
+import { scanCategoryRssFeeds } from "./rss.js";
 import { scanRenderedAnnouncements } from "./scrape.js";
 import {
+  applyContentUpdateDetection,
+  canonicalizeAnnouncementUrl,
   loadSentState,
   markSuccessfullySent,
   partitionAnnouncementsBySentState,
+  recordObservedContentHashes,
   saveSentState,
 } from "./sent-state.js";
-import { formatTaipeiDateTime, taipeiDateKey, toTaipeiIso } from "./time.js";
+import { formatTaipeiDateTime, taipeiDateKey } from "./time.js";
 
 function logFileStamp(date = new Date()) {
   return `${taipeiDateKey(date)}-${formatTaipeiDateTime(date).slice(11).replaceAll(":", "")}`;
 }
 
-async function writeRunLogs(log, now) {
-  const directory = join(process.cwd(), "logs", taipeiDateKey(now));
+async function writeRunLogs(log, now, cwd = process.cwd()) {
+  const directory = join(cwd, "logs", taipeiDateKey(now));
   await mkdir(directory, { recursive: true });
   const archivePath = join(directory, `scan-${logFileStamp(now)}-${log.runId}.json`);
-  const latestPath = join(process.cwd(), "logs", "latest.json");
+  const latestPath = join(cwd, "logs", "latest.json");
   const data = `${JSON.stringify({
     ...log,
     logFiles: { archivePath, latestPath },
@@ -33,31 +50,79 @@ async function writeRunLogs(log, now) {
   return { archivePath, latestPath };
 }
 
+function githubRunUrl(env = process.env) {
+  if (env.GITHUB_SERVER_URL && env.GITHUB_REPOSITORY && env.GITHUB_RUN_ID) {
+    return `${env.GITHUB_SERVER_URL}/${env.GITHUB_REPOSITORY}/actions/runs/${env.GITHUB_RUN_ID}`;
+  }
+  return "";
+}
+
+async function writeStepSummary(log, env = process.env) {
+  const summaryPath = env.GITHUB_STEP_SUMMARY;
+  if (!summaryPath) return;
+
+  const badge = log.health?.healthy ? "✅ 正常" : log.health?.degraded ? "⚠️ 降級備援" : "❌ 異常";
+  const lines = [
+    `## 古亭國小公告掃描結果：${badge}`,
+    "",
+    "| 項目 | 數值 |",
+    "| --- | --- |",
+    `| 執行時間（台北） | ${log.execution?.executedAtTaipei || ""} |`,
+    `| 掃描模式 | \`${log.scanMode || "rss"}\`（\`${log.page?.layoutMode || "未知"}\`） |`,
+    `| 狀態 | \`${log.status}\` |`,
+    `| 回溯視窗 | ${log.recovery?.effectiveLookbackHours || 24} 小時${log.recovery?.catchupApplied ? "（自動擴大補掃）" : ""} |`,
+    `| 分類成功 | ${log.categories?.successful?.length || 0}/${log.categories?.requested?.length || 0} |`,
+    `| 掃描總數 / 近期 / 內容更新 / 相關 / 新通知 | ${log.counts?.scanned || 0} / ${log.counts?.recent24h || 0} / ${log.counts?.contentUpdated || 0} / ${log.counts?.relevant || 0} / ${log.counts?.newRelevant || 0} |`,
+    `| 摘要信 | ${log.email?.sent ? "已寄出" : `未寄出（${log.email?.reason || "無"}）`} |`,
+    `| 告警／恢復通知 | ${log.alert?.sent ? `${log.alert.action} 已寄出` : `${log.alert?.action || "none"}（${log.alert?.reason || "無"}）`} |`,
+    `| 連續異常次數 | ${log.health?.consecutiveFailures || 0} |`,
+  ];
+
+  if (log.health?.issues?.length) {
+    lines.push("", "### 異常明細");
+    for (const issue of log.health.issues) {
+      lines.push(`- \`${issue.code}\`: ${issue.message}`);
+    }
+  }
+  lines.push("");
+
+  await appendFile(summaryPath, `${lines.join("\n")}\n`, "utf8").catch(() => {});
+}
+
 function noEmail(reason) {
   return { attempted: false, sent: false, reason };
 }
 
-function buildFailureLog({ runId, startedAt, now, config, error }) {
+function buildFailureLog({ runId, startedAt, now, config, recovery, error }) {
+  const message = error instanceof Error ? error.message : String(error);
   return {
     runId,
+    scanMode: config.scanMode,
     execution: {
       startedAtUtc: startedAt.toISOString(),
       completedAtUtc: now.toISOString(),
       executedAtTaipei: formatTaipeiDateTime(now),
       timezone: config.timezone,
+      windowStartUtc: new Date(
+        now.getTime() - (recovery?.effectiveLookbackHours || config.lookbackHours) * 60 * 60 * 1000,
+      ).toISOString(),
+      windowEndUtc: now.toISOString(),
     },
     source: { pageUrl: config.pageUrl },
-    methods: ["rendered page", "RSS", "搜尋引擎備援"],
+    methods: config.scanMode === "rss" ? ["RSS (9 categories)"] : ["rendered page", "RSS", "搜尋引擎備援"],
     page: {
       opened: false,
       renderedPageSuccess: false,
       announcementListSuccess: false,
-      failureReason: error instanceof Error ? error.message : String(error),
+      rssSuccess: false,
+      rssAnySuccess: false,
+      failureReason: message,
     },
     categories: { requested: [], successful: [], failed: [] },
     counts: {
       scanned: 0,
       recent24h: 0,
+      contentUpdated: 0,
       relevant: 0,
       newRelevant: 0,
       alreadySent: 0,
@@ -78,13 +143,23 @@ function buildFailureLog({ runId, startedAt, now, config, error }) {
       saved: false,
       reason: "掃描流程失敗，未變更已寄送狀態",
     },
-    email: noEmail("公告頁讀取失敗／無法判斷；僅記錄 log，不寄送掃描狀態信"),
+    recovery,
+    email: noEmail("公告讀取失敗／無法判斷；未寄送摘要信"),
     status: "read_failure",
-    failureReason: `公告頁讀取失敗／無法判斷：${error instanceof Error ? error.message : String(error)}`,
+    noEmailReason: "公告讀取失敗／無法判斷；未寄送摘要信",
+    failureReason: `公告讀取失敗／無法判斷：${message}`,
   };
 }
 
-export async function run({ now = new Date(), env = process.env } = {}) {
+export async function run({
+  now = new Date(),
+  env = process.env,
+  cwd = process.cwd(),
+  scanImpl = null,
+  fetchImpl = fetch,
+  sendSummaryEmailImpl = sendSummaryEmail,
+  sendAlertEmailImpl = sendAlertEmail,
+} = {}) {
   const config = loadConfig(env);
   const runId = randomUUID();
   const startedAt = new Date();
@@ -93,20 +168,61 @@ export async function run({ now = new Date(), env = process.env } = {}) {
   let report;
   let email = null;
   let log;
-  const sentStatePath = join(process.cwd(), "state", "sent-announcements.json");
-  const logsDirectory = join(process.cwd(), "logs");
+  let emailDeliveryRequired = false;
+  let rssFallbackUsed = false;
+
+  const sentStatePath = join(cwd, "state", "sent-announcements.json");
+  const healthStatePath = join(cwd, "state", "health-state.json");
+  const logsDirectory = join(cwd, "logs");
+
+  const healthStateLoad = await loadHealthState({ statePath: healthStatePath, logsDirectory });
+  const recovery = computeEffectiveLookbackHours({
+    baseLookbackHours: config.lookbackHours,
+    maxCatchupHours: config.maxCatchupHours,
+    lastSuccessfulScanAt: healthStateLoad.state.lastSuccessfulScanAt,
+    now,
+  });
+  const effectiveConfig = {
+    ...config,
+    lookbackHours: recovery.effectiveLookbackHours,
+  };
 
   try {
     const sentStateLoad = await loadSentState({ statePath: sentStatePath, logsDirectory });
-    browser = await chromium.launch({ headless: true });
-    const context = await browser.newContext({
-      locale: "zh-TW",
-      timezoneId: config.timezone,
-      userAgent: "school-anouncement-notifier/1.0 (+GitHub Actions)",
+
+    if (scanImpl) {
+      scanResult = await scanImpl({ config: effectiveConfig, now });
+    } else if (effectiveConfig.scanMode === "rss") {
+      scanResult = await scanCategoryRssFeeds({
+        feeds: effectiveConfig.categoryFeeds,
+        config: effectiveConfig,
+        fetchImpl,
+      });
+    } else {
+      const { chromium } = await import("playwright");
+      browser = await chromium.launch({ headless: true });
+      const context = await browser.newContext({
+        locale: "zh-TW",
+        timezoneId: effectiveConfig.timezone,
+        userAgent: "school-anouncement-notifier/1.0 (+GitHub Actions)",
+      });
+      const page = await context.newPage();
+      scanResult = await scanRenderedAnnouncements({ page, config: effectiveConfig, now });
+    }
+
+    rssFallbackUsed = Boolean(
+      effectiveConfig.scanMode !== "rss" &&
+        scanResult.rssFallbackEligible &&
+        scanResult.rssFallbackNotices?.length,
+    );
+    const rawNotices = rssFallbackUsed ? scanResult.rssFallbackNotices : scanResult.notices;
+    const contentCheck = applyContentUpdateDetection(rawNotices, sentStateLoad.state, {
+      now,
+      watchDays: effectiveConfig.contentWatchDays,
     });
-    const page = await context.newPage();
-    scanResult = await scanRenderedAnnouncements({ page, config, now });
-    report = buildReport(scanResult.notices, now, config.lookbackHours);
+    const noticesForReport = contentCheck.notices;
+
+    report = buildReport(noticesForReport, now, effectiveConfig.lookbackHours);
     const delivery = partitionAnnouncementsBySentState(report.relevant, sentStateLoad.state);
     const deliveryReport = {
       ...report,
@@ -117,24 +233,58 @@ export async function run({ now = new Date(), env = process.env } = {}) {
       },
     };
 
-    if (scanResult.allReadMethodsFailed || !scanResult.page.renderedPageSuccess || scanResult.partial) {
-      email = noEmail("公告頁讀取失敗／無法完整判斷；僅記錄 log，不寄送掃描狀態信");
+    const readComplete = scanResult.success;
+    const canSendSummary = (readComplete || rssFallbackUsed) && sentStateLoad.safeToSend;
+    emailDeliveryRequired = canSendSummary && delivery.pending.length > 0;
+
+    if (effectiveConfig.dryRun) {
+      email = noEmail("乾跑模式（DRY_RUN=true）：略過寄送摘要信與狀態寫入");
+    } else if (!rssFallbackUsed && (scanResult.allReadMethodsFailed || !scanResult.page.renderedPageSuccess || scanResult.partial)) {
+      email = noEmail("公告讀取失敗／不完整；僅記錄 log，不寄送摘要信");
     } else if (!sentStateLoad.safeToSend && report.relevant.length > 0) {
       email = noEmail("已寄送狀態讀取失敗／無法安全判斷新舊公告；僅記錄 log，不寄送");
-    } else if (delivery.pending.length > 0 && scanResult.success) {
-      const message = buildEmail({ dateKey: taipeiDateKey(now), report: deliveryReport });
-      email = await sendSummaryEmail({ ...message, config, env });
+    } else if (delivery.pending.length > 0 && canSendSummary) {
+      const message = buildEmail({
+        dateKey: taipeiDateKey(now),
+        report: deliveryReport,
+        degradedMode: rssFallbackUsed,
+        lookbackHours: effectiveConfig.lookbackHours,
+        catchupApplied: recovery.catchupApplied,
+      });
+      email = await sendSummaryEmailImpl({ ...message, config: effectiveConfig, env });
     } else if (report.relevant.length > 0 && delivery.pending.length === 0) {
       email = noEmail("符合條件公告皆已成功通知；僅記錄 log，不重複寄送");
     } else if (report.relevant.length === 0) {
-      email = noEmail("今日無相關公告；僅記錄 log，不寄送掃描狀態信");
+      email = noEmail(
+        rssFallbackUsed
+          ? "RSS 降級備援未發現相關新公告；僅記錄 log，不寄送摘要信"
+          : "今日無相關公告；僅記錄 log，不寄送掃描狀態信",
+      );
     }
 
     const sentAt = new Date().toISOString();
     const marked = markSuccessfullySent(sentStateLoad.state, delivery.pending, {
-      emailSent: email?.sent === true,
+      emailSent: !effectiveConfig.dryRun && email?.sent === true,
       sentAt,
     });
+
+    // Record observed content hashes for future edit detection, excluding any
+    // pending notices whose delivery failed so they will be retried next run.
+    const skipHashUrls = new Set();
+    if (emailDeliveryRequired && email?.sent !== true) {
+      for (const item of delivery.pending) {
+        const canonical = canonicalizeAnnouncementUrl(item.originalUrl);
+        if (canonical) skipHashUrls.add(canonical);
+      }
+    }
+    const hashObservation = !effectiveConfig.dryRun && sentStateLoad.safeToSend && (readComplete || rssFallbackUsed)
+      ? recordObservedContentHashes(sentStateLoad.state, noticesForReport, {
+          now,
+          watchDays: effectiveConfig.contentWatchDays,
+          skipUrls: skipHashUrls,
+        })
+      : { updated: 0, pruned: 0, total: Object.keys(sentStateLoad.state.contentHashes || {}).length };
+
     const sentStateStatus = {
       path: "state/sent-announcements.json",
       loadedFromFile: sentStateLoad.loadedFromFile,
@@ -149,18 +299,27 @@ export async function run({ now = new Date(), env = process.env } = {}) {
       historyErrors: sentStateLoad.history.errors,
       markedAfterEmailSuccess: marked.added,
       recordsAfterRun: marked.total,
+      contentHashesUpdated: hashObservation.updated,
+      contentHashesPruned: hashObservation.pruned,
+      contentHashesTotal: hashObservation.total,
       saved: false,
       saveError: "",
     };
-    const shouldSaveState = sentStateLoad.safeToSend && (
-      !sentStateLoad.loadedFromFile || sentStateLoad.dirty || marked.added > 0
+    const shouldSaveState = !effectiveConfig.dryRun && sentStateLoad.safeToSend && (
+      !sentStateLoad.loadedFromFile ||
+      sentStateLoad.dirty ||
+      marked.added > 0 ||
+      hashObservation.updated > 0 ||
+      hashObservation.pruned > 0
     );
     sentStateStatus.saveNeeded = shouldSaveState;
-    sentStateStatus.saveReason = shouldSaveState
-      ? ""
-      : sentStateLoad.safeToSend
-        ? "已寄送狀態無變更"
-        : "狀態不安全，拒絕覆寫";
+    sentStateStatus.saveReason = effectiveConfig.dryRun
+      ? "乾跑模式不寫入已寄送狀態"
+      : shouldSaveState
+        ? ""
+        : sentStateLoad.safeToSend
+          ? "已寄送狀態無變更"
+          : "狀態不安全，拒絕覆寫";
     if (shouldSaveState) {
       try {
         await saveSentState(sentStatePath, sentStateLoad.state);
@@ -172,35 +331,41 @@ export async function run({ now = new Date(), env = process.env } = {}) {
       }
     }
 
-    const status = scanResult.allReadMethodsFailed || !scanResult.page.renderedPageSuccess
-      ? "read_failure"
-      : scanResult.partial
-        ? "partial_scan"
-        : !sentStateLoad.safeToSend && report.relevant.length > 0
-          ? "sent_state_failure"
-          : delivery.pending.length > 0
-            ? "relevant_found"
-            : report.relevant.length > 0
-              ? "already_notified"
-              : "no_related_announcements";
+    const status = rssFallbackUsed
+      ? "degraded_rss_fallback"
+      : scanResult.allReadMethodsFailed || !scanResult.page.renderedPageSuccess
+        ? "read_failure"
+        : scanResult.partial
+          ? "partial_scan"
+          : !sentStateLoad.safeToSend && report.relevant.length > 0
+            ? "sent_state_failure"
+            : !effectiveConfig.dryRun && emailDeliveryRequired && email?.sent !== true
+              ? "email_delivery_failure"
+              : delivery.pending.length > 0
+                ? "relevant_found"
+                : report.relevant.length > 0
+                  ? "already_notified"
+                  : "no_related_announcements";
 
     log = {
       runId,
+      scanMode: effectiveConfig.scanMode,
       execution: {
         startedAtUtc: startedAt.toISOString(),
         completedAtUtc: new Date().toISOString(),
         executedAtTaipei: formatTaipeiDateTime(now),
-        timezone: config.timezone,
-        windowStartUtc: new Date(now.getTime() - config.lookbackHours * 60 * 60 * 1000).toISOString(),
+        timezone: effectiveConfig.timezone,
+        windowStartUtc: new Date(now.getTime() - effectiveConfig.lookbackHours * 60 * 60 * 1000).toISOString(),
         windowEndUtc: now.toISOString(),
       },
-      source: { pageUrl: config.pageUrl },
-      methods: scanResult.methods,
+      source: { pageUrl: effectiveConfig.pageUrl },
+      methods: rssFallbackUsed ? [...new Set([...scanResult.methods, "RSS 降級備援"])] : scanResult.methods,
       page: scanResult.page,
       categories: scanResult.categories,
       counts: {
         scanned: scanResult.counts.scanned,
         recent24h: report.counts.recent24h,
+        contentUpdated: contentCheck.contentUpdatedCount,
         relevant: report.counts.relevant,
         newRelevant: delivery.pending.length,
         alreadySent: delivery.alreadySent.length,
@@ -234,12 +399,20 @@ export async function run({ now = new Date(), env = process.env } = {}) {
       skippedAnnouncements: report.skipped,
       rss: scanResult.rss
         ? {
-            success: true,
+            success: scanResult.rss.success !== false,
             sourceUrl: scanResult.rss.sourceUrl,
-            itemCount: scanResult.rss.items.length,
-            lastBuildDate: scanResult.rss.lastBuildDate,
+            itemCount: scanResult.rss.itemCount ?? scanResult.rss.items?.length ?? 0,
+            feedsRequested: scanResult.rss.feedsRequested,
+            feedsSucceeded: scanResult.rss.feedsSucceeded,
+            feeds: scanResult.rss.feeds,
+            lastBuildDate: scanResult.rss.lastBuildDate || "",
+            fallbackUsed: rssFallbackUsed,
           }
-        : { success: false },
+        : { success: false, fallbackUsed: false },
+      recovery: {
+        ...recovery,
+        rssFallbackUsed,
+      },
       email,
       sentState: sentStateStatus,
       status,
@@ -247,13 +420,127 @@ export async function run({ now = new Date(), env = process.env } = {}) {
       failureReason: scanResult.failureReason || "",
     };
   } catch (error) {
-    log = buildFailureLog({ runId, startedAt, now, config, error });
+    log = buildFailureLog({ runId, startedAt, now, config: effectiveConfig, recovery, error });
   } finally {
     await browser?.close().catch(() => {});
   }
 
-  const paths = await writeRunLogs(log, now);
+  // Evaluate overall run health, update incident state, and send alert/recovery notification.
+  const evaluation = evaluateRunHealth({
+    scanMode: effectiveConfig.scanMode,
+    status: log.status,
+    page: log.page,
+    categories: log.categories,
+    counts: log.counts,
+    sentState: log.sentState,
+    email: log.email,
+    emailDeliveryRequired,
+    rssFallbackUsed,
+    failureReason: log.failureReason,
+    dryRun: effectiveConfig.dryRun,
+  });
+
+  const transition = planHealthTransition({
+    previousState: healthStateLoad.state,
+    evaluation,
+    runId,
+    now,
+    alertCooldownHours: effectiveConfig.alertCooldownHours,
+  });
+
+  const runUrl = githubRunUrl(env);
+  let alertResult = {
+    action: transition.alertDecision.action,
+    attempted: false,
+    sent: false,
+    reason: transition.alertDecision.reason,
+  };
+
+  if (transition.alertDecision.action === "alert" || transition.alertDecision.action === "recovery") {
+    if (effectiveConfig.dryRun) {
+      alertResult = {
+        ...alertResult,
+        reason: `乾跑模式（DRY_RUN=true）：略過寄送 ${transition.alertDecision.action} 通知信`,
+      };
+    } else if (!effectiveConfig.enableAlertEmail) {
+      alertResult = {
+        ...alertResult,
+        reason: "已透過 ENABLE_ALERT_EMAIL=false 停用告警／恢復通知信",
+      };
+    } else {
+      const message = transition.alertDecision.action === "alert"
+        ? buildAlertEmail({
+            dateKey: taipeiDateKey(now),
+            log,
+            health: evaluation,
+            incidentSummary: transition.incidentSummary,
+            runUrl,
+          })
+        : buildRecoveryEmail({
+            dateKey: taipeiDateKey(now),
+            log,
+            incidentSummary: transition.incidentSummary,
+            recovery: log.recovery,
+            runUrl,
+          });
+      const deliveryResult = await sendAlertEmailImpl({
+        ...message,
+        config: effectiveConfig,
+        env,
+      });
+      alertResult = {
+        action: transition.alertDecision.action,
+        triggerReason: transition.alertDecision.reason,
+        ...deliveryResult,
+      };
+    }
+  }
+
+  const finalHealthState = recordAlertOutcome(transition.nextState, {
+    action: transition.alertDecision.action,
+    sent: alertResult.sent === true,
+    now,
+  });
+
+  let healthSaved = false;
+  let healthSaveError = "";
+  if (!effectiveConfig.dryRun) {
+    try {
+      await saveHealthState(healthStatePath, finalHealthState);
+      healthSaved = true;
+    } catch (error) {
+      healthSaveError = error instanceof Error ? error.message : String(error);
+    }
+  }
+
+  log.health = {
+    healthy: evaluation.healthy,
+    degraded: evaluation.degraded,
+    domChangedSuspected: evaluation.domChangedSuspected,
+    failureSignature: evaluation.failureSignature,
+    summary: evaluation.summary,
+    issues: evaluation.issues,
+    warnings: evaluation.warnings,
+    consecutiveFailures: finalHealthState.consecutiveFailures,
+    activeIncident: finalHealthState.activeIncident,
+    firstFailureAt: finalHealthState.firstFailureAt,
+    lastSuccessfulScanAt: finalHealthState.lastSuccessfulScanAt,
+    stateLoadedFromFile: healthStateLoad.loadedFromFile,
+    bootstrappedFromLogs: healthStateLoad.bootstrappedFromLogs,
+    stateReadError: healthStateLoad.readError,
+    stateSaved: healthSaved,
+    stateSaveError: healthSaveError,
+  };
+  log.alert = alertResult;
+
+  const paths = await writeRunLogs(log, now, cwd);
+  await writeStepSummary(log, env);
   console.log(JSON.stringify({ ...log, logFiles: paths }, null, 2));
+
+  if (effectiveConfig.failOnUnhealthy && !evaluation.healthy) {
+    process.exitCode = 1;
+  }
+
   return { log, paths };
 }
 

@@ -1,5 +1,8 @@
+import { createHash } from "node:crypto";
 import { XMLParser } from "fast-xml-parser";
+import { CATEGORY_FEEDS } from "./config.js";
 import { stripHtml, normalizeText } from "./text.js";
+import { formatTaipeiDateTime } from "./time.js";
 
 function valueOf(value) {
   if (value == null) return "";
@@ -10,9 +13,25 @@ function valueOf(value) {
   return "";
 }
 
+function defaultSleep(ms) {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
+function isOpaqueCreatorId(value = "") {
+  return /^[0-9a-f]{24}$/iu.test(String(value).trim());
+}
+
 export function extractGuidFromUrl(url = "") {
   const match = String(url).match(/\/([a-z0-9]{20,40})(?:[/?#]|$)/iu);
   return match?.[1] ?? "";
+}
+
+export function computeNoticeContentHash({ title = "", body = "", attachments = [] } = {}) {
+  const normalizedAttachments = [...new Set((attachments || []).map((item) => normalizeText(item)).filter(Boolean))]
+    .sort((a, b) => a.localeCompare(b));
+  return createHash("sha256")
+    .update(JSON.stringify([normalizeText(title), normalizeText(body), normalizedAttachments]))
+    .digest("hex");
 }
 
 export function parseRssXml(xml, sourceUrl = "") {
@@ -30,13 +49,14 @@ export function parseRssXml(xml, sourceUrl = "") {
     const descriptionHtml = valueOf(item.description);
     const pubDateRaw = valueOf(item.pubDate).trim();
     const pubDate = pubDateRaw ? new Date(pubDateRaw) : null;
+    const rawCreator = normalizeText(valueOf(item["dc:creator"] ?? item.creator));
     return {
       title,
       descriptionHtml,
       description: stripHtml(descriptionHtml),
       link,
       guid: valueOf(item.guid).trim() || extractGuidFromUrl(link),
-      creator: normalizeText(valueOf(item["dc:creator"] ?? item.creator)),
+      creator: rawCreator,
       pubDate: pubDate && !Number.isNaN(pubDate.getTime()) ? pubDate : null,
       pubDateRaw,
       attachments: Array.isArray(item.name)
@@ -70,6 +90,9 @@ export async function fetchRss(sourceUrl, { fetchImpl = fetch, timeoutMs = 20_00
     if (!response.ok) {
       throw new Error(`RSS HTTP ${response.status}`);
     }
+    if (!/<rss\b/iu.test(body)) {
+      throw new Error("RSS 回應內容非有效 XML/RSS 格式");
+    }
     const result = parseRssXml(body, sourceUrl);
     return {
       success: true,
@@ -81,4 +104,166 @@ export async function fetchRss(sourceUrl, { fetchImpl = fetch, timeoutMs = 20_00
   } finally {
     clearTimeout(timer);
   }
+}
+
+export function rssItemToNotice(item, category = "RSS") {
+  const dateStr = item.pubDate ? formatTaipeiDateTime(item.pubDate).slice(0, 10) : "";
+  const title = normalizeText(item.title || "");
+  const body = item.description || "";
+  const attachments = item.attachments || [];
+  const unit = isOpaqueCreatorId(item.creator) ? "" : normalizeText(item.creator || "");
+  const contentHash = computeNoticeContentHash({ title, body, attachments });
+
+  return {
+    category,
+    title,
+    unit,
+    listDate: dateStr,
+    body,
+    originalUrl: item.link || "",
+    attachments,
+    hasAttachment: attachments.length > 0,
+    contentHash,
+    rss: item,
+    detail: {
+      read: true,
+      source: "rss",
+      title,
+      unit,
+      body,
+      publishedDate: dateStr,
+      lastUpdatedDate: dateStr,
+      originalUrl: item.link || "",
+      attachments,
+    },
+  };
+}
+
+export async function scanCategoryRssFeeds({
+  feeds = CATEGORY_FEEDS,
+  config = {},
+  fetchImpl = fetch,
+  sleep = defaultSleep,
+} = {}) {
+  const maxAttempts = Math.max(1, (config.rssRetries ?? 2) + 1);
+  const timeoutMs = config.rssTimeoutMs ?? 20_000;
+  const notices = [];
+  const feedResults = [];
+  const successfulCategories = [];
+  const failedCategories = [];
+  let totalItems = 0;
+
+  for (const feed of feeds) {
+    let lastError = null;
+    let succeeded = false;
+    let attemptsUsed = 0;
+
+    for (let attempt = 1; attempt <= maxAttempts; attempt += 1) {
+      attemptsUsed = attempt;
+      try {
+        const result = await fetchRss(feed.url, { fetchImpl, timeoutMs });
+        const feedNotices = result.items.map((item) => rssItemToNotice(item, feed.category));
+        notices.push(...feedNotices);
+        totalItems += result.items.length;
+        successfulCategories.push(feed.category);
+        feedResults.push({
+          category: feed.category,
+          feedId: feed.feedId || "",
+          sourceUrl: feed.url,
+          success: true,
+          status: result.status,
+          itemCount: result.items.length,
+          lastBuildDate: result.lastBuildDate,
+          attempts: attemptsUsed,
+        });
+        succeeded = true;
+        break;
+      } catch (error) {
+        lastError = error;
+        if (attempt < maxAttempts) {
+          await sleep(1_000 * attempt);
+        }
+      }
+    }
+
+    if (!succeeded) {
+      const reason = lastError instanceof Error ? lastError.message : String(lastError);
+      failedCategories.push({
+        category: feed.category,
+        success: false,
+        notices: 0,
+        attempts: attemptsUsed,
+        sourceUrl: feed.url,
+        reason,
+      });
+      feedResults.push({
+        category: feed.category,
+        feedId: feed.feedId || "",
+        sourceUrl: feed.url,
+        success: false,
+        itemCount: 0,
+        attempts: attemptsUsed,
+        error: reason,
+      });
+    }
+  }
+
+  const allSucceeded = failedCategories.length === 0 && successfulCategories.length === feeds.length;
+  const anySucceeded = successfulCategories.length > 0;
+  const partial = anySucceeded && failedCategories.length > 0;
+  const failureReason = allSucceeded
+    ? ""
+    : !anySucceeded
+      ? `所有分類 RSS 讀取失敗（${failedCategories.map((item) => `${item.category}: ${item.reason}`).slice(0, 3).join("；")}）`
+      : `部分分類 RSS 讀取失敗（${failedCategories.length}/${feeds.length}）：${failedCategories.map((item) => item.category).join("、")}`;
+
+  return {
+    methods: ["RSS (9 categories)"],
+    page: {
+      opened: anySucceeded,
+      renderedPageSuccess: true,
+      announcementListSuccess: anySucceeded && notices.length > 0,
+      responseStatus: anySucceeded ? 200 : null,
+      loadAttempts: 1,
+      layoutMode: "rss-9-categories",
+      jsShellDetected: false,
+      jsShellSummary: "",
+      rssUrl: feeds[0]?.url || "",
+      rssSuccess: allSucceeded,
+      rssAnySuccess: anySucceeded,
+      rssFeedsRequested: feeds.length,
+      rssFeedsSucceeded: successfulCategories.length,
+      rssItemCount: totalItems,
+      rssError: failureReason,
+      searchEngineBackup: null,
+    },
+    categories: {
+      requested: feeds.map((item) => item.category),
+      successful: successfulCategories,
+      failed: failedCategories,
+    },
+    feeds: feedResults,
+    notices,
+    rss: {
+      success: allSucceeded,
+      sourceUrl: `${feeds.length} category RSS feeds`,
+      itemCount: totalItems,
+      feedsSucceeded: successfulCategories.length,
+      feedsRequested: feeds.length,
+      feeds: feedResults,
+      lastBuildDate: feedResults.find((item) => item.lastBuildDate)?.lastBuildDate || "",
+    },
+    rssFallbackEligible: false,
+    rssFallbackNotices: [],
+    counts: {
+      scanned: notices.length,
+      detailAttempts: 0,
+      detailSuccesses: 0,
+      detailFailures: 0,
+    },
+    success: allSucceeded,
+    partial,
+    allReadMethodsFailed: !anySucceeded,
+    failureReason,
+  };
 }

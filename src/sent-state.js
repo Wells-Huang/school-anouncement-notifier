@@ -10,6 +10,7 @@ export function createEmptySentState() {
     version: SENT_STATE_VERSION,
     updatedAt: "",
     sentVersions: {},
+    contentHashes: {},
   };
 }
 
@@ -53,9 +54,11 @@ export function announcementVersion(notice) {
     ? `url:${canonicalUrl}`
     : `fallback:${fallbackIdentity(notice)}`;
   const updatedDate = normalizeText(notice.updatedDate || notice.publishedDate || "");
-  const versionMarker = updatedDate
-    ? `date:${updatedDate}`
-    : `content:${undatedContentVersion(notice)}`;
+  const versionMarker = notice.contentUpdated && notice.contentHash
+    ? `content:${notice.contentHash}`
+    : updatedDate
+      ? `date:${updatedDate}`
+      : `content:${undatedContentVersion(notice)}`;
 
   return {
     key: sha256(`${stableIdentity}|${versionMarker}`),
@@ -63,6 +66,7 @@ export function announcementVersion(notice) {
     identityType: canonicalUrl ? "originalUrl" : "fallback",
     canonicalUrl,
     updatedDate,
+    contentHash: notice.contentHash || "",
   };
 }
 
@@ -76,10 +80,15 @@ function normalizeState(value) {
   if (!value.sentVersions || typeof value.sentVersions !== "object" || Array.isArray(value.sentVersions)) {
     throw new Error("已寄送狀態缺少 sentVersions 物件");
   }
+  const contentHashes =
+    value.contentHashes && typeof value.contentHashes === "object" && !Array.isArray(value.contentHashes)
+      ? { ...value.contentHashes }
+      : {};
   return {
     version: SENT_STATE_VERSION,
     updatedAt: String(value.updatedAt || ""),
     sentVersions: { ...value.sentVersions },
+    contentHashes,
   };
 }
 
@@ -94,6 +103,7 @@ function sentEntry(notice, sentAt, source) {
       updatedDate: version.updatedDate,
       originalUrl: version.canonicalUrl,
       identityType: version.identityType,
+      ...(version.contentHash ? { contentHash: version.contentHash } : {}),
       firstSentAt: String(sentAt || ""),
       lastSentAt: String(sentAt || ""),
       source: String(source || ""),
@@ -223,6 +233,84 @@ export async function loadSentState({ statePath, logsDirectory }) {
   };
 }
 
+function noticeAgeDays(notice, now) {
+  const pubDate = notice?.rss?.pubDate;
+  if (pubDate instanceof Date && !Number.isNaN(pubDate.getTime())) {
+    return Math.max(0, (now.getTime() - pubDate.getTime()) / 86_400_000);
+  }
+  return Number.POSITIVE_INFINITY;
+}
+
+export function applyContentUpdateDetection(notices, state, { now = new Date(), watchDays = 30 } = {}) {
+  if (!watchDays || watchDays <= 0) {
+    return { notices, contentUpdatedCount: 0 };
+  }
+
+  const existingHashes = state?.contentHashes || {};
+  let contentUpdatedCount = 0;
+
+  const annotated = notices.map((notice) => {
+    if (!notice?.contentHash || !notice?.originalUrl) return notice;
+    if (noticeAgeDays(notice, now) > watchDays) return notice;
+    const canonicalUrl = canonicalizeAnnouncementUrl(notice.originalUrl);
+    if (!canonicalUrl) return notice;
+    const previous = existingHashes[canonicalUrl];
+    if (previous && previous.contentHash && previous.contentHash !== notice.contentHash) {
+      contentUpdatedCount += 1;
+      return {
+        ...notice,
+        contentUpdated: true,
+        previousContentHash: previous.contentHash,
+      };
+    }
+    return notice;
+  });
+
+  return { notices: annotated, contentUpdatedCount };
+}
+
+export function recordObservedContentHashes(
+  state,
+  notices,
+  { now = new Date(), watchDays = 30, skipUrls = new Set() } = {},
+) {
+  if (!watchDays || watchDays <= 0) return { updated: 0, pruned: 0, total: Object.keys(state.contentHashes || {}).length };
+  state.contentHashes ??= {};
+  const nowIso = now.toISOString();
+  let updated = 0;
+
+  for (const notice of notices) {
+    if (!notice?.contentHash || !notice?.originalUrl) continue;
+    if (noticeAgeDays(notice, now) > watchDays) continue;
+    const canonicalUrl = canonicalizeAnnouncementUrl(notice.originalUrl);
+    if (!canonicalUrl || skipUrls.has(canonicalUrl)) continue;
+
+    const existing = state.contentHashes[canonicalUrl];
+    if (!existing || existing.contentHash !== notice.contentHash) {
+      state.contentHashes[canonicalUrl] = {
+        contentHash: notice.contentHash,
+        title: normalizeText(notice.title || ""),
+        firstSeenAt: existing?.firstSeenAt || nowIso,
+        lastSeenAt: nowIso,
+      };
+      updated += 1;
+    }
+  }
+
+  // Prune entries older than 2x watchDays to keep state compact.
+  const maxAgeMs = watchDays * 2 * 86_400_000;
+  let pruned = 0;
+  for (const [url, entry] of Object.entries(state.contentHashes)) {
+    const seenMs = Date.parse(entry?.lastSeenAt || entry?.firstSeenAt || "");
+    if (Number.isFinite(seenMs) && now.getTime() - seenMs > maxAgeMs) {
+      delete state.contentHashes[url];
+      pruned += 1;
+    }
+  }
+
+  return { updated, pruned, total: Object.keys(state.contentHashes).length };
+}
+
 export function partitionAnnouncementsBySentState(notices, state) {
   const pending = [];
   const alreadySent = [];
@@ -260,6 +348,16 @@ export function markSuccessfullySent(state, notices, { emailSent, sentAt = new D
     state.sentVersions[entry.key] = existing
       ? { ...entry.value, firstSentAt: existing.firstSentAt || existing.lastSentAt || sentAt }
       : entry.value;
+
+    if (notice.contentHash && entry.value.originalUrl) {
+      state.contentHashes ??= {};
+      state.contentHashes[entry.value.originalUrl] = {
+        contentHash: notice.contentHash,
+        title: entry.value.title,
+        firstSeenAt: state.contentHashes[entry.value.originalUrl]?.firstSeenAt || sentAt,
+        lastSeenAt: sentAt,
+      };
+    }
   }
   if (notices.length > 0) state.updatedAt = sentAt;
   return { added, total: Object.keys(state.sentVersions).length };
@@ -269,7 +367,10 @@ export async function saveSentState(statePath, state) {
   const sentVersions = Object.fromEntries(
     Object.entries(state.sentVersions).sort(([left], [right]) => left.localeCompare(right)),
   );
+  const contentHashes = Object.fromEntries(
+    Object.entries(state.contentHashes || {}).sort(([left], [right]) => left.localeCompare(right)),
+  );
   await mkdir(dirname(statePath), { recursive: true });
-  await writeFile(statePath, `${JSON.stringify({ ...state, sentVersions }, null, 2)}\n`, "utf8");
+  await writeFile(statePath, `${JSON.stringify({ ...state, sentVersions, contentHashes }, null, 2)}\n`, "utf8");
   return statePath;
 }
