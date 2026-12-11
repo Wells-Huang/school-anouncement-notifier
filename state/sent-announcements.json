@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-25T08:01:00.675Z",
+  "updatedAt": "2026-12-11T08:36:06.600Z",
   "sentVersions": {
     "02affe8f00ab7e0c649fae927c13fb8082df3240df10ea74a454196d4eebc3d1": {
       "title": "115學年度第1學期臺北酷課雲多元增能培力班",
@@ -45,6 +45,18 @@
       "firstSentAt": "2026-10-03T04:54:10.614Z",
       "lastSentAt": "2026-10-03T04:54:10.616Z",
       "source": "log:logs/2026-10-03/scan-2026-10-03-125123-bfdd2ea3-574b-48ba-be28-41690972ed2b.json"
+    },
+    "0428ac8d4559663a5b86b4126f55e587ee83e28f594d6feb71e343f11194956d": {
+      "title": "國立臺灣師範大學2027年CIEE美國高中生及大學生寄宿家庭招募",
+      "category": "活動/競賽",
+      "publishedDate": "2026/12/04",
+      "updatedDate": "2026/12/04",
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b123619f16e26554ae36b17",
+      "identityType": "originalUrl",
+      "contentHash": "26dcbc97e71e12d11cf258d9599202f0d85769d2e39867f4ea04b50c15ea3316",
+      "firstSentAt": "2026-12-11T08:36:06.600Z",
+      "lastSentAt": "2026-12-11T08:36:06.600Z",
+      "source": "smtp"
     },
     "05ceb7188ebd597a01b660b668f6479bb9b52bc2e9649706a23da0222ccf0fb0": {
       "title": "臺北市立大學「116年度寒假兒童冬令營」",
@@ -255,6 +267,18 @@
       "lastSentAt": "2026-10-19T04:15:05.276Z",
       "source": "log:logs/2026-10-19/scan-2026-10-19-121209-d517e10c-4b0b-445f-a2d0-faeeaa0a2490.json"
     },
+    "18174807c336d0187b01a86659d99f4c0a78bb4a39338c6b6da3d9bd08271535": {
+      "title": "臺灣漁業經濟發展協會「漁村學生獎學金實施要點」",
+      "category": "獎補助資訊",
+      "publishedDate": "2026/12/08",
+      "updatedDate": "2026/12/08",
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b17badbcb85568b926774bb",
+      "identityType": "originalUrl",
+      "contentHash": "cbeb7efc847bbcd34b469916ac01a6e54762e67713637cb73e29bfdb99899687",
+      "firstSentAt": "2026-12-11T08:36:06.600Z",
+      "lastSentAt": "2026-12-11T08:36:06.600Z",
+      "source": "smtp"
+    },
     "18952ca9383da6df5fb993296b8cd99af1371b3cc85cf8d6eb0b5d2291fcf06d": {
       "title": "【轉知】財團法人靖娟兒童安全文教基金會OK繃兒童服務中心辦理「115年兒少交通事故處理推廣座談」",
       "category": "公文公告",
@@ -354,6 +378,18 @@
       "lastSentAt": "2026-09-12T04:11:51.079Z",
       "source": "log:logs/2026-09-12/scan-2026-09-12-120832-9582ec32-2436-414e-b8ed-5804341d3246.json"
     },
+    "200cf6ea519129c9c6e46c9986b9ff034595b6c5fc070289efd53c98bbf7a396": {
+      "title": "【重要】115學年度第2學期課外社團招生簡章暨報名資訊公告",
+      "category": "校務公告",
+      "publishedDate": "2026/12/08",
+      "updatedDate": "2026/12/08",
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b1756d0f207be7b7b1e19ad",
+      "identityType": "originalUrl",
+      "contentHash": "6e01e17020143e51ac5b47fc705f686b74fefe0f5a43ee089f14987af7171e85",
+      "firstSentAt": "2026-12-11T08:36:06.600Z",
+      "lastSentAt": "2026-12-11T08:36:06.600Z",
+      "source": "smtp"
+    },
     "203cf5e4937af3f2e936bec7dcb97a0e3ba944e9370d6533b75c4aa50f72588b": {
       "title": "115 年臺北市全國學校盃西洋棋團體錦標賽",
       "category": "活動/競賽",
@@ -386,6 +422,18 @@
       "firstSentAt": "2026-10-01T05:24:35.007Z",
       "lastSentAt": "2026-10-01T05:24:35.010Z",
       "source": "log:logs/2026-10-01/scan-2026-10-01-132101-9e99b0b3-1145-4aa0-8c4c-50c35087e009.json"
+    },
+    "21e8b0db55a259738a475805db29cdeb3ce657afed764af3a4e77e0de9f6ebd7": {
+      "title": "親子天下「桂冠2026創新線上小聚-SEL教學不卡關!如何從概念設計走向課堂實踐」",
+      "category": "研習進修",
+      "publishedDate": "2026/12/11",
+      "updatedDate": "2026/12/11",
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b1b7f795b101eecb44d81c5",
+      "identityType": "originalUrl",
+      "contentHash": "644efd8ebe196a4aa2120927c8e7a4c8625c195b78b9c107cb07752c741e5b26",
+      "firstSentAt": "2026-12-11T08:36:06.600Z",
+      "lastSentAt": "2026-12-11T08:36:06.600Z",
+      "source": "smtp"
     },
     "2238d659bc515591aeeaf4f94ae3633b2b2485d4d75c65272700f6ebc2d1965b": {
       "title": "物聯網智慧家電技術教學中心-國中職業試探課程",
@@ -1190,6 +1238,18 @@
       "lastSentAt": "2026-11-14T05:55:28.837Z",
       "source": "log:logs/2026-11-14/scan-2026-11-14-135239-2380a174-e706-435e-b959-11618e3a1dd2.json"
     },
+    "561e98c6869e804f90d0262a5f453d740f8c2116e1eb4fea04173fc224f8bbba": {
+      "title": "國立臺灣戲曲學院「奔跑吧!京劇~青春體驗營」",
+      "category": "活動/競賽",
+      "publishedDate": "2026/12/04",
+      "updatedDate": "2026/12/04",
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b12347f43e86b578b35b47a",
+      "identityType": "originalUrl",
+      "contentHash": "91c402acaac6f09f58c6ad52fab29eae545fa19d1a7d932f29ca2354c57ff38e",
+      "firstSentAt": "2026-12-11T08:36:06.600Z",
+      "lastSentAt": "2026-12-11T08:36:06.600Z",
+      "source": "smtp"
+    },
     "5674a263b91f61ad2d15cb1d1f0a6f4dd61ad7e10215b388031b334186d63801": {
       "title": "115學年度第一學期校內國語文競賽實施日程及計畫",
       "category": "校務公告",
@@ -1816,6 +1876,18 @@
       "lastSentAt": "2026-08-27T08:46:07.499Z",
       "source": "log:logs/2026-08-27/scan-2026-08-27-164302-c0c33d4a-f239-4029-8085-fc44290188bd.json",
       "firstSentAt": "2026-08-27T08:46:07.499Z"
+    },
+    "7f8ba2e7cf4d7078b5667f455938c88aa0432f7f5006d658978002175855666b": {
+      "title": "115學年寒假課後照顧班招生簡章",
+      "category": "校務公告",
+      "publishedDate": "2026/12/08",
+      "updatedDate": "2026/12/08",
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b17a4eb6dc54d8e936affd3",
+      "identityType": "originalUrl",
+      "contentHash": "659ad2eafec6e27da0e4c7da7ee41573b27ac8866fbb458e28afd22953af6e25",
+      "firstSentAt": "2026-12-11T08:36:06.600Z",
+      "lastSentAt": "2026-12-11T08:36:06.600Z",
+      "source": "smtp"
     },
     "801115089c5d1636c5ae3c13f8fd3a1087931b201abf05c7b61af4d767d627e5": {
       "title": "「Sowal語你爭霸!115年原住民族語線上遊戲電競賽」簡章",
@@ -2488,6 +2560,18 @@
       "lastSentAt": "2026-10-17T03:59:18.545Z",
       "source": "log:logs/2026-10-17/scan-2026-10-17-115635-00045f5a-74fb-4080-828d-d9e83ce487d7.json"
     },
+    "ae840d1d97c202f7f7af04621ecc4c0affcf98c4136ec0ea5d3056070bd9aab5": {
+      "title": "國立臺灣師範大學(下稱臺師大)辦理「2027 AI數感盃:新詩圖文暨創意出題」競賽研習",
+      "category": "研習進修",
+      "publishedDate": "2026/12/09",
+      "updatedDate": "2026/12/09",
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b19036eeac3badd3e6f4052",
+      "identityType": "originalUrl",
+      "contentHash": "a81962508b825b0a44e21c2e828328bda4ed9b226215e37a08b0edb6e647df21",
+      "firstSentAt": "2026-12-11T08:36:06.600Z",
+      "lastSentAt": "2026-12-11T08:36:06.600Z",
+      "source": "smtp"
+    },
     "af91778dd97b526c00f62fb9b97c26c20e462a57e4be7e9c95af70eb5bc895ea": {
       "title": "2027臺北兒童月系列活動「微夢想的旅行」計畫",
       "category": "活動/競賽",
@@ -2575,6 +2659,18 @@
       "firstSentAt": "2026-10-06T05:56:55.468Z",
       "lastSentAt": "2026-10-07T05:29:36.234Z",
       "source": "log:logs/2026-10-07/scan-2026-10-07-132641-6933a2ac-dd6a-4243-af84-ba562ee7e207.json"
+    },
+    "b2d3498bfe879a7e77a17f27d6e3518ebf49684af6a6f1ed092c25690fba9507": {
+      "title": "臺北市立松山高級工農職業學校「AI導入數位教學示範學校計畫」115學年度第1學期公開觀議課暨專家入校輔導",
+      "category": "研習進修",
+      "publishedDate": "2026/12/08",
+      "updatedDate": "2026/12/08",
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b177c38b328c78375069eef",
+      "identityType": "originalUrl",
+      "contentHash": "446d71293293a1a9a7ef94b5feeca994079429b7806512537e88d2b5760ad53d",
+      "firstSentAt": "2026-12-11T08:36:06.600Z",
+      "lastSentAt": "2026-12-11T08:36:06.600Z",
+      "source": "smtp"
     },
     "b3250bec3fa093f982cb9f32719155a8fa741288b261e4e9d3945a3516ff74ca": {
       "title": "臺北市115學年度教育盃中小學圍棋錦標賽",
@@ -2829,6 +2925,18 @@
       "lastSentAt": "2026-09-09T04:15:19.027Z",
       "source": "log:logs/2026-09-09/scan-2026-09-09-121227-e783b05f-6c9f-4218-ab67-4b066a5565c0.json"
     },
+    "c6b8f1d1f7faf20e24bb395a06588bceb1b58fd50a3c4b6f223f90417461704c": {
+      "title": "中小學科學與創新教育實施計畫「子計畫4:STEAM跨領域點子科學大賽(國小組)」",
+      "category": "活動/競賽",
+      "publishedDate": "2026/12/04",
+      "updatedDate": "2026/12/04",
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b12094d5699d651748c2de4",
+      "identityType": "originalUrl",
+      "contentHash": "cedb366d66baa49f4713a521fed26fc05ca48fc9497290298fb763300d93cba8",
+      "firstSentAt": "2026-12-11T08:36:06.600Z",
+      "lastSentAt": "2026-12-11T08:36:06.600Z",
+      "source": "smtp"
+    },
     "c736d59e2e78d59c0ed7b135de8eb3c541b6811aa43116dbca6b56710af8ae20": {
       "title": "「115學年度原住民族文化與科學展覽會」活動",
       "category": "活動/競賽",
@@ -2894,6 +3002,18 @@
       "firstSentAt": "2026-10-13T06:29:05.356Z",
       "lastSentAt": "2026-10-14T04:30:12.566Z",
       "source": "log:logs/2026-10-14/scan-2026-10-14-122709-533c933d-9f5f-48cc-8932-8238699dcc66.json"
+    },
+    "cd13aa5fcbe3edab48e5f202a19aaf9b368a85673c76a3df0cbcb85451c15326": {
+      "title": "115學年度教育盃國民小學桌球錦標賽",
+      "category": "活動/競賽",
+      "publishedDate": "2026/12/09",
+      "updatedDate": "2026/12/09",
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b189d7865579fc38f60892d",
+      "identityType": "originalUrl",
+      "contentHash": "acc31ec3b38bae87675952f1f29900e3e83d308e0ac205af7d8749c68bfe0144",
+      "firstSentAt": "2026-12-11T08:36:06.600Z",
+      "lastSentAt": "2026-12-11T08:36:06.600Z",
+      "source": "smtp"
     },
     "cd1d9eb564e761576fa6ff2b4b203dcd191eb905161462d2c7b359ffc5c992e8": {
       "title": "蒲公英希望基金會「蒲公英情緒教育研習營」,歡迎對情緒教育有興趣的老師、家長報名參加~",
@@ -3444,6 +3564,800 @@
       "lastSentAt": "2026-08-27T08:46:07.499Z",
       "source": "log:logs/2026-08-27/scan-2026-08-27-164302-c0c33d4a-f239-4029-8085-fc44290188bd.json",
       "firstSentAt": "2026-08-27T08:46:07.499Z"
+    }
+  },
+  "contentHashes": {
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6af44c7a808c7cae462af4b5": {
+      "contentHash": "e8ee2a39b3a2003faffbdee162b1ad393b5f569ee775994faaece995bee6bc5b",
+      "title": "協和祐德高中「國中部快樂寒假趣-多元探索體驗,開啟學習成長之路」活動資訊",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6af44d33808c7cae462b16da": {
+      "contentHash": "32ea475367e785a4969651dbc778afc57b7a53096e3757b351251a613a8ddc99",
+      "title": "國立臺灣戲曲學院「116年馬戲雜耍冬令營」活動資訊",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6af44e2e8f2f0aae797b29d8": {
+      "contentHash": "42c9b1a6980afd6e0ce426c16041ae4c28294b07010eb0eb83e809c42b5ea86b",
+      "title": "中國文化大學「2027兒童冬令營」活動資訊",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6af44ef6808c7cae462b6d99": {
+      "contentHash": "ce4a5c40e93dc29cf38182ceaca5d93107df75fdadd3620e2c869ccec5c59154",
+      "title": "國立中正紀念堂管理處「116-1期創藝學園」課程資訊",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6af53472dc8905e764278cd5": {
+      "contentHash": "5c564c7b73818a5994cb515207d8f27a4060499c3c221c7d013b58a83358da96",
+      "title": "金車文教基金會「文化任意門—邁向遠方,走向自己:西班牙聖雅各之路 × 日本熊野古道」線上講座",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6af54af0ccfdcaecd95cb7b6": {
+      "contentHash": "62913f2b872e7f50a4df60a4287d822b5d6b600a683d9c486b13ea143bd35cce",
+      "title": "【轉知】行政院新世代打擊詐欺策略行動-小心「假客服、假物流及OTP電子支付綁定」詐騙!",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6af54b389e854aec20ac68b6": {
+      "contentHash": "5721ee447f264a9b285db3b5d548dd40b4a535e636754986cc34dd8d710b8282",
+      "title": "115學年度「從南島語族到都會課堂:紐西蘭毛利語沉浸式教學與國際教育實踐」研習",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6af54bfd845271ecff523828": {
+      "contentHash": "214de2510dd01825ea539e5acdd118166baa4e2b0bbabfe0c8317da6bd0f93dd",
+      "title": "「開箱獅城教室!一線雙語教師的新加坡教育觀察」分享講座",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6af551d893d3feece92b9904": {
+      "contentHash": "8f05231a0d582560c1f22572a410ef21f390c2f468570a6f46d005bc2605b2e9",
+      "title": "115學年度萬華區雙語聯盟國際教育專題分享「國際交流實務與校園創新實踐」",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6af68bb3e1b43d3a116e4734": {
+      "contentHash": "fc317bbbf67f3ac2842c68da0c1211e3bae55b616b38badee84de1155efd752d",
+      "title": "【轉知】協和祐德高級中等學校「116學年度國中部新生說明會」",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6af6a2f6398ac4397886198c": {
+      "contentHash": "6f8745d2d866fd253714c6f647394aa6f2ad7a91bd98e396fba994b2ec2d9941",
+      "title": "弘道國中116年度「寒假科學實驗探索營國小班」、「寒假科學實驗探索營國中班」",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6af6a3d6d883823f0d17a382": {
+      "contentHash": "0ddea5b7be67cc2748461619169b18640b75239e9b53c418a766484839e85151",
+      "title": "115學年度「科學與創新教育:玩轉魔術方塊啟動多元智能」教師研習",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6af6b854ba7a38415dd4e48a": {
+      "contentHash": "96e9c454a29176a2010ea7e41fc6fd5945be75a30739f3ebc0702cdadd260faa",
+      "title": "臺北市立懷生國民中學OPEN HOUSE DAY活動",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6af6d13530a0fa48bdaba9b8": {
+      "contentHash": "79caca60926436a9b62d6787b8936000f868a4e724bc7894e7fc8c5ea56f41ff",
+      "title": "【轉知】為防範校園及補教機構非法流用、濫用坊間所稱「聰明藥」之管制藥品,加強相關法規宣導及查核管理",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6af6fadd5539d3517f7c9ac4": {
+      "contentHash": "8e804f4685e3f7949e968d21121199c1ae74ae55747187dbe7c9c9ededa8f314",
+      "title": "臺北市立五常國中第28屆美術班「演化」畢業畫展活動",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6afa487e7445d819cf90e113": {
+      "contentHash": "95d1481651e076ed09aaaaa0706545196969672d877ce3c78ce6a8eb2af984cf",
+      "title": "景文高中顏旭男急難救助獎學金設置管理辦法及申請表",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6afa4a537e7ed9172edb0163": {
+      "contentHash": "09f0ee11487784c59e4ab1083055b14a8cf2a0a91c83c2fbb1c5cc2c2bbf2fee",
+      "title": "【轉知】新北市政府教育局--116學年度學前入小一身心障礙學生特殊教育鑑定安置暨【暫緩入學】實施計畫、宣導海報及摺頁電子檔",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6afa4b01ee424d17cb698b08": {
+      "contentHash": "5148123c80da3aaf0f72f71d3beeb0f3b67dba36537372e1e10a01d42249b609",
+      "title": "【轉知】臺北市家庭教育中心:親密關係工作坊-將婚課程,報名請上網查詢",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6afa601d9d573f1ea122958e": {
+      "contentHash": "72ee66230372d49aea381ed12d193816c811651cba90096278a0e0c08017cb19",
+      "title": "賀!115年度「Cool English 自主學習活動」十月份場次得獎名單!",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6afa718cfe2fa12390b77037": {
+      "contentHash": "ca1a07db08a7146cb9465ed8dc43d3ee704a69b2d6485c3e00272cc1e0fdefd3",
+      "title": "AI導入數位教學教師增能系列研習",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6afa84e6a95fa626001a93ac": {
+      "contentHash": "55bf352ab15f783e69b0b480cb05a015e460c808712d78cd51c60d64c8aab40d",
+      "title": "臺北市立大學「永續發展碩士學分班」簡章",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6afa985ed1d99b2cdd7b831c": {
+      "contentHash": "3a41d5d96b2756b630af534ac437cca6b1f9f896837379d4ded6ed5198bb8de7",
+      "title": "115學年度教育盃中小學法式滾球錦標賽",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6afa9a88668a5629e78b65a7": {
+      "contentHash": "05d68e64204ca46307225bc1fce6fa1d09c62b9f809b1f2302fe12731379af33",
+      "title": "115學年度古亭國小體育表演會學生志工(抽籤中選結果)",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6afaa37c4614682f960aea20": {
+      "contentHash": "35148531e7766c598b9f014e2a17de65f3b220e38f10b6616bfd85df9d81d6da",
+      "title": "【轉知】中央選舉委員會製作之「115年地方公職人員選舉及全國性公民投票案第22案」電視廣告及網路宣導短片",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6afab6e6924c832ee9186927": {
+      "contentHash": "d2f30b458bfd1869b865a5f0c342a25cb1c7a6758fc9018ff5294c8a18d49a75",
+      "title": "【轉知】教育部委請國立臺灣藝術大學建置全國學生表演藝術展演平臺「藝秀臺」",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6afabb9436df8a33affd3726": {
+      "contentHash": "2bf51d1b9a1cb92df03f99a0ff9947256fa450b986eafecf60bb35c71b85fdd7",
+      "title": "媒體素養─國際論壇暨教師研習工作坊",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6afabc235dbf112f37fb769d": {
+      "contentHash": "9f51a666130d5a95334154ee2abc98e8d3ab0835991f1f75f52f74ab544dcee3",
+      "title": "攝影棚直播導播實務研習",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6afba1b8fcb0c768a68b5060": {
+      "contentHash": "ecfcfeeaa6fcba46c61ec7e59ad20b0418608c8be7de7b2e01e81ff3e8cf299c",
+      "title": "賀!恭喜本校學生 四年四班黃弈程、二年五班黃思喬 參加115年全國國小學生跆拳道錦標賽暨全民運動俱樂部比賽榮獲佳績!",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6afba96342fe176b4dd3c6a4": {
+      "contentHash": "19621bfaf276655d14567bfeff1be6c13ed9f04400a8566405024f83b69d426a",
+      "title": "「115年度金融基礎教育成果發表研討會暨頒獎典禮」活動",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6afbdf8bcbcd5c78b8c9310f": {
+      "contentHash": "967d146c6b916c7bb98f6c544e31d7401a2e141103d9a42506d47dc625aa2a72",
+      "title": "苗栗縣立建國國民中學慈輝分校115學年度招生簡章",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6afbe6041e84a17a2fd57adf": {
+      "contentHash": "ebddbacb5ca37fbbdcec878c3f7d5dded61df1e67ef9498cae0cc9a8b89c44b4",
+      "title": "第67屆中華民國中小學科學展覽會重要宣導事項",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6afbeb64754f307bca9705d1": {
+      "contentHash": "05b00a4e51a86365b83e4c39c8e1e12d33eccaff9ede7b191e902092d41ae202",
+      "title": "【轉知】115學年度第二學期國民小學教師揪團自主研習",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6afc1762fadecb83b8e67710": {
+      "contentHash": "3c9e3efc5dd36ded3bf54ae48e19d4cdd6ba85bc1b3c9421be04e5229a79a60f",
+      "title": "「武營大圖鑑」PaGamO 線上遊戲任務資訊",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6afcf2b5d5fd58b5c62ff104": {
+      "contentHash": "41ed600108eb903593b7ad09c25aae3ab9b37c8cf9714783896410f67e229a16",
+      "title": "臺灣師範大學「2027臺師大SEL社會情緒學習教室」以及「社會情緒學習 × AI表達探索營:AI 情緒導航隊」營隊招生簡章",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6afcf5117058b8b74ad1951b": {
+      "contentHash": "ed891f191def44d76cd85dc194897151f5c9ce32badf519aee8e13246a5a2b3a",
+      "title": "臺北市115年性別平等教育宣導月成果展「看見尊重的瞬間」",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6afcfa74695aafb7bc1bcb4c": {
+      "contentHash": "fba0b4ab66e5238cb9991a814b77bbabeeac0c782ca446228f764149458dd00d",
+      "title": "教育部國民及學前教育署「115學年度國民中小學安全教育線上研習計畫」",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6afd101826d72ebd18c83195": {
+      "contentHash": "46d4daefe7b950dfc0b9d744366359215912cf1f3ecf6f8391ee1732e377e91d",
+      "title": "116年寒假STEAM及新科技教育營隊",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6afe616e451c620cbb337cb0": {
+      "contentHash": "585358e89e734b2db970b976f3375431f0262522ab613c8ec17591e9fe464a5d",
+      "title": "無人機教育中心辦理「116年度無人機寒假營隊」",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6afe79ea42fe520a9489b019": {
+      "contentHash": "ab8aacec9f70ccccc311bf78a57b6b15014470e060fdcfa54056a42ceeb1843d",
+      "title": "台灣性別平等教育協會「好好長大:CSE兒童全方位成長營」",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6afe7b7f005aa013e5398ae6": {
+      "contentHash": "055c3ec90cb3fc5318d17a4ca9ebcaeea855512493c8deebb65dc94c31abe9b9",
+      "title": "臺北市立大學「116年度寒假兒童冬令營」",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6afea5fc3c25d73da4bfe04e": {
+      "contentHash": "9d5987b22560842c9a8bd74b410a9425c28cfe34c94530c7225aaf9d9af3d5e7",
+      "title": "臺北市115學年度「推動中小學數位學習精進方案」數位學習研習(Adobe Acrobat X創意工具-教學應用實戰)",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6afeaf47ecfb674172c2609f": {
+      "contentHash": "4ca557f88aedc3bd2bfbfbbc1f12681b46aa8dc97d31801b00147aa142b2a74e",
+      "title": "臺北市母語巢線上互動遊戲–族語獵人cinunan闖關競賽",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6afeb0857c01393ff4b0c555": {
+      "contentHash": "054d34985566392c54bb0527958d25d2f384e680bf7a349e2edbe9d512705072",
+      "title": "115學年度高級中等以下學校臺灣手語教師暨教學支援工作人員培訓及認證實施計畫",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6afeb31a2c5bd044a759051b": {
+      "contentHash": "01a7545f453639b52815e6440305614ac3b30dbfce9c1d2a423a4c733dff6638",
+      "title": "中小學教師教學創新行動計畫",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6aff9da7f9150f7d94eb64a0": {
+      "contentHash": "22ac293112b9eb0430b80cb2280e4f082b96ee2b3a789c5d389e7ab06aceb9b4",
+      "title": "115學年度推動實驗教育計畫「非學校型態實驗教育國中小階段弱勢學生學習與輔導資源」",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6affae11d77091814a0cd0f1": {
+      "contentHash": "6075c2510d03e26ccd415fe4f0500e1e3536fa279975948047ff309f6606a3cc",
+      "title": "【轉知】115年至118年全國公教員工旅遊平安卡優惠方案修正之相關資料",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6affb3183ff2d8778104905c": {
+      "contentHash": "c18fa4ef8f975f51d3698cec8c3cda5b14705ca871400db90d63d1ad84bc8949",
+      "title": "建國中學資優教育資源中心辦理115學年度第1學期系列資優生家長親職講座",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6affb99737c1f284b384bcb1": {
+      "contentHash": "8f3c17a004f1710ef01878d08a7a02c26f07612c74ea9baf469b5b0fe2d31c72",
+      "title": "排球少年!!動畫10週年紀念展 IMMERSIVE EXHIBITION",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6affbb320f117081bee1c0fa": {
+      "contentHash": "cc4ed90bf92a5ed469eb4fd44d077e42b4f082f8e3be76157b482953c1e76ec8",
+      "title": "膽大黨 Animation Works展",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6affbc2825edf8850ba2a655": {
+      "contentHash": "a4791bcaed33e1501d30768d7a2e410e594dce6558da8a2d9eb25cdbfa2711a0",
+      "title": "2027年「衛武營藝企學」上半年節目申請資訊",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6affbdf37eb48b85502a1e78": {
+      "contentHash": "f4c9aeab6adfcbc83fac2fb435602f03d6fdbc859cf19eef141a89a9b8eed489",
+      "title": "臺北市立天文科學教育館「116年寒假天文營」活動",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6affc0d437c1f284b3874686": {
+      "contentHash": "7f75b797643f46cf86650f2beb22f8181672e8bbaad26c10aff7353803dafb5d",
+      "title": "115學年度戶外教育課程發展與行政支持教師專業社群系列線上研習",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6affe2d479e3898decbbb86b": {
+      "contentHash": "1ced7a7f9696d7a9c70eca56d7157b61c42136c836bdc971582eaf3db34c1391",
+      "title": "臺北市立天文科學教育館舉辦「115年新住民親子活動」,歡迎設籍臺北市之新住民學生家庭報名參加",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6affe9330f117081bef0614d": {
+      "contentHash": "e3d5f74a367385472b202ccdd0c3fc2033fff17c3f864d6b33e9d13d36b719cb",
+      "title": "【轉知】臺北市立聯合醫院「市府員工健檢專案加選套餐」",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b03a4b50384c275448d5e39": {
+      "contentHash": "248ef3d93a18b282edf6d56bdb5d153c3fe669ae61d66abad5034bef1e43f880",
+      "title": "【轉知】濱江實驗國民中學「116學年度新生入學招生簡章」",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b03a7e0bade3d7677fe0bca": {
+      "contentHash": "53ce7441fd09e06c65d71845ca56121c65872875edb89f37b8d38e430c51d4e2",
+      "title": "國立屏東大學「2026藝術、科學與社會跨域論壇(ASSC 2026)」",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b03b599bdb7907aa75d866a": {
+      "contentHash": "1004e7837dbbeb1c0d7149f3370643b8063ba72fda7f9a878153d0311c638357",
+      "title": "賀!115學年度台北市美術展校內得獎名單!",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b03b60821c53f78fd1c57a5": {
+      "contentHash": "ed5dac55a5e1624e80b0c19dfc6f289fafa7112e8566da911b58632936a0deb2",
+      "title": "賀!115學年度台北市美術展階段證書!",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b03d0eb01eab98357388850": {
+      "contentHash": "86f440f2281b9f7df562a4365bdff7f9ac8e05d315ba2a72c6eee95db4c65147",
+      "title": "115學年度古亭募書計畫開跑囉~~",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b03de69d94b138615e9aa50": {
+      "contentHash": "1bafe0db7f589e27e48f8fb8d883ae080fe06879e90683b873308755409fb959",
+      "title": "115年臺灣閱讀節,歡迎踴躍參加~",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b03f9eab02008893415f334": {
+      "contentHash": "2092011809cab007f0bf6fbe8c0bd6b802856b35e0bc4c5f84413b8114c16574",
+      "title": "臺北市東門國小辦理[循序學習硬筆書法]研習",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b04d349d6b8e2bae4c6b19a": {
+      "contentHash": "560b1794878445663a50c7e3ed6346a1f2031f9b656d604ba5e97c11fea7ea07",
+      "title": "【轉知】2026臺北馬拉松列活動交通管制等相關訊息",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b04d70cd6b8e2bae4c7e1d9": {
+      "contentHash": "f3ea9e86eb694bf6883226fb929fd947f9daaad409b0593c416275ad0a00ebcf",
+      "title": "臺北市116年青少年民俗運動訪問團團員甄選",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b04ec2975a86bc13bfb6743": {
+      "contentHash": "1a2c78cccfca49650d182a98d754d956fd13ce7f381aab776f011164916ae361",
+      "title": "「學美.美學-校園美感設計實踐計畫」成果展覽資訊",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b051318a21caed151aec779": {
+      "contentHash": "0940660e115d30bf19d518b65c0507ea1907a56363ed6003b24d42e324b873b5",
+      "title": "悠遊一下 探索臺大:2027臺大博物館群兒童學習體驗冬令營",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b053c7676fa83e2cb78bd71": {
+      "contentHash": "37fa82cd642aae3cc0172bd8669334b87f2e5a78237deb4489fab4f8f61b0a2c",
+      "title": "【轉知】國立臺灣科技大學(下稱臺科大)辦理「教育部中小學教師教學創新行動計畫」AI前瞻教學創新計畫徵件",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b065d07434dfc6862280b6e": {
+      "contentHash": "8f03d6cd9252b7e356e52a5d00d9e2cc58e2c5639298006e233aba91b8b679bf",
+      "title": "物聯網智慧家電技術教學中心-國中職業試探課程",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b065e7e4559336f4dc8e985": {
+      "contentHash": "9fc70495b91521e344c2a6ba3e3876aced92f61a303cb7bb7c496bba723eb200",
+      "title": "115學年度第73屆畢業紀念冊封面及畢業典禮邀請卡設計徵稿活動",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b06898617392e77595e87d2": {
+      "contentHash": "918aeef5857a1f09ae3b89b40479b15fccc243b0c0ee98eca95679a02d65eadf",
+      "title": "臺北市國民教育地方輔導團「115學年度第1學期數學領域分團素養教學公開授課」",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b069febf05bf97d5f056a58": {
+      "contentHash": "c1d6be15fa54d65e79027e724d010b157c1e89ed0f4924b2a0deb60cc9e06716",
+      "title": "私立達人高級中學2027年「達人小牛津營暨家長說明會」、「寒假冬令營」課程資訊",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b07798f1d87cdaba19769bd": {
+      "contentHash": "bdca40a519154393cf76d4355b937ee5d3f25f122066161e4e915726075fda4b",
+      "title": "115學年度家長升學輔導座談邀請函,開放報名中,敬邀本校各位家長們踴躍參與~",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b07b76007ba53b8edf1cecb": {
+      "contentHash": "87646a17fdb40e60388c35a0b775553862fa7806711a30914602fac02f51ad78",
+      "title": "臺北市115學年度教學卓越獎培力工作坊",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b07ec1a993a340c9bdeed6f": {
+      "contentHash": "03a2d0df044f2d10ce02a1c0139fc5c42cf4cc98efa50b72ab0059d701a8d1cb",
+      "title": "國民教育地方輔導團「115學年度第1學期數學領域分團素養教學公開授課」",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b07ee5e31c9950e03aa7610": {
+      "contentHash": "cb6ebeac26e7fe459340dc180dbe63a7bf7a6dbaeb8a264aee4b15ff69930250",
+      "title": "【轉知】臺北市115學年度高級中等以下學校金融基礎教育體驗計畫",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b07f28fcdc3670ca7387083": {
+      "contentHash": "df4df76beedf6f8bcf6a0f03803fb1106bf0d7e2c7f5c753f0cfd6e0da216369",
+      "title": "【轉知】臺北市國民小學交通導護志工服務獎勵集次卡活動延長及更新公告",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b07f99c0643ed0f60306426": {
+      "contentHash": "29f1db4b8a5b3afbac3b871905259e4e1193b35eb8b9702a961e92f01a974ed6",
+      "title": "115年度第五屆永慶房屋品德教育-誠實徵文活動",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b08d1b80743553f039c1d24": {
+      "contentHash": "ef39384490a8540189bec171a7f796db67d392060ea6e8cba7cd0d386a7cd91a",
+      "title": "國立臺北教育大學台灣語言與文化學系碩士班及碩士在職專班招生考試資訊",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b08e66a878c6343af184930": {
+      "contentHash": "87648089ffc78ded68ab2f72b379c52c654a0594ed0e734d13789b8c121217b7",
+      "title": "2026第26屆牯嶺街書香創意市集,歡迎親師生踴躍參與!",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b08e821911f2943ea303607": {
+      "contentHash": "9ef1bd7314491fc0caa25156197aed75c2faacda42eaee14b702176fd5714b81",
+      "title": "國立故宮博物院「2027年北部院區創意導覽小志工培訓」招募",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b08ff3bee108b48c6ff71c8": {
+      "contentHash": "ee3de1858944f00891212cf773e3bf4147d984e824b2b84411bbf6c5c6736952",
+      "title": "古亭國民小學115學年度傑出表現市長獎選拔要點及申請表",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b0913fef3ca0b4e486bc107": {
+      "contentHash": "f041a7d6d2ee3adc38d0f88c481b2cbfc681f7181a62103c8bd999f6497fda98",
+      "title": "國際獅子會300A1區辦理「國際獅子盃公益全國國小及國中英文演講比賽」",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b09154301d5cf4fb94b2e00": {
+      "contentHash": "42d57d63366dfde7992c7ceed71796e5afbb78c1c87da4cd7f55d9df6f9a090d",
+      "title": "【轉知】高級中等以下學校及幼兒園教師證書申請補發換發作業",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b0915f2bf96094ff39606bd": {
+      "contentHash": "206a55073e83aa6e71a0aa815611b65162a703ae184a90850007062a4eee41f8",
+      "title": "「教師實戰演練室」線上講座",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b09205ed5286c4f104bcc94": {
+      "contentHash": "d057373127a6a5f5eea22ab1baee750d54440640aa0d8d3723ae3c7c7a5eddd2",
+      "title": "【轉知】教育部115年度詐騙防制宣導「教育部與內政部致家長的一封信」",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b0923e263e1d251ad1f71df": {
+      "contentHash": "7319a38744a12f0760875aaa644d573cb1991150a9594672b8ff4be6170d61dc",
+      "title": "臺北市立和平高級中學辦理115學年度國中部招生說明會",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b092e85889eda5323ecb30b": {
+      "contentHash": "1aef6c60b77b2f551525d22b731f837b579759e5e0f0ec13df5101b521941ed5",
+      "title": "【轉知】東山國中部校園參訪活動",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b093db3bcad4257fd1f9ca5": {
+      "contentHash": "20846956d5607bdf0b523616a41d346998386e0d4a0dd40300b4044119ff4f9a",
+      "title": "芝山國小「115學年度第1學期數位學習精進方案-B5-1生成式AI與教育應用工作坊」線上研習",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b094c10cbf5b75c080c3191": {
+      "contentHash": "ec2de02053623322721ba4d0770d05178dc5696ab22ca5df6f596bf01dbe857e",
+      "title": "第57屆全國技能競賽分區技能競賽",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b0cee09e9a27b1f2578bcc4": {
+      "contentHash": "048af923e6d22216e64460f1bc02fd8a98bb8c28b5fdf165d14798d9e5d22fd1",
+      "title": "2027 START! AI智慧小車全國競賽",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b0cfc8032207722dbe973a5": {
+      "contentHash": "59855ae05676b33317467d48d124a11e7efd34faf02fd857f488c52643281d01",
+      "title": "【轉知】臺北市116學年度特殊優良教師評選暨教育部師鐸獎初審",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b0d35955677e32f0905fad9": {
+      "contentHash": "510afb322287df62c18599faa9d8cb2e053a9660b4459907e4559fe157ccdb1a",
+      "title": "【轉知】行政院公告修正「毒品之分級及品項」部分分級及品項",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b0e1a11dbbb7c648f52748a": {
+      "contentHash": "70aa1b3e370492757762b10adc7c1f4f2de1ebca4d3660b1b127bd0ce36a5a94",
+      "title": "賀!恭喜本校學生參加 臺北市115學年度學生舞蹈比賽 榮獲多項佳績!",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b0e1ad9dbbb7c648f52b760": {
+      "contentHash": "5919a32b85eb95090d16190e1db4af6edcd0759c8548aa5257e9b7a3f7c119a0",
+      "title": "賀!恭喜本校學生參加 臺北市115學年度國民小學南區運動會田徑競賽 榮獲多項佳績!",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b0e1b6aa2d5da63fd7fead6": {
+      "contentHash": "5119987cfe117d3e0717ed657b1f32494c437e03c21d097ab0834a363db5b5f0",
+      "title": "賀!恭喜本校學生參加 115年臺北市全國中正盃花式滑冰錦標賽 榮獲多項佳績!",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b0e1be3e02ffd6629a4fb42": {
+      "contentHash": "0b058a862748ea062b8c3cc8fd958013cac01c760d6e886615518ea561071f7c",
+      "title": "賀!恭喜 五年四班李易宸 參加 2026臺灣繪果季國產水果趣味繪畫比賽 榮獲高年級組佳作佳績!",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b0e1c352a074364f64f159d": {
+      "contentHash": "c7f96a8ba8f18e63644a8c60938da2d0aa2ef8618ae1b3d0312a323ca4a43db8",
+      "title": "賀!恭喜 六年六班蘇容嫺 參加 115年普特融合競技疊杯錦標賽 榮獲多項佳績!",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b0e9ef0eade4f80c7cb8e92": {
+      "contentHash": "0b3211e2ca0ac88e5fde46e029bb0e51cd37dd265111e1bf1a46ec81b4330f87",
+      "title": "教育部製作「性別平等教育法法規及概念介紹」數位研習課程資訊",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b0f716a908fffaff36c099d": {
+      "contentHash": "6629440b7509f5f3c3842f8d88135ba15e3ee36871fc972584dd229f5afd8860",
+      "title": "運動部辦理「適應運動國際專業培力」適應運動指導專業人才培育計畫",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b0f8f68586021b4271a0e80": {
+      "contentHash": "392eced9a1b6bcfdcd334b93463f9de6188a6c3d59d4d8e8b5edf5294247c781",
+      "title": "115學年度全國新住民語文課程【新故事.織文化】說故事比賽",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b0fb50918b03db64759dc97": {
+      "contentHash": "fd6b9424cfe5b18750f2e04eef04f7e4853b93f276194c3374a7666a72bb124c",
+      "title": "【轉知】法務部有關修復式正義教材紀錄片「回家」使用授權已終止",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b0fb6ed5d252ab6bf112a26": {
+      "contentHash": "5537f2db699cad1d368a45839d864eb17cd3a7e77c98fe1062a275ef581a00aa",
+      "title": "115學年度教育盃國民小學羽球錦標賽",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b0fda3e8a1e0cc3ae91e1c8": {
+      "contentHash": "41402fc8a63337cdb4ebddd065b26de051267320b08097c89ae3ef770d8a86e2",
+      "title": "親子天下辦理2026校園領導力工作坊",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b10bd351805d9f6f24b6d47": {
+      "contentHash": "78491f84b06b696b1f215a02e142ad872d6455940c327bc1ad326fd1c854d66d",
+      "title": "【轉知】國家華語測驗推動工作委員會116年1月「華語文能力測驗」",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b10d5b6c37e7b09de5eeee3": {
+      "contentHash": "2b0d0650fa5d2d9eacb0260633bde6ed66b62f568548be748b0f30550d5812c7",
+      "title": "115年度臺北市AI親子共學嘉年華",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b10d72c9a7e8709d232a417": {
+      "contentHash": "66cf822b290dd872a2b28aa42e26ef4b312bcd7cae6679fa5ceb4767c53dc28b",
+      "title": "臺北市機器人嘉年華",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b10db808d4ec20d7cb491ea": {
+      "contentHash": "6696516597aab2e5132a160b6a39013a761dc4227d5c3164262ed7ba73c0a04c",
+      "title": "115學年度教育盃國民小學五人制足球錦標賽",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b10e5323a0a2c0f88629cea": {
+      "contentHash": "11b14a49d456277adf259502731719efb4db66fad3dca2231b7a46c387956da0",
+      "title": "115學年度第1學期「成年身障者信託管理」親職知能研習",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b10e6754bf5a00d4cb536ff": {
+      "contentHash": "73866e0619e481efb70a7770109078f924d95094b850c7c7617ab84fa915f13a",
+      "title": "116年度寒假SDGs資優體驗營",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b12094d5699d651748c2de4": {
+      "contentHash": "cedb366d66baa49f4713a521fed26fc05ca48fc9497290298fb763300d93cba8",
+      "title": "中小學科學與創新教育實施計畫「子計畫4:STEAM跨領域點子科學大賽(國小組)」",
+      "firstSeenAt": "2026-12-11T08:36:06.600Z",
+      "lastSeenAt": "2026-12-11T08:36:06.600Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b1231a90e37d05bf2fe66d1": {
+      "contentHash": "85718796a1ec3c5eff99056dd1e6b6ce8b47bef59945da7c153c818d9444c535",
+      "title": "2026臺北客莊音樂影像故事《我們在一起了,說自家的故事⋯⋯》音樂會",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b12347f43e86b578b35b47a": {
+      "contentHash": "91c402acaac6f09f58c6ad52fab29eae545fa19d1a7d932f29ca2354c57ff38e",
+      "title": "國立臺灣戲曲學院「奔跑吧!京劇~青春體驗營」",
+      "firstSeenAt": "2026-12-11T08:36:06.600Z",
+      "lastSeenAt": "2026-12-11T08:36:06.600Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b123619f16e26554ae36b17": {
+      "contentHash": "26dcbc97e71e12d11cf258d9599202f0d85769d2e39867f4ea04b50c15ea3316",
+      "title": "國立臺灣師範大學2027年CIEE美國高中生及大學生寄宿家庭招募",
+      "firstSeenAt": "2026-12-11T08:36:06.600Z",
+      "lastSeenAt": "2026-12-11T08:36:06.600Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b139422584205a7ef07598d": {
+      "contentHash": "5260be06b53faea0baafcb3599b1e034b39935bd0b5df278523ee3acbe57863d",
+      "title": "115學年度PaGamO手把手平台初階增能研習",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b1756d0f207be7b7b1e19ad": {
+      "contentHash": "6e01e17020143e51ac5b47fc705f686b74fefe0f5a43ee089f14987af7171e85",
+      "title": "【重要】115學年度第2學期課外社團招生簡章暨報名資訊公告",
+      "firstSeenAt": "2026-12-11T08:36:06.600Z",
+      "lastSeenAt": "2026-12-11T08:36:06.600Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b1766fff107907e9f9ba4e3": {
+      "contentHash": "1f889d79b214de0c0fc28360873294c12370e0ce5f4ab30b63eafa784bd2e42a",
+      "title": "賀!115年度「Cool English 字彙王比賽」得獎名單!",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b176becafa1397fb865a85d": {
+      "contentHash": "a9fbdd1b3bb0113ea17b181ef0fc74c943f2a7722f5d3cec406ce05e7b87ee27",
+      "title": "【轉知】115年國中小戶外教育教材徵集活動",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b177c38b328c78375069eef": {
+      "contentHash": "446d71293293a1a9a7ef94b5feeca994079429b7806512537e88d2b5760ad53d",
+      "title": "臺北市立松山高級工農職業學校「AI導入數位教學示範學校計畫」115學年度第1學期公開觀議課暨專家入校輔導",
+      "firstSeenAt": "2026-12-11T08:36:06.600Z",
+      "lastSeenAt": "2026-12-11T08:36:06.600Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b179215aba29888224bef21": {
+      "contentHash": "b1017d83ba565d4079748d94d2bcd41a3733bd619790134c21200a457d1abcb2",
+      "title": "【轉知】教育部修正「師鐸獎評選及表揚活動實施要點」",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b1792c843f74387d44eb79b": {
+      "contentHash": "930e5529e4b63616fdf5df4b45c922cf86a02532e8d43b6fe338073a0c87d666",
+      "title": "【轉知】教育部有關「高級中等以下學校及幼兒園教師證書」自115年12月1日起發放電子證書",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b17a4eb6dc54d8e936affd3": {
+      "contentHash": "659ad2eafec6e27da0e4c7da7ee41573b27ac8866fbb458e28afd22953af6e25",
+      "title": "115學年寒假課後照顧班招生簡章",
+      "firstSeenAt": "2026-12-11T08:36:06.600Z",
+      "lastSeenAt": "2026-12-11T08:36:06.600Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b17b1d1cd19c6918b748218": {
+      "contentHash": "b7b04533247c0337314f18bc488bba21f4aea31e8ba962e3afd5241aac543592",
+      "title": "116年度教師心靈活水(第1-2期)工作坊",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b17badbcb85568b926774bb": {
+      "contentHash": "cbeb7efc847bbcd34b469916ac01a6e54762e67713637cb73e29bfdb99899687",
+      "title": "臺灣漁業經濟發展協會「漁村學生獎學金實施要點」",
+      "firstSeenAt": "2026-12-11T08:36:06.600Z",
+      "lastSeenAt": "2026-12-11T08:36:06.600Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b189d7865579fc38f60892d": {
+      "contentHash": "acc31ec3b38bae87675952f1f29900e3e83d308e0ac205af7d8749c68bfe0144",
+      "title": "115學年度教育盃國民小學桌球錦標賽",
+      "firstSeenAt": "2026-12-11T08:36:06.600Z",
+      "lastSeenAt": "2026-12-11T08:36:06.600Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b18b64d79ec0cca97b9370c": {
+      "contentHash": "20746c4425103882e52de40a4d3482ea5da5971077f2955038e26f40f916d46a",
+      "title": "【轉知】臺北市辦理116年度教育部教學卓越獎初選",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b18cb1da56efed1439418bb": {
+      "contentHash": "3910037e942740baaea8ea8e4f15a2abc5133f23072a27e1b934280d9c465808",
+      "title": "新興科技中心辦理115學年度第1學期教師研習部分場次延期",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b19036eeac3badd3e6f4052": {
+      "contentHash": "a81962508b825b0a44e21c2e828328bda4ed9b226215e37a08b0edb6e647df21",
+      "title": "國立臺灣師範大學(下稱臺師大)辦理「2027 AI數感盃:新詩圖文暨創意出題」競賽研習",
+      "firstSeenAt": "2026-12-11T08:36:06.600Z",
+      "lastSeenAt": "2026-12-11T08:36:06.600Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b191208406487e0fa6ae1bb": {
+      "contentHash": "71cf885048071971a2434a37f982e1fff61299a4fcc2bde4d49c69e1bd49e5ae",
+      "title": "【轉知】116年度客語能力各級認證相關資訊",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b1913d1d02ec8e10cc03c6c": {
+      "contentHash": "8ead6f4943f6da2cb15e9101dc77a058b8526a3597c43b9f93a932b58e0d0f1b",
+      "title": "【轉知】高級中等以下學校及幼兒園英文版教師證明書及英文版教師資格認可證明文件申請作業要點",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b19ff0c4a52ec11e75963a0": {
+      "contentHash": "2559c332f9886212193d906b16a57a20792b678e00d37efa9a88b1c604d26614",
+      "title": "【轉知】國民及學前教育署115學年度第2學期徵聘商借教師辦理技職教育或雙語教育相關業務相關業務",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b1b7f795b101eecb44d81c5": {
+      "contentHash": "644efd8ebe196a4aa2120927c8e7a4c8625c195b78b9c107cb07752c741e5b26",
+      "title": "親子天下「桂冠2026創新線上小聚-SEL教學不卡關!如何從概念設計走向課堂實踐」",
+      "firstSeenAt": "2026-12-11T08:36:06.600Z",
+      "lastSeenAt": "2026-12-11T08:36:06.600Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b1b960bdf66bbf14859af93": {
+      "contentHash": "2d276ef9ed8bae7abe69a445114a127fd4bfd4b0ca9d92071c946b8d35163ed4",
+      "title": "115學年度上學期十一月份升級綠精靈學生名單",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b1b963a0e1de5f27b0c975a": {
+      "contentHash": "b5bede0785b579ea1bfd130a9e73c5d20c17cf48e07c4f6dd12cb28d9e78827f",
+      "title": "115學年度上學期十一月份升級藍騎士學生名單",
+      "firstSeenAt": "2026-12-11T08:36:00.999Z",
+      "lastSeenAt": "2026-12-11T08:36:00.999Z"
     }
   }
 }

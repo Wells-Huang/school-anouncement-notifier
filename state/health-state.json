@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-11T08:36:00.999Z",
+  "lastRunAt": "2026-12-11T08:36:00.999Z",
+  "lastRunId": "72f89951-bfb7-4e59-925d-b46121c80ae7",
+  "lastStatus": "relevant_found",
+  "lastHealthy": true,
+  "lastSuccessfulScanAt": "2026-12-11T08:36:00.999Z",
+  "lastSuccessfulTaipeiDate": "2026-12-11",
+  "consecutiveFailures": 0,
+  "firstFailureAt": "",
+  "lastFailureAt": "",
+  "lastFailureReason": "",
+  "lastFailureSignature": "",
+  "activeIncident": false,
+  "alertCount": 0,
+  "lastAlertSentAt": "",
+  "lastRecoverySentAt": "2026-12-11T08:36:00.999Z"
+}
