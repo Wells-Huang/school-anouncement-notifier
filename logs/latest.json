@@ -1,13 +1,13 @@
 {
-  "runId": "98ec7a58-72ae-48d3-a7c9-d7d4c5af1c77",
+  "runId": "98518bb1-db0d-48d6-91dc-330229218a44",
   "scanMode": "rss",
   "execution": {
-    "startedAtUtc": "2026-12-12T14:55:12.303Z",
-    "completedAtUtc": "2026-12-12T14:55:16.244Z",
-    "executedAtTaipei": "2026/12/12 22:55:12",
+    "startedAtUtc": "2026-12-12T20:00:48.969Z",
+    "completedAtUtc": "2026-12-12T20:00:53.347Z",
+    "executedAtTaipei": "2026/12/13 04:00:48",
     "timezone": "Asia/Taipei",
-    "windowStartUtc": "2026-12-11T05:55:12.302Z",
-    "windowEndUtc": "2026-12-12T14:55:12.302Z"
+    "windowStartUtc": "2026-12-11T20:00:48.969Z",
+    "windowEndUtc": "2026-12-12T20:00:48.969Z"
   },
   "source": {
     "pageUrl": "https://www.gtes.tp.edu.tw/nss/p/index"
@@ -60,80 +60,23 @@
   },
   "counts": {
     "scanned": 739,
-    "recent24h": 3,
+    "recent24h": 0,
     "contentUpdated": 0,
-    "relevant": 1,
+    "relevant": 0,
     "newRelevant": 0,
-    "alreadySent": 1,
+    "alreadySent": 0,
     "sameVersionDuplicates": 0,
-    "skipped": 2,
+    "skipped": 0,
     "duplicatesRemoved": 0,
     "detailAttempts": 0,
     "detailSuccesses": 0,
     "detailFailures": 0
   },
-  "relevantAnnouncements": [
-    {
-      "relevant": true,
-      "bucket": "今天必看",
-      "priority": "高",
-      "title": "親子天下「桂冠2026創新線上小聚-SEL教學不卡關!如何從概念設計走向課堂實踐」",
-      "publishedDate": "2026/12/11",
-      "updatedDate": "2026/12/11",
-      "category": "研習進修",
-      "unit": "",
-      "reason": "提到親子；屬於活動、閱讀，與小五學生或家長的安排有關。",
-      "action": "若女兒有興趣，請查看簡章、資格與期限，再決定是否報名或準備作品。",
-      "deadline": "無明確截止日期",
-      "importantDates": [
-        {
-          "date": "2027/01/23",
-          "context": "●活動名稱:2026創新線上小聚:SEL教學不卡關!如何從概 念設計走向課堂實踐 ●時間:2027/1/23(六) 10:00~12:00 ●形式:線上zoom,報名成功後會發送參與連結 ●報名費用"
-        }
-      ],
-      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b1b7f795b101eecb44d81c5?vector=private&static=false",
-      "summary": "當 SEL越來越受到重視,許多一線教師與教育工作者在課堂上也有了明確的需求與課題: 該如何引導國小孩子在日常生活中覺察情緒? 如何將抽象的 SEL 概念融入現有的課堂教學與學習中?",
-      "matchedKeywords": [
-        "親子",
-        "報名",
-        "注意事項",
-        "閱讀"
-      ],
-      "exclusionMatches": [],
-      "expired": false,
-      "detailRead": true,
-      "datePrecision": "date-only",
-      "contentHash": "644efd8ebe196a4aa2120927c8e7a4c8625c195b78b9c107cb07752c741e5b26",
-      "contentUpdated": false,
-      "attachments": []
-    }
-  ],
+  "relevantAnnouncements": [],
   "emailAnnouncements": [],
-  "alreadySentAnnouncements": [
-    {
-      "title": "親子天下「桂冠2026創新線上小聚-SEL教學不卡關!如何從概念設計走向課堂實踐」",
-      "publishedDate": "2026/12/11",
-      "updatedDate": "2026/12/11",
-      "category": "研習進修",
-      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b1b7f795b101eecb44d81c5?vector=private&static=false",
-      "firstSentAt": "2026-12-11T08:36:06.600Z",
-      "lastSentAt": "2026-12-11T08:36:06.612Z",
-      "reason": "相同原始公告連結與更新日期已成功寄送"
-    }
-  ],
+  "alreadySentAnnouncements": [],
   "sameVersionDuplicateAnnouncements": [],
-  "skippedAnnouncements": [
-    {
-      "title": "115學年度上學期十一月份升級藍騎士學生名單",
-      "category": "校務公告",
-      "reason": "未達相關條件"
-    },
-    {
-      "title": "115學年度上學期十一月份升級綠精靈學生名單",
-      "category": "校務公告",
-      "reason": "未達相關條件"
-    }
-  ],
+  "skippedAnnouncements": [],
   "rss": {
     "success": true,
     "sourceUrl": "9 category RSS feeds",
@@ -148,7 +91,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Sat, 12 Dec 2026 14:55:13 GMT",
+        "lastBuildDate": "Sat, 12 Dec 2026 20:00:50 GMT",
         "attempts": 1
       },
       {
@@ -158,7 +101,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Sat, 12 Dec 2026 14:55:14 GMT",
+        "lastBuildDate": "Sat, 12 Dec 2026 20:00:51 GMT",
         "attempts": 1
       },
       {
@@ -168,7 +111,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Sat, 12 Dec 2026 14:55:14 GMT",
+        "lastBuildDate": "Sat, 12 Dec 2026 20:00:51 GMT",
         "attempts": 1
       },
       {
@@ -178,7 +121,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Sat, 12 Dec 2026 14:55:14 GMT",
+        "lastBuildDate": "Sat, 12 Dec 2026 20:00:51 GMT",
         "attempts": 1
       },
       {
@@ -188,7 +131,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Sat, 12 Dec 2026 14:55:15 GMT",
+        "lastBuildDate": "Sat, 12 Dec 2026 20:00:52 GMT",
         "attempts": 1
       },
       {
@@ -198,7 +141,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Sat, 12 Dec 2026 14:55:15 GMT",
+        "lastBuildDate": "Sat, 12 Dec 2026 20:00:52 GMT",
         "attempts": 1
       },
       {
@@ -208,7 +151,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Sat, 12 Dec 2026 14:55:15 GMT",
+        "lastBuildDate": "Sat, 12 Dec 2026 20:00:52 GMT",
         "attempts": 1
       },
       {
@@ -218,7 +161,7 @@
         "success": true,
         "status": 200,
         "itemCount": 29,
-        "lastBuildDate": "Sat, 12 Dec 2026 14:55:15 GMT",
+        "lastBuildDate": "Sat, 12 Dec 2026 20:00:53 GMT",
         "attempts": 1
       },
       {
@@ -228,26 +171,26 @@
         "success": true,
         "status": 200,
         "itemCount": 10,
-        "lastBuildDate": "Sat, 12 Dec 2026 14:55:16 GMT",
+        "lastBuildDate": "Sat, 12 Dec 2026 20:00:53 GMT",
         "attempts": 1
       }
     ],
-    "lastBuildDate": "Sat, 12 Dec 2026 14:55:13 GMT",
+    "lastBuildDate": "Sat, 12 Dec 2026 20:00:50 GMT",
     "fallbackUsed": false
   },
   "recovery": {
     "baseLookbackHours": 24,
-    "effectiveLookbackHours": 33,
-    "catchupApplied": true,
-    "gapHours": 30.32,
+    "effectiveLookbackHours": 24,
+    "catchupApplied": false,
+    "gapHours": 5.09,
     "cappedByMaxCatchup": false,
-    "lastSuccessfulScanAt": "2026-12-11T08:36:00.999Z",
+    "lastSuccessfulScanAt": "2026-12-12T14:55:12.302Z",
     "rssFallbackUsed": false
   },
   "email": {
     "attempted": false,
     "sent": false,
-    "reason": "符合條件公告皆已成功通知；僅記錄 log，不重複寄送"
+    "reason": "今日無相關公告；僅記錄 log，不寄送掃描狀態信"
   },
   "sentState": {
     "path": "state/sent-announcements.json",
@@ -256,23 +199,23 @@
     "readError": "",
     "recordsBeforeImport": 323,
     "recordsAfterImport": 323,
-    "historicalLogsRead": 121,
+    "historicalLogsRead": 122,
     "historicalSuccessfulLogs": 75,
     "historicalVersionsImported": 0,
-    "historicalVersionsRefreshed": 10,
+    "historicalVersionsRefreshed": 0,
     "historyErrors": [],
     "markedAfterEmailSuccess": 0,
     "recordsAfterRun": 323,
     "contentHashesUpdated": 0,
     "contentHashesPruned": 0,
     "contentHashesTotal": 132,
-    "saved": true,
+    "saved": false,
     "saveError": "",
-    "saveNeeded": true,
-    "saveReason": "已儲存已寄送狀態"
+    "saveNeeded": false,
+    "saveReason": "已寄送狀態無變更"
   },
-  "status": "already_notified",
-  "noEmailReason": "符合條件公告皆已成功通知；僅記錄 log，不重複寄送",
+  "status": "no_related_announcements",
+  "noEmailReason": "今日無相關公告；僅記錄 log，不寄送掃描狀態信",
   "failureReason": "",
   "health": {
     "healthy": true,
@@ -285,7 +228,7 @@
     "consecutiveFailures": 0,
     "activeIncident": false,
     "firstFailureAt": "",
-    "lastSuccessfulScanAt": "2026-12-12T14:55:12.302Z",
+    "lastSuccessfulScanAt": "2026-12-12T20:00:48.969Z",
     "stateLoadedFromFile": true,
     "bootstrappedFromLogs": false,
     "stateReadError": "",
@@ -299,7 +242,7 @@
     "reason": "掃描正常且無進行中的異常事件"
   },
   "logFiles": {
-    "archivePath": "/home/runner/work/school-anouncement-notifier/school-anouncement-notifier/logs/2026-12-12/scan-2026-12-12-225512-98ec7a58-72ae-48d3-a7c9-d7d4c5af1c77.json",
+    "archivePath": "/home/runner/work/school-anouncement-notifier/school-anouncement-notifier/logs/2026-12-13/scan-2026-12-13-040048-98518bb1-db0d-48d6-91dc-330229218a44.json",
     "latestPath": "/home/runner/work/school-anouncement-notifier/school-anouncement-notifier/logs/latest.json"
   }
 }
