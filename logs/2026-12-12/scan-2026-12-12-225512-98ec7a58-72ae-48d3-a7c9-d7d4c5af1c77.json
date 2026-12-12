@@ -1,0 +1,305 @@
+{
+  "runId": "98ec7a58-72ae-48d3-a7c9-d7d4c5af1c77",
+  "scanMode": "rss",
+  "execution": {
+    "startedAtUtc": "2026-12-12T14:55:12.303Z",
+    "completedAtUtc": "2026-12-12T14:55:16.244Z",
+    "executedAtTaipei": "2026/12/12 22:55:12",
+    "timezone": "Asia/Taipei",
+    "windowStartUtc": "2026-12-11T05:55:12.302Z",
+    "windowEndUtc": "2026-12-12T14:55:12.302Z"
+  },
+  "source": {
+    "pageUrl": "https://www.gtes.tp.edu.tw/nss/p/index"
+  },
+  "methods": [
+    "RSS (9 categories)"
+  ],
+  "page": {
+    "opened": true,
+    "renderedPageSuccess": true,
+    "announcementListSuccess": true,
+    "responseStatus": 200,
+    "loadAttempts": 1,
+    "layoutMode": "rss-9-categories",
+    "jsShellDetected": false,
+    "jsShellSummary": "",
+    "rssUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=sNYL9UH2305&vector=private&static=false",
+    "rssSuccess": true,
+    "rssAnySuccess": true,
+    "rssFeedsRequested": 9,
+    "rssFeedsSucceeded": 9,
+    "rssItemCount": 739,
+    "rssError": "",
+    "searchEngineBackup": null
+  },
+  "categories": {
+    "requested": [
+      "榮譽榜",
+      "校務公告",
+      "獎補助資訊",
+      "公文公告",
+      "活動/競賽",
+      "研習進修",
+      "人事服務",
+      "音樂班聯招",
+      "教師甄選"
+    ],
+    "successful": [
+      "榮譽榜",
+      "校務公告",
+      "獎補助資訊",
+      "公文公告",
+      "活動/競賽",
+      "研習進修",
+      "人事服務",
+      "音樂班聯招",
+      "教師甄選"
+    ],
+    "failed": []
+  },
+  "counts": {
+    "scanned": 739,
+    "recent24h": 3,
+    "contentUpdated": 0,
+    "relevant": 1,
+    "newRelevant": 0,
+    "alreadySent": 1,
+    "sameVersionDuplicates": 0,
+    "skipped": 2,
+    "duplicatesRemoved": 0,
+    "detailAttempts": 0,
+    "detailSuccesses": 0,
+    "detailFailures": 0
+  },
+  "relevantAnnouncements": [
+    {
+      "relevant": true,
+      "bucket": "今天必看",
+      "priority": "高",
+      "title": "親子天下「桂冠2026創新線上小聚-SEL教學不卡關!如何從概念設計走向課堂實踐」",
+      "publishedDate": "2026/12/11",
+      "updatedDate": "2026/12/11",
+      "category": "研習進修",
+      "unit": "",
+      "reason": "提到親子；屬於活動、閱讀，與小五學生或家長的安排有關。",
+      "action": "若女兒有興趣，請查看簡章、資格與期限，再決定是否報名或準備作品。",
+      "deadline": "無明確截止日期",
+      "importantDates": [
+        {
+          "date": "2027/01/23",
+          "context": "●活動名稱:2026創新線上小聚:SEL教學不卡關!如何從概 念設計走向課堂實踐 ●時間:2027/1/23(六) 10:00~12:00 ●形式:線上zoom,報名成功後會發送參與連結 ●報名費用"
+        }
+      ],
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b1b7f795b101eecb44d81c5?vector=private&static=false",
+      "summary": "當 SEL越來越受到重視,許多一線教師與教育工作者在課堂上也有了明確的需求與課題: 該如何引導國小孩子在日常生活中覺察情緒? 如何將抽象的 SEL 概念融入現有的課堂教學與學習中?",
+      "matchedKeywords": [
+        "親子",
+        "報名",
+        "注意事項",
+        "閱讀"
+      ],
+      "exclusionMatches": [],
+      "expired": false,
+      "detailRead": true,
+      "datePrecision": "date-only",
+      "contentHash": "644efd8ebe196a4aa2120927c8e7a4c8625c195b78b9c107cb07752c741e5b26",
+      "contentUpdated": false,
+      "attachments": []
+    }
+  ],
+  "emailAnnouncements": [],
+  "alreadySentAnnouncements": [
+    {
+      "title": "親子天下「桂冠2026創新線上小聚-SEL教學不卡關!如何從概念設計走向課堂實踐」",
+      "publishedDate": "2026/12/11",
+      "updatedDate": "2026/12/11",
+      "category": "研習進修",
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b1b7f795b101eecb44d81c5?vector=private&static=false",
+      "firstSentAt": "2026-12-11T08:36:06.600Z",
+      "lastSentAt": "2026-12-11T08:36:06.612Z",
+      "reason": "相同原始公告連結與更新日期已成功寄送"
+    }
+  ],
+  "sameVersionDuplicateAnnouncements": [],
+  "skippedAnnouncements": [
+    {
+      "title": "115學年度上學期十一月份升級藍騎士學生名單",
+      "category": "校務公告",
+      "reason": "未達相關條件"
+    },
+    {
+      "title": "115學年度上學期十一月份升級綠精靈學生名單",
+      "category": "校務公告",
+      "reason": "未達相關條件"
+    }
+  ],
+  "rss": {
+    "success": true,
+    "sourceUrl": "9 category RSS feeds",
+    "itemCount": 739,
+    "feedsRequested": 9,
+    "feedsSucceeded": 9,
+    "feeds": [
+      {
+        "category": "榮譽榜",
+        "feedId": "sNYL9UH2305",
+        "sourceUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=sNYL9UH2305&vector=private&static=false",
+        "success": true,
+        "status": 200,
+        "itemCount": 100,
+        "lastBuildDate": "Sat, 12 Dec 2026 14:55:13 GMT",
+        "attempts": 1
+      },
+      {
+        "category": "校務公告",
+        "feedId": "95PXGjq3979",
+        "sourceUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=95PXGjq3979&vector=private&static=false",
+        "success": true,
+        "status": 200,
+        "itemCount": 100,
+        "lastBuildDate": "Sat, 12 Dec 2026 14:55:14 GMT",
+        "attempts": 1
+      },
+      {
+        "category": "獎補助資訊",
+        "feedId": "Vm6nnlI2161",
+        "sourceUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=Vm6nnlI2161&vector=private&static=false",
+        "success": true,
+        "status": 200,
+        "itemCount": 100,
+        "lastBuildDate": "Sat, 12 Dec 2026 14:55:14 GMT",
+        "attempts": 1
+      },
+      {
+        "category": "公文公告",
+        "feedId": "Hu8gUdk3979",
+        "sourceUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=Hu8gUdk3979&vector=private&static=false",
+        "success": true,
+        "status": 200,
+        "itemCount": 100,
+        "lastBuildDate": "Sat, 12 Dec 2026 14:55:14 GMT",
+        "attempts": 1
+      },
+      {
+        "category": "活動/競賽",
+        "feedId": "kXDwJ9n3979",
+        "sourceUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=kXDwJ9n3979&vector=private&static=false",
+        "success": true,
+        "status": 200,
+        "itemCount": 100,
+        "lastBuildDate": "Sat, 12 Dec 2026 14:55:15 GMT",
+        "attempts": 1
+      },
+      {
+        "category": "研習進修",
+        "feedId": "aat9lsX3979",
+        "sourceUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=aat9lsX3979&vector=private&static=false",
+        "success": true,
+        "status": 200,
+        "itemCount": 100,
+        "lastBuildDate": "Sat, 12 Dec 2026 14:55:15 GMT",
+        "attempts": 1
+      },
+      {
+        "category": "人事服務",
+        "feedId": "81zyXD27774",
+        "sourceUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=81zyXD27774&vector=private&static=false",
+        "success": true,
+        "status": 200,
+        "itemCount": 100,
+        "lastBuildDate": "Sat, 12 Dec 2026 14:55:15 GMT",
+        "attempts": 1
+      },
+      {
+        "category": "音樂班聯招",
+        "feedId": "UJ1gWuT7619",
+        "sourceUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=UJ1gWuT7619&vector=private&static=false",
+        "success": true,
+        "status": 200,
+        "itemCount": 29,
+        "lastBuildDate": "Sat, 12 Dec 2026 14:55:15 GMT",
+        "attempts": 1
+      },
+      {
+        "category": "教師甄選",
+        "feedId": "aX20QyZ5090",
+        "sourceUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=aX20QyZ5090&vector=private&static=false",
+        "success": true,
+        "status": 200,
+        "itemCount": 10,
+        "lastBuildDate": "Sat, 12 Dec 2026 14:55:16 GMT",
+        "attempts": 1
+      }
+    ],
+    "lastBuildDate": "Sat, 12 Dec 2026 14:55:13 GMT",
+    "fallbackUsed": false
+  },
+  "recovery": {
+    "baseLookbackHours": 24,
+    "effectiveLookbackHours": 33,
+    "catchupApplied": true,
+    "gapHours": 30.32,
+    "cappedByMaxCatchup": false,
+    "lastSuccessfulScanAt": "2026-12-11T08:36:00.999Z",
+    "rssFallbackUsed": false
+  },
+  "email": {
+    "attempted": false,
+    "sent": false,
+    "reason": "符合條件公告皆已成功通知；僅記錄 log，不重複寄送"
+  },
+  "sentState": {
+    "path": "state/sent-announcements.json",
+    "loadedFromFile": true,
+    "safeToSend": true,
+    "readError": "",
+    "recordsBeforeImport": 323,
+    "recordsAfterImport": 323,
+    "historicalLogsRead": 121,
+    "historicalSuccessfulLogs": 75,
+    "historicalVersionsImported": 0,
+    "historicalVersionsRefreshed": 10,
+    "historyErrors": [],
+    "markedAfterEmailSuccess": 0,
+    "recordsAfterRun": 323,
+    "contentHashesUpdated": 0,
+    "contentHashesPruned": 0,
+    "contentHashesTotal": 132,
+    "saved": true,
+    "saveError": "",
+    "saveNeeded": true,
+    "saveReason": "已儲存已寄送狀態"
+  },
+  "status": "already_notified",
+  "noEmailReason": "符合條件公告皆已成功通知；僅記錄 log，不重複寄送",
+  "failureReason": "",
+  "health": {
+    "healthy": true,
+    "degraded": false,
+    "domChangedSuspected": false,
+    "failureSignature": "",
+    "summary": "掃描正常完成",
+    "issues": [],
+    "warnings": [],
+    "consecutiveFailures": 0,
+    "activeIncident": false,
+    "firstFailureAt": "",
+    "lastSuccessfulScanAt": "2026-12-12T14:55:12.302Z",
+    "stateLoadedFromFile": true,
+    "bootstrappedFromLogs": false,
+    "stateReadError": "",
+    "stateSaved": true,
+    "stateSaveError": ""
+  },
+  "alert": {
+    "action": "none",
+    "attempted": false,
+    "sent": false,
+    "reason": "掃描正常且無進行中的異常事件"
+  },
+  "logFiles": {
+    "archivePath": "/home/runner/work/school-anouncement-notifier/school-anouncement-notifier/logs/2026-12-12/scan-2026-12-12-225512-98ec7a58-72ae-48d3-a7c9-d7d4c5af1c77.json",
+    "latestPath": "/home/runner/work/school-anouncement-notifier/school-anouncement-notifier/logs/latest.json"
+  }
+}

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T08:36:06.600Z",
+  "updatedAt": "2026-12-11T08:36:06.612Z",
   "sentVersions": {
     "02affe8f00ab7e0c649fae927c13fb8082df3240df10ea74a454196d4eebc3d1": {
       "title": "115學年度第1學期臺北酷課雲多元增能培力班",
@@ -55,8 +55,8 @@
       "identityType": "originalUrl",
       "contentHash": "26dcbc97e71e12d11cf258d9599202f0d85769d2e39867f4ea04b50c15ea3316",
       "firstSentAt": "2026-12-11T08:36:06.600Z",
-      "lastSentAt": "2026-12-11T08:36:06.600Z",
-      "source": "smtp"
+      "lastSentAt": "2026-12-11T08:36:06.612Z",
+      "source": "log:logs/2026-12-11/scan-2026-12-11-163600-72f89951-bfb7-4e59-925d-b46121c80ae7.json"
     },
     "05ceb7188ebd597a01b660b668f6479bb9b52bc2e9649706a23da0222ccf0fb0": {
       "title": "臺北市立大學「116年度寒假兒童冬令營」",
@@ -276,8 +276,8 @@
       "identityType": "originalUrl",
       "contentHash": "cbeb7efc847bbcd34b469916ac01a6e54762e67713637cb73e29bfdb99899687",
       "firstSentAt": "2026-12-11T08:36:06.600Z",
-      "lastSentAt": "2026-12-11T08:36:06.600Z",
-      "source": "smtp"
+      "lastSentAt": "2026-12-11T08:36:06.612Z",
+      "source": "log:logs/2026-12-11/scan-2026-12-11-163600-72f89951-bfb7-4e59-925d-b46121c80ae7.json"
     },
     "18952ca9383da6df5fb993296b8cd99af1371b3cc85cf8d6eb0b5d2291fcf06d": {
       "title": "【轉知】財團法人靖娟兒童安全文教基金會OK繃兒童服務中心辦理「115年兒少交通事故處理推廣座談」",
@@ -387,8 +387,8 @@
       "identityType": "originalUrl",
       "contentHash": "6e01e17020143e51ac5b47fc705f686b74fefe0f5a43ee089f14987af7171e85",
       "firstSentAt": "2026-12-11T08:36:06.600Z",
-      "lastSentAt": "2026-12-11T08:36:06.600Z",
-      "source": "smtp"
+      "lastSentAt": "2026-12-11T08:36:06.612Z",
+      "source": "log:logs/2026-12-11/scan-2026-12-11-163600-72f89951-bfb7-4e59-925d-b46121c80ae7.json"
     },
     "203cf5e4937af3f2e936bec7dcb97a0e3ba944e9370d6533b75c4aa50f72588b": {
       "title": "115 年臺北市全國學校盃西洋棋團體錦標賽",
@@ -432,8 +432,8 @@
       "identityType": "originalUrl",
       "contentHash": "644efd8ebe196a4aa2120927c8e7a4c8625c195b78b9c107cb07752c741e5b26",
       "firstSentAt": "2026-12-11T08:36:06.600Z",
-      "lastSentAt": "2026-12-11T08:36:06.600Z",
-      "source": "smtp"
+      "lastSentAt": "2026-12-11T08:36:06.612Z",
+      "source": "log:logs/2026-12-11/scan-2026-12-11-163600-72f89951-bfb7-4e59-925d-b46121c80ae7.json"
     },
     "2238d659bc515591aeeaf4f94ae3633b2b2485d4d75c65272700f6ebc2d1965b": {
       "title": "物聯網智慧家電技術教學中心-國中職業試探課程",
@@ -1247,8 +1247,8 @@
       "identityType": "originalUrl",
       "contentHash": "91c402acaac6f09f58c6ad52fab29eae545fa19d1a7d932f29ca2354c57ff38e",
       "firstSentAt": "2026-12-11T08:36:06.600Z",
-      "lastSentAt": "2026-12-11T08:36:06.600Z",
-      "source": "smtp"
+      "lastSentAt": "2026-12-11T08:36:06.612Z",
+      "source": "log:logs/2026-12-11/scan-2026-12-11-163600-72f89951-bfb7-4e59-925d-b46121c80ae7.json"
     },
     "5674a263b91f61ad2d15cb1d1f0a6f4dd61ad7e10215b388031b334186d63801": {
       "title": "115學年度第一學期校內國語文競賽實施日程及計畫",
@@ -1886,8 +1886,8 @@
       "identityType": "originalUrl",
       "contentHash": "659ad2eafec6e27da0e4c7da7ee41573b27ac8866fbb458e28afd22953af6e25",
       "firstSentAt": "2026-12-11T08:36:06.600Z",
-      "lastSentAt": "2026-12-11T08:36:06.600Z",
-      "source": "smtp"
+      "lastSentAt": "2026-12-11T08:36:06.612Z",
+      "source": "log:logs/2026-12-11/scan-2026-12-11-163600-72f89951-bfb7-4e59-925d-b46121c80ae7.json"
     },
     "801115089c5d1636c5ae3c13f8fd3a1087931b201abf05c7b61af4d767d627e5": {
       "title": "「Sowal語你爭霸!115年原住民族語線上遊戲電競賽」簡章",
@@ -2569,8 +2569,8 @@
       "identityType": "originalUrl",
       "contentHash": "a81962508b825b0a44e21c2e828328bda4ed9b226215e37a08b0edb6e647df21",
       "firstSentAt": "2026-12-11T08:36:06.600Z",
-      "lastSentAt": "2026-12-11T08:36:06.600Z",
-      "source": "smtp"
+      "lastSentAt": "2026-12-11T08:36:06.612Z",
+      "source": "log:logs/2026-12-11/scan-2026-12-11-163600-72f89951-bfb7-4e59-925d-b46121c80ae7.json"
     },
     "af91778dd97b526c00f62fb9b97c26c20e462a57e4be7e9c95af70eb5bc895ea": {
       "title": "2027臺北兒童月系列活動「微夢想的旅行」計畫",
@@ -2669,8 +2669,8 @@
       "identityType": "originalUrl",
       "contentHash": "446d71293293a1a9a7ef94b5feeca994079429b7806512537e88d2b5760ad53d",
       "firstSentAt": "2026-12-11T08:36:06.600Z",
-      "lastSentAt": "2026-12-11T08:36:06.600Z",
-      "source": "smtp"
+      "lastSentAt": "2026-12-11T08:36:06.612Z",
+      "source": "log:logs/2026-12-11/scan-2026-12-11-163600-72f89951-bfb7-4e59-925d-b46121c80ae7.json"
     },
     "b3250bec3fa093f982cb9f32719155a8fa741288b261e4e9d3945a3516ff74ca": {
       "title": "臺北市115學年度教育盃中小學圍棋錦標賽",
@@ -2934,8 +2934,8 @@
       "identityType": "originalUrl",
       "contentHash": "cedb366d66baa49f4713a521fed26fc05ca48fc9497290298fb763300d93cba8",
       "firstSentAt": "2026-12-11T08:36:06.600Z",
-      "lastSentAt": "2026-12-11T08:36:06.600Z",
-      "source": "smtp"
+      "lastSentAt": "2026-12-11T08:36:06.612Z",
+      "source": "log:logs/2026-12-11/scan-2026-12-11-163600-72f89951-bfb7-4e59-925d-b46121c80ae7.json"
     },
     "c736d59e2e78d59c0ed7b135de8eb3c541b6811aa43116dbca6b56710af8ae20": {
       "title": "「115學年度原住民族文化與科學展覽會」活動",
@@ -3012,8 +3012,8 @@
       "identityType": "originalUrl",
       "contentHash": "acc31ec3b38bae87675952f1f29900e3e83d308e0ac205af7d8749c68bfe0144",
       "firstSentAt": "2026-12-11T08:36:06.600Z",
-      "lastSentAt": "2026-12-11T08:36:06.600Z",
-      "source": "smtp"
+      "lastSentAt": "2026-12-11T08:36:06.612Z",
+      "source": "log:logs/2026-12-11/scan-2026-12-11-163600-72f89951-bfb7-4e59-925d-b46121c80ae7.json"
     },
     "cd1d9eb564e761576fa6ff2b4b203dcd191eb905161462d2c7b359ffc5c992e8": {
       "title": "蒲公英希望基金會「蒲公英情緒教育研習營」,歡迎對情緒教育有興趣的老師、家長報名參加~",
