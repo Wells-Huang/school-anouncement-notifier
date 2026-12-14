@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T14:29:48.749Z",
+  "updatedAt": "2026-12-14T14:29:48.753Z",
   "sentVersions": {
     "01043480e16869b2b63254dc037fb2cb6516152871990bea8e1bc9399b4f0c7a": {
       "title": "【轉知】機器人微課程手冊",
@@ -11,8 +11,8 @@
       "identityType": "originalUrl",
       "contentHash": "9f3b6e8b7166b2cb730b2cedfaf1cd2ed2cf7a72e6b399a33d7d5d003990ed57",
       "firstSentAt": "2026-12-14T14:29:48.749Z",
-      "lastSentAt": "2026-12-14T14:29:48.749Z",
-      "source": "smtp"
+      "lastSentAt": "2026-12-14T14:29:48.753Z",
+      "source": "log:logs/2026-12-14/scan-2026-12-14-222943-cf6a6661-536e-47e4-902a-2f11f283a3db.json"
     },
     "02affe8f00ab7e0c649fae927c13fb8082df3240df10ea74a454196d4eebc3d1": {
       "title": "115學年度第1學期臺北酷課雲多元增能培力班",
@@ -145,8 +145,8 @@
       "identityType": "originalUrl",
       "contentHash": "50ef0f4440a8c639b6ca881cd29cae11c08cd6117a287a01a6f2ff0111870666",
       "firstSentAt": "2026-12-14T14:29:48.749Z",
-      "lastSentAt": "2026-12-14T14:29:48.749Z",
-      "source": "smtp"
+      "lastSentAt": "2026-12-14T14:29:48.753Z",
+      "source": "log:logs/2026-12-14/scan-2026-12-14-222943-cf6a6661-536e-47e4-902a-2f11f283a3db.json"
     },
     "0cad5f3c411a7d8987b338f5882ea1e590cc68639de78ce9c2f6bef0332655d0": {
       "title": "臺北市政府115年度兒童及少年運動教學安全保障課程",
@@ -776,8 +776,8 @@
       "identityType": "originalUrl",
       "contentHash": "36538f5328aa20c59b29a90126a61f4580bb47907ad70078143489805ddbf286",
       "firstSentAt": "2026-12-14T14:29:48.749Z",
-      "lastSentAt": "2026-12-14T14:29:48.749Z",
-      "source": "smtp"
+      "lastSentAt": "2026-12-14T14:29:48.753Z",
+      "source": "log:logs/2026-12-14/scan-2026-12-14-222943-cf6a6661-536e-47e4-902a-2f11f283a3db.json"
     },
     "35f1178597a3d7617fc51f2ad3a5b499b86f9609bfc9042607c0a95b7f277360": {
       "title": "115學年度第73屆畢業紀念冊封面及畢業典禮邀請卡設計徵稿活動",
