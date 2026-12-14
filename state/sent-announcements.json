@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T08:36:06.612Z",
+  "updatedAt": "2026-12-14T14:29:48.749Z",
   "sentVersions": {
+    "01043480e16869b2b63254dc037fb2cb6516152871990bea8e1bc9399b4f0c7a": {
+      "title": "【轉知】機器人微課程手冊",
+      "category": "公文公告",
+      "publishedDate": "2026/12/14",
+      "updatedDate": "2026/12/14",
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b1f5f2087b57fc72391c1bf",
+      "identityType": "originalUrl",
+      "contentHash": "9f3b6e8b7166b2cb730b2cedfaf1cd2ed2cf7a72e6b399a33d7d5d003990ed57",
+      "firstSentAt": "2026-12-14T14:29:48.749Z",
+      "lastSentAt": "2026-12-14T14:29:48.749Z",
+      "source": "smtp"
+    },
     "02affe8f00ab7e0c649fae927c13fb8082df3240df10ea74a454196d4eebc3d1": {
       "title": "115學年度第1學期臺北酷課雲多元增能培力班",
       "category": "活動/競賽",
@@ -123,6 +135,18 @@
       "firstSentAt": "2026-11-03T06:13:41.327Z",
       "lastSentAt": "2026-11-03T06:13:41.330Z",
       "source": "log:logs/2026-11-03/scan-2026-11-03-141048-df05fd69-bc7a-4bbd-b213-272b56e2d367.json"
+    },
+    "0c8c8e4fba6f216d9f91cb299423a7f2aaec76b601a5a6869f4d5a47d581e811": {
+      "title": "實踐大學 2026寄宿家庭線上講座",
+      "category": "活動/競賽",
+      "publishedDate": "2026/12/14",
+      "updatedDate": "2026/12/14",
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b1fbd801270aae0aeabefc6",
+      "identityType": "originalUrl",
+      "contentHash": "50ef0f4440a8c639b6ca881cd29cae11c08cd6117a287a01a6f2ff0111870666",
+      "firstSentAt": "2026-12-14T14:29:48.749Z",
+      "lastSentAt": "2026-12-14T14:29:48.749Z",
+      "source": "smtp"
     },
     "0cad5f3c411a7d8987b338f5882ea1e590cc68639de78ce9c2f6bef0332655d0": {
       "title": "臺北市政府115年度兒童及少年運動教學安全保障課程",
@@ -742,6 +766,18 @@
       "firstSentAt": "2026-09-16T04:25:51.070Z",
       "lastSentAt": "2026-09-16T04:25:51.072Z",
       "source": "log:logs/2026-09-16/scan-2026-09-16-122252-32c58700-c326-4940-b60a-5157e0c80572.json"
+    },
+    "35417b65ee3ab74e5bfe49e79c1fca8402cfe2e23d4112a13f310cab0076c647": {
+      "title": "國立科學工藝博物館(下稱科工館)承辦教育部國 民及學前教育署(下稱國教署)「115學年度科技教育創意實作競賽-科技任務組」",
+      "category": "活動/競賽",
+      "publishedDate": "2026/12/14",
+      "updatedDate": "2026/12/14",
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b1f5f7f7f36afc457e41e67",
+      "identityType": "originalUrl",
+      "contentHash": "36538f5328aa20c59b29a90126a61f4580bb47907ad70078143489805ddbf286",
+      "firstSentAt": "2026-12-14T14:29:48.749Z",
+      "lastSentAt": "2026-12-14T14:29:48.749Z",
+      "source": "smtp"
     },
     "35f1178597a3d7617fc51f2ad3a5b499b86f9609bfc9042607c0a95b7f277360": {
       "title": "115學年度第73屆畢業紀念冊封面及畢業典禮邀請卡設計徵稿活動",
@@ -4358,6 +4394,42 @@
       "title": "115學年度上學期十一月份升級藍騎士學生名單",
       "firstSeenAt": "2026-12-11T08:36:00.999Z",
       "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b1f5f2087b57fc72391c1bf": {
+      "contentHash": "9f3b6e8b7166b2cb730b2cedfaf1cd2ed2cf7a72e6b399a33d7d5d003990ed57",
+      "title": "【轉知】機器人微課程手冊",
+      "firstSeenAt": "2026-12-14T14:29:48.749Z",
+      "lastSeenAt": "2026-12-14T14:29:48.749Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b1f5f7f7f36afc457e41e67": {
+      "contentHash": "36538f5328aa20c59b29a90126a61f4580bb47907ad70078143489805ddbf286",
+      "title": "國立科學工藝博物館(下稱科工館)承辦教育部國 民及學前教育署(下稱國教署)「115學年度科技教育創意實作競賽-科技任務組」",
+      "firstSeenAt": "2026-12-14T14:29:48.749Z",
+      "lastSeenAt": "2026-12-14T14:29:48.749Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b1f6a2df6b4fac9edeeef3f": {
+      "contentHash": "d4b8313aca8652ecbc54016f5f93b3a2273b37f03f15f2453a920d6d8aa984f0",
+      "title": "臺北市獨輪車協會辦理「臺北市各級學校獨輪車運動推廣暨師資培訓研習計畫」",
+      "firstSeenAt": "2026-12-14T14:29:43.506Z",
+      "lastSeenAt": "2026-12-14T14:29:43.506Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b1f6bce1a095fca061458a0": {
+      "contentHash": "50ee274071fa45e5419e1a0c49b70f62c45441c985bd7e3a437766278d074472",
+      "title": "國立臺灣師範大學辦理「2026年美感教育教師國際參訪計畫」之返國經驗交流分享會",
+      "firstSeenAt": "2026-12-14T14:29:43.506Z",
+      "lastSeenAt": "2026-12-14T14:29:43.506Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b1fbb8b4739b9e11a66138f": {
+      "contentHash": "ff01144583a570732bef432e776b0677312afe56921a11118410d5ff0f346fba",
+      "title": "賀!恭喜本校飛盤隊於115年臺北市中正盃飛盤錦標賽榮獲多項佳績!",
+      "firstSeenAt": "2026-12-14T14:29:43.506Z",
+      "lastSeenAt": "2026-12-14T14:29:43.506Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b1fbd801270aae0aeabefc6": {
+      "contentHash": "50ef0f4440a8c639b6ca881cd29cae11c08cd6117a287a01a6f2ff0111870666",
+      "title": "實踐大學 2026寄宿家庭線上講座",
+      "firstSeenAt": "2026-12-14T14:29:48.749Z",
+      "lastSeenAt": "2026-12-14T14:29:48.749Z"
     }
   }
 }

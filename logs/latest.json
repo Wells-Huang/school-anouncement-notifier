@@ -1,13 +1,13 @@
 {
-  "runId": "bd6c298c-2a60-4e28-acab-ef954f18cdb6",
+  "runId": "cf6a6661-536e-47e4-902a-2f11f283a3db",
   "scanMode": "rss",
   "execution": {
-    "startedAtUtc": "2026-12-13T19:27:38.386Z",
-    "completedAtUtc": "2026-12-13T19:27:42.743Z",
-    "executedAtTaipei": "2026/12/14 03:27:38",
+    "startedAtUtc": "2026-12-14T14:29:43.506Z",
+    "completedAtUtc": "2026-12-14T14:29:48.753Z",
+    "executedAtTaipei": "2026/12/14 22:29:43",
     "timezone": "Asia/Taipei",
-    "windowStartUtc": "2026-12-12T19:27:38.386Z",
-    "windowEndUtc": "2026-12-13T19:27:38.386Z"
+    "windowStartUtc": "2026-12-13T14:29:43.506Z",
+    "windowEndUtc": "2026-12-14T14:29:43.506Z"
   },
   "source": {
     "pageUrl": "https://www.gtes.tp.edu.tw/nss/p/index"
@@ -60,23 +60,269 @@
   },
   "counts": {
     "scanned": 739,
-    "recent24h": 0,
+    "recent24h": 6,
     "contentUpdated": 0,
-    "relevant": 0,
-    "newRelevant": 0,
+    "relevant": 3,
+    "newRelevant": 3,
     "alreadySent": 0,
     "sameVersionDuplicates": 0,
-    "skipped": 0,
+    "skipped": 3,
     "duplicatesRemoved": 0,
     "detailAttempts": 0,
     "detailSuccesses": 0,
     "detailFailures": 0
   },
-  "relevantAnnouncements": [],
-  "emailAnnouncements": [],
+  "relevantAnnouncements": [
+    {
+      "relevant": true,
+      "bucket": "今天必看",
+      "priority": "高",
+      "title": "國立科學工藝博物館(下稱科工館)承辦教育部國 民及學前教育署(下稱國教署)「115學年度科技教育創意實作競賽-科技任務組」",
+      "publishedDate": "2026/12/14",
+      "updatedDate": "2026/12/14",
+      "category": "活動/競賽",
+      "unit": "",
+      "reason": "提到學生；屬於科學、資訊；有重要日期：2027/01/14，與小五學生或家長的安排有關。",
+      "action": "請留意2027/01/14前的報名、繳費、回覆或收件要求，並依原公告辦理。",
+      "deadline": "2027/01/14",
+      "importantDates": [
+        {
+          "date": "2026/01/14",
+          "context": "優勝者將獲頒教育部國民及學前教育署獎狀。 三、本競賽採網路報名,報名時間自即日起至116年1月14日(星期四)下午5時止,詳細競賽資訊請見 網頁 。 四、檢附競賽電子海報1份,本競賽倘有疑義"
+        },
+        {
+          "date": "2026/12/04",
+          "context": "及學前教育署(下稱國教署)「115學年度科技教育創意實作競賽-科技任務組」 一、依據科工館115年12月4日館教字第1156260493號辦理。 二、旨揭競賽係由教育部國民及學前教育署主辦,由科工館"
+        },
+        {
+          "date": "2026/12/04",
+          "context": "育署(下稱國教署)「115學年度科技教育創意實作競賽-科技任務組」 一、依據科工館115年12月4日館教字第1156260493號辦理。 二、旨揭競賽係由教育部國民及學前教育署主辦,由科工館"
+        },
+        {
+          "date": "2027/01/14",
+          "context": "校組隊,優勝者將獲頒教育部國民及學前教育署獎狀。 三、本競賽採網路報名,報名時間自即日起至116年1月14日(星期四)下午5時止,詳細競賽資訊請見 網頁 。 四、檢附競賽電子海報1份,本競賽倘有疑義"
+        }
+      ],
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b1f5f7f7f36afc457e41e67?vector=private&static=false",
+      "summary": "一、依據科工館115年12月4日館教字第1156260493號辦理。 二、旨揭競賽係由教育部國民及學前教育署主辦,由科工館與國立高雄師範大學共同承辦之全國性競賽,邀請全國國中及國小學生參與,將科技領域習得之相關知識與技能發揮於競賽中,參賽團隊可跨校組隊,優勝者將獲頒教育部國民及學前教育署獎狀。",
+      "matchedKeywords": [
+        "學生",
+        "報名",
+        "科學",
+        "資訊"
+      ],
+      "exclusionMatches": [],
+      "expired": false,
+      "detailRead": true,
+      "datePrecision": "timestamp",
+      "contentHash": "36538f5328aa20c59b29a90126a61f4580bb47907ad70078143489805ddbf286",
+      "contentUpdated": false,
+      "attachments": [
+        "競賽電子海報.jpg"
+      ]
+    },
+    {
+      "relevant": true,
+      "bucket": "今天必看",
+      "priority": "高",
+      "title": "實踐大學 2026寄宿家庭線上講座",
+      "publishedDate": "2026/12/14",
+      "updatedDate": "2026/12/14",
+      "category": "活動/競賽",
+      "unit": "",
+      "reason": "提到學生；屬於活動，與小五學生或家長的安排有關。",
+      "action": "若女兒有興趣，請查看簡章、資格與期限，再決定是否報名或準備作品。",
+      "deadline": "無明確截止日期",
+      "importantDates": [
+        {
+          "date": "2026/12/19",
+          "context": "臺灣傳統文化介紹及跨文化溝通經驗分 享,以協助寄宿家庭順利接待外國學生。 (一)活動日期:115年12月19日(星期六)。 (二)活動方式:採線上方式進行,講座連結將另行通知報名者。 (三)活動對象:"
+        },
+        {
+          "date": "2026/12/19",
+          "context": "文化介紹及跨文化溝通經驗分 享,以協助寄宿家庭順利接待外國學生。 (一)活動日期:115年12月19日(星期六)。 (二)活動方式:採線上方式進行,講座連結將另行通知報名者。 (三)活動對象:"
+        }
+      ],
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b1fbd801270aae0aeabefc6?vector=private&static=false",
+      "summary": "為增進寄宿家庭之跨文化溝通能力,並協助有意接待外國學生之家庭了解相關文化交流及生活相處技巧,實踐大學特辦理2026寄宿家庭線上講座,期能透過臺灣傳統文化介紹及跨文化溝通經驗分 享,以協助寄宿家庭順利接待外國學生。 (一)活動日期:115年12月19日(星期六)。",
+      "matchedKeywords": [
+        "學生",
+        "報名"
+      ],
+      "exclusionMatches": [],
+      "expired": false,
+      "detailRead": true,
+      "datePrecision": "timestamp",
+      "contentHash": "50ef0f4440a8c639b6ca881cd29cae11c08cd6117a287a01a6f2ff0111870666",
+      "contentUpdated": false,
+      "attachments": [
+        "「2026寄宿家庭線上講座」活動海報電子檔.pdf"
+      ]
+    },
+    {
+      "relevant": true,
+      "bucket": "適合女兒參加",
+      "priority": "中",
+      "title": "【轉知】機器人微課程手冊",
+      "publishedDate": "2026/12/14",
+      "updatedDate": "2026/12/14",
+      "category": "公文公告",
+      "unit": "",
+      "reason": "提到學生；屬於課程，與小五學生或家長的安排有關。",
+      "action": "若女兒有興趣，請查看簡章、資格與期限，再決定是否報名或準備作品。",
+      "deadline": "無明確截止日期",
+      "importantDates": [],
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b1f5f2087b57fc72391c1bf?vector=private&static=false",
+      "summary": "一、依據「臺北市機器人微課程實施計畫」辦理。 二、為培養學生科技素養與跨域整合能力,本局出版「臺北市國小國中機器人微課程手冊」,建構國小至國中縱向銜接之科技教育架構,結合STEAM教育精神與生活情境,採任務導向引導學生掌握感測器應用、控制邏輯、程式設計及工程問題解決等核心概念。",
+      "matchedKeywords": [
+        "學生"
+      ],
+      "exclusionMatches": [],
+      "expired": false,
+      "detailRead": true,
+      "datePrecision": "timestamp",
+      "contentHash": "9f3b6e8b7166b2cb730b2cedfaf1cd2ed2cf7a72e6b399a33d7d5d003990ed57",
+      "contentUpdated": false,
+      "attachments": [
+        "臺北市國小國中機器人微課程手冊.pdf"
+      ]
+    }
+  ],
+  "emailAnnouncements": [
+    {
+      "relevant": true,
+      "bucket": "今天必看",
+      "priority": "高",
+      "title": "國立科學工藝博物館(下稱科工館)承辦教育部國 民及學前教育署(下稱國教署)「115學年度科技教育創意實作競賽-科技任務組」",
+      "publishedDate": "2026/12/14",
+      "updatedDate": "2026/12/14",
+      "category": "活動/競賽",
+      "unit": "",
+      "reason": "提到學生；屬於科學、資訊；有重要日期：2027/01/14，與小五學生或家長的安排有關。",
+      "action": "請留意2027/01/14前的報名、繳費、回覆或收件要求，並依原公告辦理。",
+      "deadline": "2027/01/14",
+      "importantDates": [
+        {
+          "date": "2026/01/14",
+          "context": "優勝者將獲頒教育部國民及學前教育署獎狀。 三、本競賽採網路報名,報名時間自即日起至116年1月14日(星期四)下午5時止,詳細競賽資訊請見 網頁 。 四、檢附競賽電子海報1份,本競賽倘有疑義"
+        },
+        {
+          "date": "2026/12/04",
+          "context": "及學前教育署(下稱國教署)「115學年度科技教育創意實作競賽-科技任務組」 一、依據科工館115年12月4日館教字第1156260493號辦理。 二、旨揭競賽係由教育部國民及學前教育署主辦,由科工館"
+        },
+        {
+          "date": "2026/12/04",
+          "context": "育署(下稱國教署)「115學年度科技教育創意實作競賽-科技任務組」 一、依據科工館115年12月4日館教字第1156260493號辦理。 二、旨揭競賽係由教育部國民及學前教育署主辦,由科工館"
+        },
+        {
+          "date": "2027/01/14",
+          "context": "校組隊,優勝者將獲頒教育部國民及學前教育署獎狀。 三、本競賽採網路報名,報名時間自即日起至116年1月14日(星期四)下午5時止,詳細競賽資訊請見 網頁 。 四、檢附競賽電子海報1份,本競賽倘有疑義"
+        }
+      ],
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b1f5f7f7f36afc457e41e67?vector=private&static=false",
+      "summary": "一、依據科工館115年12月4日館教字第1156260493號辦理。 二、旨揭競賽係由教育部國民及學前教育署主辦,由科工館與國立高雄師範大學共同承辦之全國性競賽,邀請全國國中及國小學生參與,將科技領域習得之相關知識與技能發揮於競賽中,參賽團隊可跨校組隊,優勝者將獲頒教育部國民及學前教育署獎狀。",
+      "matchedKeywords": [
+        "學生",
+        "報名",
+        "科學",
+        "資訊"
+      ],
+      "exclusionMatches": [],
+      "expired": false,
+      "detailRead": true,
+      "datePrecision": "timestamp",
+      "contentHash": "36538f5328aa20c59b29a90126a61f4580bb47907ad70078143489805ddbf286",
+      "contentUpdated": false,
+      "attachments": [
+        "競賽電子海報.jpg"
+      ]
+    },
+    {
+      "relevant": true,
+      "bucket": "今天必看",
+      "priority": "高",
+      "title": "實踐大學 2026寄宿家庭線上講座",
+      "publishedDate": "2026/12/14",
+      "updatedDate": "2026/12/14",
+      "category": "活動/競賽",
+      "unit": "",
+      "reason": "提到學生；屬於活動，與小五學生或家長的安排有關。",
+      "action": "若女兒有興趣，請查看簡章、資格與期限，再決定是否報名或準備作品。",
+      "deadline": "無明確截止日期",
+      "importantDates": [
+        {
+          "date": "2026/12/19",
+          "context": "臺灣傳統文化介紹及跨文化溝通經驗分 享,以協助寄宿家庭順利接待外國學生。 (一)活動日期:115年12月19日(星期六)。 (二)活動方式:採線上方式進行,講座連結將另行通知報名者。 (三)活動對象:"
+        },
+        {
+          "date": "2026/12/19",
+          "context": "文化介紹及跨文化溝通經驗分 享,以協助寄宿家庭順利接待外國學生。 (一)活動日期:115年12月19日(星期六)。 (二)活動方式:採線上方式進行,講座連結將另行通知報名者。 (三)活動對象:"
+        }
+      ],
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b1fbd801270aae0aeabefc6?vector=private&static=false",
+      "summary": "為增進寄宿家庭之跨文化溝通能力,並協助有意接待外國學生之家庭了解相關文化交流及生活相處技巧,實踐大學特辦理2026寄宿家庭線上講座,期能透過臺灣傳統文化介紹及跨文化溝通經驗分 享,以協助寄宿家庭順利接待外國學生。 (一)活動日期:115年12月19日(星期六)。",
+      "matchedKeywords": [
+        "學生",
+        "報名"
+      ],
+      "exclusionMatches": [],
+      "expired": false,
+      "detailRead": true,
+      "datePrecision": "timestamp",
+      "contentHash": "50ef0f4440a8c639b6ca881cd29cae11c08cd6117a287a01a6f2ff0111870666",
+      "contentUpdated": false,
+      "attachments": [
+        "「2026寄宿家庭線上講座」活動海報電子檔.pdf"
+      ]
+    },
+    {
+      "relevant": true,
+      "bucket": "適合女兒參加",
+      "priority": "中",
+      "title": "【轉知】機器人微課程手冊",
+      "publishedDate": "2026/12/14",
+      "updatedDate": "2026/12/14",
+      "category": "公文公告",
+      "unit": "",
+      "reason": "提到學生；屬於課程，與小五學生或家長的安排有關。",
+      "action": "若女兒有興趣，請查看簡章、資格與期限，再決定是否報名或準備作品。",
+      "deadline": "無明確截止日期",
+      "importantDates": [],
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b1f5f2087b57fc72391c1bf?vector=private&static=false",
+      "summary": "一、依據「臺北市機器人微課程實施計畫」辦理。 二、為培養學生科技素養與跨域整合能力,本局出版「臺北市國小國中機器人微課程手冊」,建構國小至國中縱向銜接之科技教育架構,結合STEAM教育精神與生活情境,採任務導向引導學生掌握感測器應用、控制邏輯、程式設計及工程問題解決等核心概念。",
+      "matchedKeywords": [
+        "學生"
+      ],
+      "exclusionMatches": [],
+      "expired": false,
+      "detailRead": true,
+      "datePrecision": "timestamp",
+      "contentHash": "9f3b6e8b7166b2cb730b2cedfaf1cd2ed2cf7a72e6b399a33d7d5d003990ed57",
+      "contentUpdated": false,
+      "attachments": [
+        "臺北市國小國中機器人微課程手冊.pdf"
+      ]
+    }
+  ],
   "alreadySentAnnouncements": [],
   "sameVersionDuplicateAnnouncements": [],
-  "skippedAnnouncements": [],
+  "skippedAnnouncements": [
+    {
+      "title": "賀!恭喜本校飛盤隊於115年臺北市中正盃飛盤錦標賽榮獲多項佳績!",
+      "category": "榮譽榜",
+      "reason": "未達相關條件"
+    },
+    {
+      "title": "國立臺灣師範大學辦理「2026年美感教育教師國際參訪計畫」之返國經驗交流分享會",
+      "category": "研習進修",
+      "reason": "未達相關條件"
+    },
+    {
+      "title": "臺北市獨輪車協會辦理「臺北市各級學校獨輪車運動推廣暨師資培訓研習計畫」",
+      "category": "研習進修",
+      "reason": "未達相關條件"
+    }
+  ],
   "rss": {
     "success": true,
     "sourceUrl": "9 category RSS feeds",
@@ -91,7 +337,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Sun, 13 Dec 2026 19:27:40 GMT",
+        "lastBuildDate": "Mon, 14 Dec 2026 14:29:44 GMT",
         "attempts": 1
       },
       {
@@ -101,7 +347,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Sun, 13 Dec 2026 19:27:40 GMT",
+        "lastBuildDate": "Mon, 14 Dec 2026 14:29:45 GMT",
         "attempts": 1
       },
       {
@@ -111,7 +357,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Sun, 13 Dec 2026 19:27:41 GMT",
+        "lastBuildDate": "Mon, 14 Dec 2026 14:29:45 GMT",
         "attempts": 1
       },
       {
@@ -121,7 +367,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Sun, 13 Dec 2026 19:27:41 GMT",
+        "lastBuildDate": "Mon, 14 Dec 2026 14:29:46 GMT",
         "attempts": 1
       },
       {
@@ -131,7 +377,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Sun, 13 Dec 2026 19:27:41 GMT",
+        "lastBuildDate": "Mon, 14 Dec 2026 14:29:46 GMT",
         "attempts": 1
       },
       {
@@ -141,7 +387,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Sun, 13 Dec 2026 19:27:41 GMT",
+        "lastBuildDate": "Mon, 14 Dec 2026 14:29:46 GMT",
         "attempts": 1
       },
       {
@@ -151,7 +397,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Sun, 13 Dec 2026 19:27:42 GMT",
+        "lastBuildDate": "Mon, 14 Dec 2026 14:29:46 GMT",
         "attempts": 1
       },
       {
@@ -161,7 +407,7 @@
         "success": true,
         "status": 200,
         "itemCount": 29,
-        "lastBuildDate": "Sun, 13 Dec 2026 19:27:42 GMT",
+        "lastBuildDate": "Mon, 14 Dec 2026 14:29:47 GMT",
         "attempts": 1
       },
       {
@@ -171,26 +417,28 @@
         "success": true,
         "status": 200,
         "itemCount": 10,
-        "lastBuildDate": "Sun, 13 Dec 2026 19:27:42 GMT",
+        "lastBuildDate": "Mon, 14 Dec 2026 14:29:47 GMT",
         "attempts": 1
       }
     ],
-    "lastBuildDate": "Sun, 13 Dec 2026 19:27:40 GMT",
+    "lastBuildDate": "Mon, 14 Dec 2026 14:29:44 GMT",
     "fallbackUsed": false
   },
   "recovery": {
     "baseLookbackHours": 24,
     "effectiveLookbackHours": 24,
     "catchupApplied": false,
-    "gapHours": 5.86,
+    "gapHours": 19.03,
     "cappedByMaxCatchup": false,
-    "lastSuccessfulScanAt": "2026-12-13T13:36:18.962Z",
+    "lastSuccessfulScanAt": "2026-12-13T19:27:38.386Z",
     "rssFallbackUsed": false
   },
   "email": {
-    "attempted": false,
-    "sent": false,
-    "reason": "今日無相關公告；僅記錄 log，不寄送掃描狀態信"
+    "attempted": true,
+    "sent": true,
+    "attempts": 1,
+    "provider": "Gmail SMTP",
+    "response": "250 2.0.0 OK  1797258588 6a1803df08f44-92407c8ab2esm36344076d6.39 - gsmtp"
   },
   "sentState": {
     "path": "state/sent-announcements.json",
@@ -199,23 +447,23 @@
     "readError": "",
     "recordsBeforeImport": 323,
     "recordsAfterImport": 323,
-    "historicalLogsRead": 124,
+    "historicalLogsRead": 125,
     "historicalSuccessfulLogs": 75,
     "historicalVersionsImported": 0,
     "historicalVersionsRefreshed": 0,
     "historyErrors": [],
-    "markedAfterEmailSuccess": 0,
-    "recordsAfterRun": 323,
-    "contentHashesUpdated": 0,
+    "markedAfterEmailSuccess": 3,
+    "recordsAfterRun": 326,
+    "contentHashesUpdated": 3,
     "contentHashesPruned": 0,
-    "contentHashesTotal": 132,
-    "saved": false,
+    "contentHashesTotal": 138,
+    "saved": true,
     "saveError": "",
-    "saveNeeded": false,
-    "saveReason": "已寄送狀態無變更"
+    "saveNeeded": true,
+    "saveReason": "已儲存已寄送狀態"
   },
-  "status": "no_related_announcements",
-  "noEmailReason": "今日無相關公告；僅記錄 log，不寄送掃描狀態信",
+  "status": "relevant_found",
+  "noEmailReason": "",
   "failureReason": "",
   "health": {
     "healthy": true,
@@ -228,7 +476,7 @@
     "consecutiveFailures": 0,
     "activeIncident": false,
     "firstFailureAt": "",
-    "lastSuccessfulScanAt": "2026-12-13T19:27:38.386Z",
+    "lastSuccessfulScanAt": "2026-12-14T14:29:43.506Z",
     "stateLoadedFromFile": true,
     "bootstrappedFromLogs": false,
     "stateReadError": "",
@@ -242,7 +490,7 @@
     "reason": "掃描正常且無進行中的異常事件"
   },
   "logFiles": {
-    "archivePath": "/home/runner/work/school-anouncement-notifier/school-anouncement-notifier/logs/2026-12-14/scan-2026-12-14-032738-bd6c298c-2a60-4e28-acab-ef954f18cdb6.json",
+    "archivePath": "/home/runner/work/school-anouncement-notifier/school-anouncement-notifier/logs/2026-12-14/scan-2026-12-14-222943-cf6a6661-536e-47e4-902a-2f11f283a3db.json",
     "latestPath": "/home/runner/work/school-anouncement-notifier/school-anouncement-notifier/logs/latest.json"
   }
 }
