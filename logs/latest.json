@@ -1,13 +1,13 @@
 {
-  "runId": "8fefd846-16b2-423e-a08c-c896cab278a0",
+  "runId": "cc91f6e3-795e-461b-97cd-ce714525a3ce",
   "scanMode": "rss",
   "execution": {
-    "startedAtUtc": "2026-12-18T05:37:22.540Z",
-    "completedAtUtc": "2026-12-18T05:37:27.514Z",
-    "executedAtTaipei": "2026/12/18 13:37:22",
+    "startedAtUtc": "2026-12-19T05:27:27.865Z",
+    "completedAtUtc": "2026-12-19T05:27:34.697Z",
+    "executedAtTaipei": "2026/12/19 13:27:27",
     "timezone": "Asia/Taipei",
-    "windowStartUtc": "2026-12-17T05:37:22.540Z",
-    "windowEndUtc": "2026-12-18T05:37:22.540Z"
+    "windowStartUtc": "2026-12-18T05:27:27.864Z",
+    "windowEndUtc": "2026-12-19T05:27:27.864Z"
   },
   "source": {
     "pageUrl": "https://www.gtes.tp.edu.tw/nss/p/index"
@@ -60,13 +60,13 @@
   },
   "counts": {
     "scanned": 739,
-    "recent24h": 7,
-    "contentUpdated": 2,
-    "relevant": 3,
-    "newRelevant": 2,
+    "recent24h": 4,
+    "contentUpdated": 1,
+    "relevant": 2,
+    "newRelevant": 1,
     "alreadySent": 1,
     "sameVersionDuplicates": 0,
-    "skipped": 4,
+    "skipped": 2,
     "duplicatesRemoved": 0,
     "detailAttempts": 0,
     "detailSuccesses": 0,
@@ -116,7 +116,7 @@
       "exclusionMatches": [],
       "expired": false,
       "detailRead": true,
-      "datePrecision": "timestamp",
+      "datePrecision": "date-only",
       "contentHash": "4a13b1cff966c4cfad1ab7f5299d6aed909306f00fa7368c00113a54b0efdb44",
       "contentUpdated": false,
       "attachments": [
@@ -125,275 +125,108 @@
     },
     {
       "relevant": true,
-      "bucket": "今天必看",
-      "priority": "高",
-      "title": "【轉知】東山國中部校園參訪活動",
-      "publishedDate": "2026/12/17",
-      "updatedDate": "2026/12/17",
-      "category": "公文公告",
+      "bucket": "適合女兒參加",
+      "priority": "中",
+      "title": "115第一學期古亭國小圖書館「許願書單募集活動」",
+      "publishedDate": "2026/12/16",
+      "updatedDate": "2026/12/16",
+      "category": "校務公告",
       "unit": "",
-      "reason": "提到學生、家長；屬於活動、課程，與小五學生或家長的安排有關。",
+      "reason": "【內容已更新】提到書包；屬於活動、閱讀；涉及書包，與小五學生或家長的安排有關。",
       "action": "若女兒有興趣，請查看簡章、資格與期限，再決定是否報名或準備作品。",
       "deadline": "無明確截止日期",
       "importantDates": [
         {
-          "date": "2026/01/17",
-          "context": ",讓家長深入了解本校辦學特色及學習環境。 三、活動相關資訊如下: (一)活動時間:116年01月17日(星期日)08時40分至11時10 分。 (二)活動地點:臺北市私立東山高級中學 (三)參"
+          "date": "2026/12/23",
+          "context": "快樂,邀請大家一起支持圖書館充實館藏,讓更多孩子享受閱讀的樂趣。 【活動資訊】 活動日期:115年12月23日 活動單位:古亭國小校門帳篷區 【參與方式】 歡迎個人或與朋友一同響應,認捐許願書單中的書"
         },
         {
-          "date": "2027/01/17",
-          "context": "校園巡禮,讓家長深入了解本校辦學特色及學習環境。 三、活動相關資訊如下: (一)活動時間:116年01月17日(星期日)08時40分至11時10 分。 (二)活動地點:臺北市私立東山高級中學 (三)參"
+          "date": "2026/12/23",
+          "context": "請大家一起支持圖書館充實館藏,讓更多孩子享受閱讀的樂趣。 【活動資訊】 活動日期:115年12月23日 活動單位:古亭國小校門帳篷區 【參與方式】 歡迎個人或與朋友一同響應,認捐許願書單中的書"
         }
       ],
-      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2331d9f707b1b3d217859b?vector=private&static=false",
-      "summary": "一、為協助國小五、六年級學生及家長了解本校辦學理念、課程規劃及校園環境,增進對國中階段學習生活之認識,特辦理旨揭參訪活動。 二、活動當日將安排本校課程整體規劃介紹、校內活動與作息說明及校園巡禮,讓家長深入了解本校辦學特色及學習環境。",
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2253ea9867bc79673c55d9?vector=private&static=false",
+      "summary": "古亭國小圖書館「許願書單募集活動」 【活動主旨】 分享書籍、分享快樂,邀請大家一起支持圖書館充實館藏,讓更多孩子享受閱讀的樂趣。 【活動資訊】 活動日期:115年12月23日 活動單位:古亭國小校門帳篷區 【參與方式】 歡迎個人或與朋友一同響應,認捐許願書單中的書籍,為孩子們增添閱讀資源,也留下共同支持閱讀的美好印記。",
       "matchedKeywords": [
-        "學生",
-        "家長",
-        "報名",
-        "資訊"
-      ],
-      "exclusionMatches": [],
-      "expired": false,
-      "detailRead": true,
-      "datePrecision": "date-only",
-      "contentHash": "4ad926632ca2ac1cb716f7d58d38e9397540f1c65909feffdc46052888312ed3",
-      "contentUpdated": false,
-      "attachments": [
-        "活動DM.pdf",
-        "報名QR code.jpg"
-      ]
-    },
-    {
-      "relevant": true,
-      "bucket": "今天必看",
-      "priority": "高",
-      "title": "115學年度教育盃國民小學桌球錦標賽",
-      "publishedDate": "2026/12/09",
-      "updatedDate": "2026/12/09",
-      "category": "活動/競賽",
-      "unit": "",
-      "reason": "【內容已更新】提到學生；屬於比賽、資訊；有重要日期：2027/01/15，與小五學生或家長的安排有關。",
-      "action": "請留意2027/01/15前的報名、繳費、回覆或收件要求，並依原公告辦理。",
-      "deadline": "2027/01/15",
-      "importantDates": [
-        {
-          "date": "2026/01/15",
-          "context": "星期六)至3月19日(星期五)。 (二)報名日期:115年12月28日(星期一)至116年1月15日(星期五)下午5時截止,請參賽學校務必於報名期限內完成報名,報名截止後一概不得增刪、修改報"
-        },
-        {
-          "date": "2026/02/12",
-          "context": "7樓(臺北市松山區南京東路四段10號)。 (四)領隊及抽籤會議日期(不另函通知):116年2月12日(星期五)上午9時30分於敦化國小敦樸樓2樓展演廳舉行,未出席者由承辦單位代為抽籤,不得異"
-        },
-        {
-          "date": "2026/03/13",
-          "context": "學桌球競技實力,本局委請敦化國小承辦旨揭賽事,相關資訊摘要如下: (一)比賽日期:116年3月13日(星期六)至3月19日(星期五)。 (二)報名日期:115年12月28日(星期一)至116"
-        },
-        {
-          "date": "2026/03/19",
-          "context": "請敦化國小承辦旨揭賽事,相關資訊摘要如下: (一)比賽日期:116年3月13日(星期六)至3月19日(星期五)。 (二)報名日期:115年12月28日(星期一)至116年1月15日(星期五)"
-        },
-        {
-          "date": "2026/12/04",
-          "context": "115學年度教育盃國民小學桌球錦標賽 一、依據臺北市松山區敦化國民小學115年12月4日北市敦小學字第1159009249號函辦理。 二、為提升本市國民小學桌球競技實力,本局委請"
-        },
-        {
-          "date": "2026/12/28",
-          "context": ": (一)比賽日期:116年3月13日(星期六)至3月19日(星期五)。 (二)報名日期:115年12月28日(星期一)至116年1月15日(星期五)下午5時截止,請參賽學校務必於報名期限內完成報名,"
-        },
-        {
-          "date": "2026/12/28",
-          "context": ")比賽日期:116年3月13日(星期六)至3月19日(星期五)。 (二)報名日期:115年12月28日(星期一)至116年1月15日(星期五)下午5時截止,請參賽學校務必於報名期限內完成報名,"
-        },
-        {
-          "date": "2027/01/15",
-          "context": "13日(星期六)至3月19日(星期五)。 (二)報名日期:115年12月28日(星期一)至116年1月15日(星期五)下午5時截止,請參賽學校務必於報名期限內完成報名,報名截止後一概不得增刪、修改報"
-        },
-        {
-          "date": "2027/02/12",
-          "context": "北體育館7樓(臺北市松山區南京東路四段10號)。 (四)領隊及抽籤會議日期(不另函通知):116年2月12日(星期五)上午9時30分於敦化國小敦樸樓2樓展演廳舉行,未出席者由承辦單位代為抽籤,不得異"
-        },
-        {
-          "date": "2027/03/13",
-          "context": "市國民小學桌球競技實力,本局委請敦化國小承辦旨揭賽事,相關資訊摘要如下: (一)比賽日期:116年3月13日(星期六)至3月19日(星期五)。 (二)報名日期:115年12月28日(星期一)至116"
-        }
-      ],
-      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b189d7865579fc38f60892d?vector=private&static=false",
-      "summary": "一、依據臺北市松山區敦化國民小學115年12月4日北市敦小學字第1159009249號函辦理。 二、為提升本市國民小學桌球競技實力,本局委請敦化國小承辦旨揭賽事,相關資訊摘要如下: (一)比賽日期:116年3月13日(星期六)至3月19日(星期五)。",
-      "matchedKeywords": [
-        "學生",
-        "報名",
-        "期限",
-        "比賽",
-        "資訊"
+        "注意事項",
+        "閱讀",
+        "資訊",
+        "書包"
       ],
       "exclusionMatches": [],
       "expired": false,
       "detailRead": true,
       "datePrecision": "content-hash",
-      "contentHash": "12eecd5ea8486d500128ad96d7dbc9870c71ac43f67eb9f7c8ae3e71abcd91f9",
+      "contentHash": "6ac8720d2d051cf2711e1462b51fbfc3ec95c59b63a03f27ea7e94bd40c6e5fe",
       "contentUpdated": true,
       "attachments": [
-        "競賽規程(修改).pdf"
+        "1151223募書海報.pdf"
       ]
     }
   ],
   "emailAnnouncements": [
     {
       "relevant": true,
-      "bucket": "今天必看",
-      "priority": "高",
-      "title": "【轉知】116年度教育部「中小學教師教學創新行動計畫」",
-      "publishedDate": "2026/12/18",
-      "updatedDate": "2026/12/18",
-      "category": "公文公告",
+      "bucket": "適合女兒參加",
+      "priority": "中",
+      "title": "115第一學期古亭國小圖書館「許願書單募集活動」",
+      "publishedDate": "2026/12/16",
+      "updatedDate": "2026/12/16",
+      "category": "校務公告",
       "unit": "",
-      "reason": "提到學生；屬於徵件；有重要日期：2027/02/18，與小五學生或家長的安排有關。",
-      "action": "請留意2027/02/18前的報名、繳費、回覆或收件要求，並依原公告辦理。",
-      "deadline": "2027/02/18",
+      "reason": "【內容已更新】提到書包；屬於活動、閱讀；涉及書包，與小五學生或家長的安排有關。",
+      "action": "若女兒有興趣，請查看簡章、資格與期限，再決定是否報名或準備作品。",
+      "deadline": "無明確截止日期",
       "importantDates": [
         {
-          "date": "2026/01/01",
-          "context": "參閱附件1,說明如下: (一)申請方式:計畫申請一律採線上系統作業(免備文),請於116年1月1日起至徵件截止日116年2月18日前至線上申請系統(「良師藝友平臺」網站—「 計畫徵求專區"
+          "date": "2026/12/23",
+          "context": "快樂,邀請大家一起支持圖書館充實館藏,讓更多孩子享受閱讀的樂趣。 【活動資訊】 活動日期:115年12月23日 活動單位:古亭國小校門帳篷區 【參與方式】 歡迎個人或與朋友一同響應,認捐許願書單中的書"
         },
         {
-          "date": "2026/02/18",
-          "context": "申請方式:計畫申請一律採線上系統作業(免備文),請於116年1月1日起至徵件截止日116年2月18日前至線上申請系統(「良師藝友平臺」網站—「 計畫徵求專區 」)完成線上申請及用印或簽名(章"
-        },
-        {
-          "date": "2026/12/11",
-          "context": "【轉知】116年度教育部「中小學教師教學創新行動計畫」 一、依教育部115年12月11日臺教師(四)字第1152603501號函辦理。 二、旨揭計畫以人權教育、社會情緒學習(SE"
-        },
-        {
-          "date": "2027/01/01",
-          "context": "請表件請參閱附件1,說明如下: (一)申請方式:計畫申請一律採線上系統作業(免備文),請於116年1月1日起至徵件截止日116年2月18日前至線上申請系統(「良師藝友平臺」網站—「 計畫徵求專區"
-        },
-        {
-          "date": "2027/02/18",
-          "context": "(一)申請方式:計畫申請一律採線上系統作業(免備文),請於116年1月1日起至徵件截止日116年2月18日前至線上申請系統(「良師藝友平臺」網站—「 計畫徵求專區 」)完成線上申請及用印或簽名(章"
+          "date": "2026/12/23",
+          "context": "請大家一起支持圖書館充實館藏,讓更多孩子享受閱讀的樂趣。 【活動資訊】 活動日期:115年12月23日 活動單位:古亭國小校門帳篷區 【參與方式】 歡迎個人或與朋友一同響應,認捐許願書單中的書"
         }
       ],
-      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b24b95af7cf312e7355122d?vector=private&static=false",
-      "summary": "一、依教育部115年12月11日臺教師(四)字第1152603501號函辦理。 二、旨揭計畫以人權教育、社會情緒學習(SEL)及美感教育為三大焦點主題,鼓勵教師從教學現場問題出發,透過課堂教學實踐及研究方法驗證學生學習成效,發展更符應學生需求的創新教學模式。",
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2253ea9867bc79673c55d9?vector=private&static=false",
+      "summary": "古亭國小圖書館「許願書單募集活動」 【活動主旨】 分享書籍、分享快樂,邀請大家一起支持圖書館充實館藏,讓更多孩子享受閱讀的樂趣。 【活動資訊】 活動日期:115年12月23日 活動單位:古亭國小校門帳篷區 【參與方式】 歡迎個人或與朋友一同響應,認捐許願書單中的書籍,為孩子們增添閱讀資源,也留下共同支持閱讀的美好印記。",
       "matchedKeywords": [
-        "學生",
-        "徵件"
-      ],
-      "exclusionMatches": [],
-      "expired": false,
-      "detailRead": true,
-      "datePrecision": "timestamp",
-      "contentHash": "4a13b1cff966c4cfad1ab7f5299d6aed909306f00fa7368c00113a54b0efdb44",
-      "contentUpdated": false,
-      "attachments": [
-        "申請表件.pdf"
-      ]
-    },
-    {
-      "relevant": true,
-      "bucket": "今天必看",
-      "priority": "高",
-      "title": "115學年度教育盃國民小學桌球錦標賽",
-      "publishedDate": "2026/12/09",
-      "updatedDate": "2026/12/09",
-      "category": "活動/競賽",
-      "unit": "",
-      "reason": "【內容已更新】提到學生；屬於比賽、資訊；有重要日期：2027/01/15，與小五學生或家長的安排有關。",
-      "action": "請留意2027/01/15前的報名、繳費、回覆或收件要求，並依原公告辦理。",
-      "deadline": "2027/01/15",
-      "importantDates": [
-        {
-          "date": "2026/01/15",
-          "context": "星期六)至3月19日(星期五)。 (二)報名日期:115年12月28日(星期一)至116年1月15日(星期五)下午5時截止,請參賽學校務必於報名期限內完成報名,報名截止後一概不得增刪、修改報"
-        },
-        {
-          "date": "2026/02/12",
-          "context": "7樓(臺北市松山區南京東路四段10號)。 (四)領隊及抽籤會議日期(不另函通知):116年2月12日(星期五)上午9時30分於敦化國小敦樸樓2樓展演廳舉行,未出席者由承辦單位代為抽籤,不得異"
-        },
-        {
-          "date": "2026/03/13",
-          "context": "學桌球競技實力,本局委請敦化國小承辦旨揭賽事,相關資訊摘要如下: (一)比賽日期:116年3月13日(星期六)至3月19日(星期五)。 (二)報名日期:115年12月28日(星期一)至116"
-        },
-        {
-          "date": "2026/03/19",
-          "context": "請敦化國小承辦旨揭賽事,相關資訊摘要如下: (一)比賽日期:116年3月13日(星期六)至3月19日(星期五)。 (二)報名日期:115年12月28日(星期一)至116年1月15日(星期五)"
-        },
-        {
-          "date": "2026/12/04",
-          "context": "115學年度教育盃國民小學桌球錦標賽 一、依據臺北市松山區敦化國民小學115年12月4日北市敦小學字第1159009249號函辦理。 二、為提升本市國民小學桌球競技實力,本局委請"
-        },
-        {
-          "date": "2026/12/28",
-          "context": ": (一)比賽日期:116年3月13日(星期六)至3月19日(星期五)。 (二)報名日期:115年12月28日(星期一)至116年1月15日(星期五)下午5時截止,請參賽學校務必於報名期限內完成報名,"
-        },
-        {
-          "date": "2026/12/28",
-          "context": ")比賽日期:116年3月13日(星期六)至3月19日(星期五)。 (二)報名日期:115年12月28日(星期一)至116年1月15日(星期五)下午5時截止,請參賽學校務必於報名期限內完成報名,"
-        },
-        {
-          "date": "2027/01/15",
-          "context": "13日(星期六)至3月19日(星期五)。 (二)報名日期:115年12月28日(星期一)至116年1月15日(星期五)下午5時截止,請參賽學校務必於報名期限內完成報名,報名截止後一概不得增刪、修改報"
-        },
-        {
-          "date": "2027/02/12",
-          "context": "北體育館7樓(臺北市松山區南京東路四段10號)。 (四)領隊及抽籤會議日期(不另函通知):116年2月12日(星期五)上午9時30分於敦化國小敦樸樓2樓展演廳舉行,未出席者由承辦單位代為抽籤,不得異"
-        },
-        {
-          "date": "2027/03/13",
-          "context": "市國民小學桌球競技實力,本局委請敦化國小承辦旨揭賽事,相關資訊摘要如下: (一)比賽日期:116年3月13日(星期六)至3月19日(星期五)。 (二)報名日期:115年12月28日(星期一)至116"
-        }
-      ],
-      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b189d7865579fc38f60892d?vector=private&static=false",
-      "summary": "一、依據臺北市松山區敦化國民小學115年12月4日北市敦小學字第1159009249號函辦理。 二、為提升本市國民小學桌球競技實力,本局委請敦化國小承辦旨揭賽事,相關資訊摘要如下: (一)比賽日期:116年3月13日(星期六)至3月19日(星期五)。",
-      "matchedKeywords": [
-        "學生",
-        "報名",
-        "期限",
-        "比賽",
-        "資訊"
+        "注意事項",
+        "閱讀",
+        "資訊",
+        "書包"
       ],
       "exclusionMatches": [],
       "expired": false,
       "detailRead": true,
       "datePrecision": "content-hash",
-      "contentHash": "12eecd5ea8486d500128ad96d7dbc9870c71ac43f67eb9f7c8ae3e71abcd91f9",
+      "contentHash": "6ac8720d2d051cf2711e1462b51fbfc3ec95c59b63a03f27ea7e94bd40c6e5fe",
       "contentUpdated": true,
       "attachments": [
-        "競賽規程(修改).pdf"
+        "1151223募書海報.pdf"
       ]
     }
   ],
   "alreadySentAnnouncements": [
     {
-      "title": "【轉知】東山國中部校園參訪活動",
-      "publishedDate": "2026/12/17",
-      "updatedDate": "2026/12/17",
+      "title": "【轉知】116年度教育部「中小學教師教學創新行動計畫」",
+      "publishedDate": "2026/12/18",
+      "updatedDate": "2026/12/18",
       "category": "公文公告",
-      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2331d9f707b1b3d217859b?vector=private&static=false",
-      "firstSentAt": "2026-12-17T06:06:09.639Z",
-      "lastSentAt": "2026-12-17T06:06:09.645Z",
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b24b95af7cf312e7355122d?vector=private&static=false",
+      "firstSentAt": "2026-12-18T05:37:27.509Z",
+      "lastSentAt": "2026-12-18T05:37:27.514Z",
       "reason": "相同原始公告連結與更新日期已成功寄送"
     }
   ],
   "sameVersionDuplicateAnnouncements": [],
   "skippedAnnouncements": [
     {
-      "title": "賀!115學年度校內國語文競賽--演說、字音字形、寫字項目得獎名單",
-      "category": "榮譽榜",
+      "title": "115學年度第一學期第二次定期評量考試時間表",
+      "category": "校務公告",
       "reason": "未達相關條件"
     },
     {
       "title": "【轉知】臺北市115學年度高級中等以下學校教師交流實施計畫",
-      "category": "公文公告",
-      "reason": "未達相關條件"
-    },
-    {
-      "title": "【轉知】教育部國民及學前教育署委請國立屏東大學辦理115學年度「性別平等教育微課程設計」徵選",
-      "category": "公文公告",
-      "reason": "未達相關條件"
-    },
-    {
-      "title": "【轉知】基隆市立中山高級中學國中部大德分校115學年度慈輝班招生簡章",
       "category": "公文公告",
       "reason": "未達相關條件"
     }
@@ -412,7 +245,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Fri, 18 Dec 2026 05:37:23 GMT",
+        "lastBuildDate": "Sat, 19 Dec 2026 05:27:28 GMT",
         "attempts": 1
       },
       {
@@ -422,7 +255,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Fri, 18 Dec 2026 05:37:24 GMT",
+        "lastBuildDate": "Sat, 19 Dec 2026 05:27:29 GMT",
         "attempts": 1
       },
       {
@@ -432,7 +265,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Fri, 18 Dec 2026 05:37:24 GMT",
+        "lastBuildDate": "Sat, 19 Dec 2026 05:27:29 GMT",
         "attempts": 1
       },
       {
@@ -442,7 +275,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Fri, 18 Dec 2026 05:37:24 GMT",
+        "lastBuildDate": "Sat, 19 Dec 2026 05:27:29 GMT",
         "attempts": 1
       },
       {
@@ -452,7 +285,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Fri, 18 Dec 2026 05:37:25 GMT",
+        "lastBuildDate": "Sat, 19 Dec 2026 05:27:30 GMT",
         "attempts": 1
       },
       {
@@ -462,7 +295,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Fri, 18 Dec 2026 05:37:25 GMT",
+        "lastBuildDate": "Sat, 19 Dec 2026 05:27:30 GMT",
         "attempts": 1
       },
       {
@@ -472,7 +305,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Fri, 18 Dec 2026 05:37:25 GMT",
+        "lastBuildDate": "Sat, 19 Dec 2026 05:27:30 GMT",
         "attempts": 1
       },
       {
@@ -482,7 +315,7 @@
         "success": true,
         "status": 200,
         "itemCount": 29,
-        "lastBuildDate": "Fri, 18 Dec 2026 05:37:25 GMT",
+        "lastBuildDate": "Sat, 19 Dec 2026 05:27:30 GMT",
         "attempts": 1
       },
       {
@@ -492,20 +325,20 @@
         "success": true,
         "status": 200,
         "itemCount": 10,
-        "lastBuildDate": "Fri, 18 Dec 2026 05:37:25 GMT",
+        "lastBuildDate": "Sat, 19 Dec 2026 05:27:31 GMT",
         "attempts": 1
       }
     ],
-    "lastBuildDate": "Fri, 18 Dec 2026 05:37:23 GMT",
+    "lastBuildDate": "Sat, 19 Dec 2026 05:27:28 GMT",
     "fallbackUsed": false
   },
   "recovery": {
     "baseLookbackHours": 24,
     "effectiveLookbackHours": 24,
     "catchupApplied": false,
-    "gapHours": 23.52,
+    "gapHours": 23.83,
     "cappedByMaxCatchup": false,
-    "lastSuccessfulScanAt": "2026-12-17T06:06:04.506Z",
+    "lastSuccessfulScanAt": "2026-12-18T05:37:22.540Z",
     "rssFallbackUsed": false
   },
   "email": {
@@ -513,25 +346,25 @@
     "sent": true,
     "attempts": 1,
     "provider": "Gmail SMTP",
-    "response": "250 2.0.0 OK  1797572247 a92af1059eb24-1b78409a627sm23297216c88.1 - gsmtp"
+    "response": "250 2.0.0 OK  1797658054 5614622812f47-58562d40a25sm504210b6e.1 - gsmtp"
   },
   "sentState": {
     "path": "state/sent-announcements.json",
     "loadedFromFile": true,
     "safeToSend": true,
     "readError": "",
-    "recordsBeforeImport": 344,
-    "recordsAfterImport": 344,
-    "historicalLogsRead": 130,
-    "historicalSuccessfulLogs": 79,
+    "recordsBeforeImport": 346,
+    "recordsAfterImport": 346,
+    "historicalLogsRead": 131,
+    "historicalSuccessfulLogs": 80,
     "historicalVersionsImported": 0,
-    "historicalVersionsRefreshed": 6,
+    "historicalVersionsRefreshed": 3,
     "historyErrors": [],
-    "markedAfterEmailSuccess": 2,
-    "recordsAfterRun": 346,
-    "contentHashesUpdated": 2,
+    "markedAfterEmailSuccess": 1,
+    "recordsAfterRun": 347,
+    "contentHashesUpdated": 1,
     "contentHashesPruned": 0,
-    "contentHashesTotal": 163,
+    "contentHashesTotal": 164,
     "saved": true,
     "saveError": "",
     "saveNeeded": true,
@@ -551,7 +384,7 @@
     "consecutiveFailures": 0,
     "activeIncident": false,
     "firstFailureAt": "",
-    "lastSuccessfulScanAt": "2026-12-18T05:37:22.540Z",
+    "lastSuccessfulScanAt": "2026-12-19T05:27:27.864Z",
     "stateLoadedFromFile": true,
     "bootstrappedFromLogs": false,
     "stateReadError": "",
@@ -565,7 +398,7 @@
     "reason": "掃描正常且無進行中的異常事件"
   },
   "logFiles": {
-    "archivePath": "/home/runner/work/school-anouncement-notifier/school-anouncement-notifier/logs/2026-12-18/scan-2026-12-18-133722-8fefd846-16b2-423e-a08c-c896cab278a0.json",
+    "archivePath": "/home/runner/work/school-anouncement-notifier/school-anouncement-notifier/logs/2026-12-19/scan-2026-12-19-132727-cc91f6e3-795e-461b-97cd-ce714525a3ce.json",
     "latestPath": "/home/runner/work/school-anouncement-notifier/school-anouncement-notifier/logs/latest.json"
   }
 }

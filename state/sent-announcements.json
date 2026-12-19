@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T05:37:27.509Z",
+  "updatedAt": "2026-12-19T05:27:34.693Z",
   "sentVersions": {
     "01043480e16869b2b63254dc037fb2cb6516152871990bea8e1bc9399b4f0c7a": {
       "title": "【轉知】機器人微課程手冊",
@@ -858,8 +858,8 @@
       "identityType": "originalUrl",
       "contentHash": "4ad926632ca2ac1cb716f7d58d38e9397540f1c65909feffdc46052888312ed3",
       "firstSentAt": "2026-12-17T06:06:09.639Z",
-      "lastSentAt": "2026-12-17T06:06:09.645Z",
-      "source": "log:logs/2026-12-17/scan-2026-12-17-140604-b5f8f148-615b-458b-b537-203c7c6cb5d8.json"
+      "lastSentAt": "2026-12-18T05:37:27.514Z",
+      "source": "log:logs/2026-12-18/scan-2026-12-18-133722-8fefd846-16b2-423e-a08c-c896cab278a0.json"
     },
     "36c9477e5fb0bbee3ffcd7b575442406e626163577d32ae37cc93ef1fb7938c3": {
       "title": "115學年度PaGamO教師應用經驗分享活動",
@@ -1145,8 +1145,8 @@
       "identityType": "originalUrl",
       "contentHash": "12eecd5ea8486d500128ad96d7dbc9870c71ac43f67eb9f7c8ae3e71abcd91f9",
       "firstSentAt": "2026-12-18T05:37:27.509Z",
-      "lastSentAt": "2026-12-18T05:37:27.509Z",
-      "source": "smtp"
+      "lastSentAt": "2026-12-18T05:37:27.514Z",
+      "source": "log:logs/2026-12-18/scan-2026-12-18-133722-8fefd846-16b2-423e-a08c-c896cab278a0.json"
     },
     "477e5522a2ed0a20132a1929b777949a82d87290c7c141e450826ffea00a95cd": {
       "title": "臺北市115學年度「玩轉魔術方塊啟動多元智能—魔術方塊創新學習競賽」",
@@ -2254,6 +2254,18 @@
       "firstSentAt": "2026-09-22T04:26:23.749Z",
       "lastSentAt": "2026-09-22T04:26:23.751Z",
       "source": "log:logs/2026-09-22/scan-2026-09-22-122252-761feca6-de8f-4351-a2b8-35e93f09c796.json"
+    },
+    "8c79df0d8aeda23681ae673c38263927201cc1ac45111ffde733c6be044f2d6f": {
+      "title": "115第一學期古亭國小圖書館「許願書單募集活動」",
+      "category": "校務公告",
+      "publishedDate": "2026/12/16",
+      "updatedDate": "2026/12/16",
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2253ea9867bc79673c55d9",
+      "identityType": "originalUrl",
+      "contentHash": "6ac8720d2d051cf2711e1462b51fbfc3ec95c59b63a03f27ea7e94bd40c6e5fe",
+      "firstSentAt": "2026-12-19T05:27:34.693Z",
+      "lastSentAt": "2026-12-19T05:27:34.693Z",
+      "source": "smtp"
     },
     "8eb897794c6ef6083eef1e3cf2a34605eaad9fac535e18d75df97873f0068c96": {
       "title": "臺北市立龍門國民中學 2027 Open Day",
@@ -3408,8 +3420,8 @@
       "identityType": "originalUrl",
       "contentHash": "4a13b1cff966c4cfad1ab7f5299d6aed909306f00fa7368c00113a54b0efdb44",
       "firstSentAt": "2026-12-18T05:37:27.509Z",
-      "lastSentAt": "2026-12-18T05:37:27.509Z",
-      "source": "smtp"
+      "lastSentAt": "2026-12-18T05:37:27.514Z",
+      "source": "log:logs/2026-12-18/scan-2026-12-18-133722-8fefd846-16b2-423e-a08c-c896cab278a0.json"
     },
     "d9cefc9e3d6fbfa8b025bbf2d075c31f2b17f72d5effd02ca296146dd9931f03": {
       "title": "2026故宮亞洲藝術節-喜瑪拉雅月",
@@ -4064,6 +4076,12 @@
       "title": "116年寒假STEAM及新科技教育營隊",
       "firstSeenAt": "2026-12-11T08:36:00.999Z",
       "lastSeenAt": "2026-12-11T08:36:00.999Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6afd6265f5cd9ac74a51e6e3": {
+      "contentHash": "f046276450063030844f3b8b378af8e3b57a3be977c56c18947ccd1975a8181e",
+      "title": "115學年度第一學期第二次定期評量考試時間表",
+      "firstSeenAt": "2026-12-19T05:27:27.864Z",
+      "lastSeenAt": "2026-12-19T05:27:27.864Z"
     },
     "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6afe616e451c620cbb337cb0": {
       "contentHash": "585358e89e734b2db970b976f3375431f0262522ab613c8ec17591e9fe464a5d",
@@ -4786,10 +4804,10 @@
       "lastSeenAt": "2026-12-16T11:48:36.893Z"
     },
     "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2253ea9867bc79673c55d9": {
-      "contentHash": "dd293e9ac5ef8dbdc262565a03b3ab23999d9be8d30f530b1af26a0feaf92a3b",
+      "contentHash": "6ac8720d2d051cf2711e1462b51fbfc3ec95c59b63a03f27ea7e94bd40c6e5fe",
       "title": "115第一學期古亭國小圖書館「許願書單募集活動」",
       "firstSeenAt": "2026-12-16T11:48:42.486Z",
-      "lastSeenAt": "2026-12-16T11:48:42.486Z"
+      "lastSeenAt": "2026-12-19T05:27:34.693Z"
     },
     "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2331d9f707b1b3d217859b": {
       "contentHash": "4ad926632ca2ac1cb716f7d58d38e9397540f1c65909feffdc46052888312ed3",

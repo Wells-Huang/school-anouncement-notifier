@@ -1,0 +1,404 @@
+{
+  "runId": "cc91f6e3-795e-461b-97cd-ce714525a3ce",
+  "scanMode": "rss",
+  "execution": {
+    "startedAtUtc": "2026-12-19T05:27:27.865Z",
+    "completedAtUtc": "2026-12-19T05:27:34.697Z",
+    "executedAtTaipei": "2026/12/19 13:27:27",
+    "timezone": "Asia/Taipei",
+    "windowStartUtc": "2026-12-18T05:27:27.864Z",
+    "windowEndUtc": "2026-12-19T05:27:27.864Z"
+  },
+  "source": {
+    "pageUrl": "https://www.gtes.tp.edu.tw/nss/p/index"
+  },
+  "methods": [
+    "RSS (9 categories)"
+  ],
+  "page": {
+    "opened": true,
+    "renderedPageSuccess": true,
+    "announcementListSuccess": true,
+    "responseStatus": 200,
+    "loadAttempts": 1,
+    "layoutMode": "rss-9-categories",
+    "jsShellDetected": false,
+    "jsShellSummary": "",
+    "rssUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=sNYL9UH2305&vector=private&static=false",
+    "rssSuccess": true,
+    "rssAnySuccess": true,
+    "rssFeedsRequested": 9,
+    "rssFeedsSucceeded": 9,
+    "rssItemCount": 739,
+    "rssError": "",
+    "searchEngineBackup": null
+  },
+  "categories": {
+    "requested": [
+      "榮譽榜",
+      "校務公告",
+      "獎補助資訊",
+      "公文公告",
+      "活動/競賽",
+      "研習進修",
+      "人事服務",
+      "音樂班聯招",
+      "教師甄選"
+    ],
+    "successful": [
+      "榮譽榜",
+      "校務公告",
+      "獎補助資訊",
+      "公文公告",
+      "活動/競賽",
+      "研習進修",
+      "人事服務",
+      "音樂班聯招",
+      "教師甄選"
+    ],
+    "failed": []
+  },
+  "counts": {
+    "scanned": 739,
+    "recent24h": 4,
+    "contentUpdated": 1,
+    "relevant": 2,
+    "newRelevant": 1,
+    "alreadySent": 1,
+    "sameVersionDuplicates": 0,
+    "skipped": 2,
+    "duplicatesRemoved": 0,
+    "detailAttempts": 0,
+    "detailSuccesses": 0,
+    "detailFailures": 0
+  },
+  "relevantAnnouncements": [
+    {
+      "relevant": true,
+      "bucket": "今天必看",
+      "priority": "高",
+      "title": "【轉知】116年度教育部「中小學教師教學創新行動計畫」",
+      "publishedDate": "2026/12/18",
+      "updatedDate": "2026/12/18",
+      "category": "公文公告",
+      "unit": "",
+      "reason": "提到學生；屬於徵件；有重要日期：2027/02/18，與小五學生或家長的安排有關。",
+      "action": "請留意2027/02/18前的報名、繳費、回覆或收件要求，並依原公告辦理。",
+      "deadline": "2027/02/18",
+      "importantDates": [
+        {
+          "date": "2026/01/01",
+          "context": "參閱附件1,說明如下: (一)申請方式:計畫申請一律採線上系統作業(免備文),請於116年1月1日起至徵件截止日116年2月18日前至線上申請系統(「良師藝友平臺」網站—「 計畫徵求專區"
+        },
+        {
+          "date": "2026/02/18",
+          "context": "申請方式:計畫申請一律採線上系統作業(免備文),請於116年1月1日起至徵件截止日116年2月18日前至線上申請系統(「良師藝友平臺」網站—「 計畫徵求專區 」)完成線上申請及用印或簽名(章"
+        },
+        {
+          "date": "2026/12/11",
+          "context": "【轉知】116年度教育部「中小學教師教學創新行動計畫」 一、依教育部115年12月11日臺教師(四)字第1152603501號函辦理。 二、旨揭計畫以人權教育、社會情緒學習(SE"
+        },
+        {
+          "date": "2027/01/01",
+          "context": "請表件請參閱附件1,說明如下: (一)申請方式:計畫申請一律採線上系統作業(免備文),請於116年1月1日起至徵件截止日116年2月18日前至線上申請系統(「良師藝友平臺」網站—「 計畫徵求專區"
+        },
+        {
+          "date": "2027/02/18",
+          "context": "(一)申請方式:計畫申請一律採線上系統作業(免備文),請於116年1月1日起至徵件截止日116年2月18日前至線上申請系統(「良師藝友平臺」網站—「 計畫徵求專區 」)完成線上申請及用印或簽名(章"
+        }
+      ],
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b24b95af7cf312e7355122d?vector=private&static=false",
+      "summary": "一、依教育部115年12月11日臺教師(四)字第1152603501號函辦理。 二、旨揭計畫以人權教育、社會情緒學習(SEL)及美感教育為三大焦點主題,鼓勵教師從教學現場問題出發,透過課堂教學實踐及研究方法驗證學生學習成效,發展更符應學生需求的創新教學模式。",
+      "matchedKeywords": [
+        "學生",
+        "徵件"
+      ],
+      "exclusionMatches": [],
+      "expired": false,
+      "detailRead": true,
+      "datePrecision": "date-only",
+      "contentHash": "4a13b1cff966c4cfad1ab7f5299d6aed909306f00fa7368c00113a54b0efdb44",
+      "contentUpdated": false,
+      "attachments": [
+        "申請表件.pdf"
+      ]
+    },
+    {
+      "relevant": true,
+      "bucket": "適合女兒參加",
+      "priority": "中",
+      "title": "115第一學期古亭國小圖書館「許願書單募集活動」",
+      "publishedDate": "2026/12/16",
+      "updatedDate": "2026/12/16",
+      "category": "校務公告",
+      "unit": "",
+      "reason": "【內容已更新】提到書包；屬於活動、閱讀；涉及書包，與小五學生或家長的安排有關。",
+      "action": "若女兒有興趣，請查看簡章、資格與期限，再決定是否報名或準備作品。",
+      "deadline": "無明確截止日期",
+      "importantDates": [
+        {
+          "date": "2026/12/23",
+          "context": "快樂,邀請大家一起支持圖書館充實館藏,讓更多孩子享受閱讀的樂趣。 【活動資訊】 活動日期:115年12月23日 活動單位:古亭國小校門帳篷區 【參與方式】 歡迎個人或與朋友一同響應,認捐許願書單中的書"
+        },
+        {
+          "date": "2026/12/23",
+          "context": "請大家一起支持圖書館充實館藏,讓更多孩子享受閱讀的樂趣。 【活動資訊】 活動日期:115年12月23日 活動單位:古亭國小校門帳篷區 【參與方式】 歡迎個人或與朋友一同響應,認捐許願書單中的書"
+        }
+      ],
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2253ea9867bc79673c55d9?vector=private&static=false",
+      "summary": "古亭國小圖書館「許願書單募集活動」 【活動主旨】 分享書籍、分享快樂,邀請大家一起支持圖書館充實館藏,讓更多孩子享受閱讀的樂趣。 【活動資訊】 活動日期:115年12月23日 活動單位:古亭國小校門帳篷區 【參與方式】 歡迎個人或與朋友一同響應,認捐許願書單中的書籍,為孩子們增添閱讀資源,也留下共同支持閱讀的美好印記。",
+      "matchedKeywords": [
+        "注意事項",
+        "閱讀",
+        "資訊",
+        "書包"
+      ],
+      "exclusionMatches": [],
+      "expired": false,
+      "detailRead": true,
+      "datePrecision": "content-hash",
+      "contentHash": "6ac8720d2d051cf2711e1462b51fbfc3ec95c59b63a03f27ea7e94bd40c6e5fe",
+      "contentUpdated": true,
+      "attachments": [
+        "1151223募書海報.pdf"
+      ]
+    }
+  ],
+  "emailAnnouncements": [
+    {
+      "relevant": true,
+      "bucket": "適合女兒參加",
+      "priority": "中",
+      "title": "115第一學期古亭國小圖書館「許願書單募集活動」",
+      "publishedDate": "2026/12/16",
+      "updatedDate": "2026/12/16",
+      "category": "校務公告",
+      "unit": "",
+      "reason": "【內容已更新】提到書包；屬於活動、閱讀；涉及書包，與小五學生或家長的安排有關。",
+      "action": "若女兒有興趣，請查看簡章、資格與期限，再決定是否報名或準備作品。",
+      "deadline": "無明確截止日期",
+      "importantDates": [
+        {
+          "date": "2026/12/23",
+          "context": "快樂,邀請大家一起支持圖書館充實館藏,讓更多孩子享受閱讀的樂趣。 【活動資訊】 活動日期:115年12月23日 活動單位:古亭國小校門帳篷區 【參與方式】 歡迎個人或與朋友一同響應,認捐許願書單中的書"
+        },
+        {
+          "date": "2026/12/23",
+          "context": "請大家一起支持圖書館充實館藏,讓更多孩子享受閱讀的樂趣。 【活動資訊】 活動日期:115年12月23日 活動單位:古亭國小校門帳篷區 【參與方式】 歡迎個人或與朋友一同響應,認捐許願書單中的書"
+        }
+      ],
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2253ea9867bc79673c55d9?vector=private&static=false",
+      "summary": "古亭國小圖書館「許願書單募集活動」 【活動主旨】 分享書籍、分享快樂,邀請大家一起支持圖書館充實館藏,讓更多孩子享受閱讀的樂趣。 【活動資訊】 活動日期:115年12月23日 活動單位:古亭國小校門帳篷區 【參與方式】 歡迎個人或與朋友一同響應,認捐許願書單中的書籍,為孩子們增添閱讀資源,也留下共同支持閱讀的美好印記。",
+      "matchedKeywords": [
+        "注意事項",
+        "閱讀",
+        "資訊",
+        "書包"
+      ],
+      "exclusionMatches": [],
+      "expired": false,
+      "detailRead": true,
+      "datePrecision": "content-hash",
+      "contentHash": "6ac8720d2d051cf2711e1462b51fbfc3ec95c59b63a03f27ea7e94bd40c6e5fe",
+      "contentUpdated": true,
+      "attachments": [
+        "1151223募書海報.pdf"
+      ]
+    }
+  ],
+  "alreadySentAnnouncements": [
+    {
+      "title": "【轉知】116年度教育部「中小學教師教學創新行動計畫」",
+      "publishedDate": "2026/12/18",
+      "updatedDate": "2026/12/18",
+      "category": "公文公告",
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b24b95af7cf312e7355122d?vector=private&static=false",
+      "firstSentAt": "2026-12-18T05:37:27.509Z",
+      "lastSentAt": "2026-12-18T05:37:27.514Z",
+      "reason": "相同原始公告連結與更新日期已成功寄送"
+    }
+  ],
+  "sameVersionDuplicateAnnouncements": [],
+  "skippedAnnouncements": [
+    {
+      "title": "115學年度第一學期第二次定期評量考試時間表",
+      "category": "校務公告",
+      "reason": "未達相關條件"
+    },
+    {
+      "title": "【轉知】臺北市115學年度高級中等以下學校教師交流實施計畫",
+      "category": "公文公告",
+      "reason": "未達相關條件"
+    }
+  ],
+  "rss": {
+    "success": true,
+    "sourceUrl": "9 category RSS feeds",
+    "itemCount": 739,
+    "feedsRequested": 9,
+    "feedsSucceeded": 9,
+    "feeds": [
+      {
+        "category": "榮譽榜",
+        "feedId": "sNYL9UH2305",
+        "sourceUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=sNYL9UH2305&vector=private&static=false",
+        "success": true,
+        "status": 200,
+        "itemCount": 100,
+        "lastBuildDate": "Sat, 19 Dec 2026 05:27:28 GMT",
+        "attempts": 1
+      },
+      {
+        "category": "校務公告",
+        "feedId": "95PXGjq3979",
+        "sourceUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=95PXGjq3979&vector=private&static=false",
+        "success": true,
+        "status": 200,
+        "itemCount": 100,
+        "lastBuildDate": "Sat, 19 Dec 2026 05:27:29 GMT",
+        "attempts": 1
+      },
+      {
+        "category": "獎補助資訊",
+        "feedId": "Vm6nnlI2161",
+        "sourceUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=Vm6nnlI2161&vector=private&static=false",
+        "success": true,
+        "status": 200,
+        "itemCount": 100,
+        "lastBuildDate": "Sat, 19 Dec 2026 05:27:29 GMT",
+        "attempts": 1
+      },
+      {
+        "category": "公文公告",
+        "feedId": "Hu8gUdk3979",
+        "sourceUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=Hu8gUdk3979&vector=private&static=false",
+        "success": true,
+        "status": 200,
+        "itemCount": 100,
+        "lastBuildDate": "Sat, 19 Dec 2026 05:27:29 GMT",
+        "attempts": 1
+      },
+      {
+        "category": "活動/競賽",
+        "feedId": "kXDwJ9n3979",
+        "sourceUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=kXDwJ9n3979&vector=private&static=false",
+        "success": true,
+        "status": 200,
+        "itemCount": 100,
+        "lastBuildDate": "Sat, 19 Dec 2026 05:27:30 GMT",
+        "attempts": 1
+      },
+      {
+        "category": "研習進修",
+        "feedId": "aat9lsX3979",
+        "sourceUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=aat9lsX3979&vector=private&static=false",
+        "success": true,
+        "status": 200,
+        "itemCount": 100,
+        "lastBuildDate": "Sat, 19 Dec 2026 05:27:30 GMT",
+        "attempts": 1
+      },
+      {
+        "category": "人事服務",
+        "feedId": "81zyXD27774",
+        "sourceUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=81zyXD27774&vector=private&static=false",
+        "success": true,
+        "status": 200,
+        "itemCount": 100,
+        "lastBuildDate": "Sat, 19 Dec 2026 05:27:30 GMT",
+        "attempts": 1
+      },
+      {
+        "category": "音樂班聯招",
+        "feedId": "UJ1gWuT7619",
+        "sourceUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=UJ1gWuT7619&vector=private&static=false",
+        "success": true,
+        "status": 200,
+        "itemCount": 29,
+        "lastBuildDate": "Sat, 19 Dec 2026 05:27:30 GMT",
+        "attempts": 1
+      },
+      {
+        "category": "教師甄選",
+        "feedId": "aX20QyZ5090",
+        "sourceUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=aX20QyZ5090&vector=private&static=false",
+        "success": true,
+        "status": 200,
+        "itemCount": 10,
+        "lastBuildDate": "Sat, 19 Dec 2026 05:27:31 GMT",
+        "attempts": 1
+      }
+    ],
+    "lastBuildDate": "Sat, 19 Dec 2026 05:27:28 GMT",
+    "fallbackUsed": false
+  },
+  "recovery": {
+    "baseLookbackHours": 24,
+    "effectiveLookbackHours": 24,
+    "catchupApplied": false,
+    "gapHours": 23.83,
+    "cappedByMaxCatchup": false,
+    "lastSuccessfulScanAt": "2026-12-18T05:37:22.540Z",
+    "rssFallbackUsed": false
+  },
+  "email": {
+    "attempted": true,
+    "sent": true,
+    "attempts": 1,
+    "provider": "Gmail SMTP",
+    "response": "250 2.0.0 OK  1797658054 5614622812f47-58562d40a25sm504210b6e.1 - gsmtp"
+  },
+  "sentState": {
+    "path": "state/sent-announcements.json",
+    "loadedFromFile": true,
+    "safeToSend": true,
+    "readError": "",
+    "recordsBeforeImport": 346,
+    "recordsAfterImport": 346,
+    "historicalLogsRead": 131,
+    "historicalSuccessfulLogs": 80,
+    "historicalVersionsImported": 0,
+    "historicalVersionsRefreshed": 3,
+    "historyErrors": [],
+    "markedAfterEmailSuccess": 1,
+    "recordsAfterRun": 347,
+    "contentHashesUpdated": 1,
+    "contentHashesPruned": 0,
+    "contentHashesTotal": 164,
+    "saved": true,
+    "saveError": "",
+    "saveNeeded": true,
+    "saveReason": "已儲存已寄送狀態"
+  },
+  "status": "relevant_found",
+  "noEmailReason": "",
+  "failureReason": "",
+  "health": {
+    "healthy": true,
+    "degraded": false,
+    "domChangedSuspected": false,
+    "failureSignature": "",
+    "summary": "掃描正常完成",
+    "issues": [],
+    "warnings": [],
+    "consecutiveFailures": 0,
+    "activeIncident": false,
+    "firstFailureAt": "",
+    "lastSuccessfulScanAt": "2026-12-19T05:27:27.864Z",
+    "stateLoadedFromFile": true,
+    "bootstrappedFromLogs": false,
+    "stateReadError": "",
+    "stateSaved": true,
+    "stateSaveError": ""
+  },
+  "alert": {
+    "action": "none",
+    "attempted": false,
+    "sent": false,
+    "reason": "掃描正常且無進行中的異常事件"
+  },
+  "logFiles": {
+    "archivePath": "/home/runner/work/school-anouncement-notifier/school-anouncement-notifier/logs/2026-12-19/scan-2026-12-19-132727-cc91f6e3-795e-461b-97cd-ce714525a3ce.json",
+    "latestPath": "/home/runner/work/school-anouncement-notifier/school-anouncement-notifier/logs/latest.json"
+  }
+}
