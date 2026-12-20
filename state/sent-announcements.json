@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T05:27:34.693Z",
+  "updatedAt": "2026-12-19T05:27:34.697Z",
   "sentVersions": {
     "01043480e16869b2b63254dc037fb2cb6516152871990bea8e1bc9399b4f0c7a": {
       "title": "【轉知】機器人微課程手冊",
@@ -2264,8 +2264,8 @@
       "identityType": "originalUrl",
       "contentHash": "6ac8720d2d051cf2711e1462b51fbfc3ec95c59b63a03f27ea7e94bd40c6e5fe",
       "firstSentAt": "2026-12-19T05:27:34.693Z",
-      "lastSentAt": "2026-12-19T05:27:34.693Z",
-      "source": "smtp"
+      "lastSentAt": "2026-12-19T05:27:34.697Z",
+      "source": "log:logs/2026-12-19/scan-2026-12-19-132727-cc91f6e3-795e-461b-97cd-ce714525a3ce.json"
     },
     "8eb897794c6ef6083eef1e3cf2a34605eaad9fac535e18d75df97873f0068c96": {
       "title": "臺北市立龍門國民中學 2027 Open Day",
@@ -3420,8 +3420,8 @@
       "identityType": "originalUrl",
       "contentHash": "4a13b1cff966c4cfad1ab7f5299d6aed909306f00fa7368c00113a54b0efdb44",
       "firstSentAt": "2026-12-18T05:37:27.509Z",
-      "lastSentAt": "2026-12-18T05:37:27.514Z",
-      "source": "log:logs/2026-12-18/scan-2026-12-18-133722-8fefd846-16b2-423e-a08c-c896cab278a0.json"
+      "lastSentAt": "2026-12-19T05:27:34.697Z",
+      "source": "log:logs/2026-12-19/scan-2026-12-19-132727-cc91f6e3-795e-461b-97cd-ce714525a3ce.json"
     },
     "d9cefc9e3d6fbfa8b025bbf2d075c31f2b17f72d5effd02ca296146dd9931f03": {
       "title": "2026故宮亞洲藝術節-喜瑪拉雅月",
