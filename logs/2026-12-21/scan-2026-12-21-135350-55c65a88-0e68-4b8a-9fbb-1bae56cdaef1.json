@@ -1,0 +1,368 @@
+{
+  "runId": "55c65a88-0e68-4b8a-9fbb-1bae56cdaef1",
+  "scanMode": "rss",
+  "execution": {
+    "startedAtUtc": "2026-12-21T05:53:50.584Z",
+    "completedAtUtc": "2026-12-21T05:53:55.632Z",
+    "executedAtTaipei": "2026/12/21 13:53:50",
+    "timezone": "Asia/Taipei",
+    "windowStartUtc": "2026-12-20T02:53:50.583Z",
+    "windowEndUtc": "2026-12-21T05:53:50.583Z"
+  },
+  "source": {
+    "pageUrl": "https://www.gtes.tp.edu.tw/nss/p/index"
+  },
+  "methods": [
+    "RSS (9 categories)"
+  ],
+  "page": {
+    "opened": true,
+    "renderedPageSuccess": true,
+    "announcementListSuccess": true,
+    "responseStatus": 200,
+    "loadAttempts": 1,
+    "layoutMode": "rss-9-categories",
+    "jsShellDetected": false,
+    "jsShellSummary": "",
+    "rssUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=sNYL9UH2305&vector=private&static=false",
+    "rssSuccess": true,
+    "rssAnySuccess": true,
+    "rssFeedsRequested": 9,
+    "rssFeedsSucceeded": 9,
+    "rssItemCount": 739,
+    "rssError": "",
+    "searchEngineBackup": null
+  },
+  "categories": {
+    "requested": [
+      "榮譽榜",
+      "校務公告",
+      "獎補助資訊",
+      "公文公告",
+      "活動/競賽",
+      "研習進修",
+      "人事服務",
+      "音樂班聯招",
+      "教師甄選"
+    ],
+    "successful": [
+      "榮譽榜",
+      "校務公告",
+      "獎補助資訊",
+      "公文公告",
+      "活動/競賽",
+      "研習進修",
+      "人事服務",
+      "音樂班聯招",
+      "教師甄選"
+    ],
+    "failed": []
+  },
+  "counts": {
+    "scanned": 739,
+    "recent24h": 2,
+    "contentUpdated": 0,
+    "relevant": 1,
+    "newRelevant": 1,
+    "alreadySent": 0,
+    "sameVersionDuplicates": 0,
+    "skipped": 1,
+    "duplicatesRemoved": 0,
+    "detailAttempts": 0,
+    "detailSuccesses": 0,
+    "detailFailures": 0
+  },
+  "relevantAnnouncements": [
+    {
+      "relevant": true,
+      "bucket": "今天必看",
+      "priority": "高",
+      "title": "社團法人台灣無毒世界協會辦理「無毒世代・舞所不在|REAL BEAT舞蹈競賽」活動",
+      "publishedDate": "2026/12/21",
+      "updatedDate": "2026/12/21",
+      "category": "活動/競賽",
+      "unit": "",
+      "reason": "提到學生、家長、親子；屬於活動、資訊；有重要日期：2027/01/17，與小五學生或家長的安排有關。",
+      "action": "請留意2027/01/17前的報名、繳費、回覆或收件要求，並依原公告辦理。",
+      "deadline": "2027/01/17",
+      "importantDates": [
+        {
+          "date": "2026/01/17",
+          "context": "及大專院校在學學生參加,每隊2至9人,可跨校、跨年級組隊。報名及初審影片上傳期限至116年1月17日止,預計遴選20隊晉級 現場決賽,競賽總獎金新臺幣3萬元。 三、敬請貴校協助公告活動資訊,"
+        },
+        {
+          "date": "2026/02/27",
+          "context": "競賽」活動 一、為深化校園反毒教育,鼓勵青少年以多元創意方式參與反毒宣導,本會訂於116年2月27日至28日,假高雄漢神巨蛋 購物廣場舉辦「第三屆『反毒1加1・讓愛1家1』親子共好反毒公益市"
+        },
+        {
+          "date": "2026/02/27",
+          "context": "假高雄漢神巨蛋 購物廣場舉辦「第三屆『反毒1加1・讓愛1家1』親子共好反毒公益市集」,並於2月27日(星期六)辦理「無毒世代 ・舞所不在|REAL BEAT舞蹈競賽」現場決賽。期望結合舞蹈藝"
+        },
+        {
+          "date": "2027/01/17",
+          "context": "、高中職及大專院校在學學生參加,每隊2至9人,可跨校、跨年級組隊。報名及初審影片上傳期限至116年1月17日止,預計遴選20隊晉級 現場決賽,競賽總獎金新臺幣3萬元。 三、敬請貴校協助公告活動資訊,"
+        },
+        {
+          "date": "2027/02/27",
+          "context": "AT舞蹈競賽」活動 一、為深化校園反毒教育,鼓勵青少年以多元創意方式參與反毒宣導,本會訂於116年2月27日至28日,假高雄漢神巨蛋 購物廣場舉辦「第三屆『反毒1加1・讓愛1家1』親子共好反毒公益市"
+        }
+      ],
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2872440ac9ea1ccfc81d83?vector=private&static=false",
+      "summary": "一、為深化校園反毒教育,鼓勵青少年以多元創意方式參與反毒宣導,本會訂於116年2月27日至28日,假高雄漢神巨蛋 購物廣場舉辦「第三屆『反毒1加1・讓愛1家1』親子共好反毒公益市集」,並於2月27日(星期六)辦理「無毒世代 ・舞所不在|REAL BEAT舞蹈競賽」現場決賽。 期望結合舞蹈藝術、團隊合作及反毒理念,讓學生透過創作與展演主動傳遞拒毒觀念,提升青少年自我保護意識。",
+      "matchedKeywords": [
+        "學生",
+        "家長",
+        "親子",
+        "報名",
+        "期限",
+        "社團",
+        "資訊"
+      ],
+      "exclusionMatches": [],
+      "expired": false,
+      "detailRead": true,
+      "datePrecision": "timestamp",
+      "contentHash": "778739d66c9d8f4bc1cf79f82f70034aeb963cfcaa6739b615635904d91025c7",
+      "contentUpdated": false,
+      "attachments": [
+        "無毒世代·舞所不在｜REAL BEAT舞蹈競賽活動簡章.pdf"
+      ]
+    }
+  ],
+  "emailAnnouncements": [
+    {
+      "relevant": true,
+      "bucket": "今天必看",
+      "priority": "高",
+      "title": "社團法人台灣無毒世界協會辦理「無毒世代・舞所不在|REAL BEAT舞蹈競賽」活動",
+      "publishedDate": "2026/12/21",
+      "updatedDate": "2026/12/21",
+      "category": "活動/競賽",
+      "unit": "",
+      "reason": "提到學生、家長、親子；屬於活動、資訊；有重要日期：2027/01/17，與小五學生或家長的安排有關。",
+      "action": "請留意2027/01/17前的報名、繳費、回覆或收件要求，並依原公告辦理。",
+      "deadline": "2027/01/17",
+      "importantDates": [
+        {
+          "date": "2026/01/17",
+          "context": "及大專院校在學學生參加,每隊2至9人,可跨校、跨年級組隊。報名及初審影片上傳期限至116年1月17日止,預計遴選20隊晉級 現場決賽,競賽總獎金新臺幣3萬元。 三、敬請貴校協助公告活動資訊,"
+        },
+        {
+          "date": "2026/02/27",
+          "context": "競賽」活動 一、為深化校園反毒教育,鼓勵青少年以多元創意方式參與反毒宣導,本會訂於116年2月27日至28日,假高雄漢神巨蛋 購物廣場舉辦「第三屆『反毒1加1・讓愛1家1』親子共好反毒公益市"
+        },
+        {
+          "date": "2026/02/27",
+          "context": "假高雄漢神巨蛋 購物廣場舉辦「第三屆『反毒1加1・讓愛1家1』親子共好反毒公益市集」,並於2月27日(星期六)辦理「無毒世代 ・舞所不在|REAL BEAT舞蹈競賽」現場決賽。期望結合舞蹈藝"
+        },
+        {
+          "date": "2027/01/17",
+          "context": "、高中職及大專院校在學學生參加,每隊2至9人,可跨校、跨年級組隊。報名及初審影片上傳期限至116年1月17日止,預計遴選20隊晉級 現場決賽,競賽總獎金新臺幣3萬元。 三、敬請貴校協助公告活動資訊,"
+        },
+        {
+          "date": "2027/02/27",
+          "context": "AT舞蹈競賽」活動 一、為深化校園反毒教育,鼓勵青少年以多元創意方式參與反毒宣導,本會訂於116年2月27日至28日,假高雄漢神巨蛋 購物廣場舉辦「第三屆『反毒1加1・讓愛1家1』親子共好反毒公益市"
+        }
+      ],
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2872440ac9ea1ccfc81d83?vector=private&static=false",
+      "summary": "一、為深化校園反毒教育,鼓勵青少年以多元創意方式參與反毒宣導,本會訂於116年2月27日至28日,假高雄漢神巨蛋 購物廣場舉辦「第三屆『反毒1加1・讓愛1家1』親子共好反毒公益市集」,並於2月27日(星期六)辦理「無毒世代 ・舞所不在|REAL BEAT舞蹈競賽」現場決賽。 期望結合舞蹈藝術、團隊合作及反毒理念,讓學生透過創作與展演主動傳遞拒毒觀念,提升青少年自我保護意識。",
+      "matchedKeywords": [
+        "學生",
+        "家長",
+        "親子",
+        "報名",
+        "期限",
+        "社團",
+        "資訊"
+      ],
+      "exclusionMatches": [],
+      "expired": false,
+      "detailRead": true,
+      "datePrecision": "timestamp",
+      "contentHash": "778739d66c9d8f4bc1cf79f82f70034aeb963cfcaa6739b615635904d91025c7",
+      "contentUpdated": false,
+      "attachments": [
+        "無毒世代·舞所不在｜REAL BEAT舞蹈競賽活動簡章.pdf"
+      ]
+    }
+  ],
+  "alreadySentAnnouncements": [],
+  "sameVersionDuplicateAnnouncements": [],
+  "skippedAnnouncements": [
+    {
+      "title": "2026年社團法人台灣無毒世界協會全省各地區免費反毒講座",
+      "category": "活動/競賽",
+      "reason": "未達相關條件"
+    }
+  ],
+  "rss": {
+    "success": true,
+    "sourceUrl": "9 category RSS feeds",
+    "itemCount": 739,
+    "feedsRequested": 9,
+    "feedsSucceeded": 9,
+    "feeds": [
+      {
+        "category": "榮譽榜",
+        "feedId": "sNYL9UH2305",
+        "sourceUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=sNYL9UH2305&vector=private&static=false",
+        "success": true,
+        "status": 200,
+        "itemCount": 100,
+        "lastBuildDate": "Mon, 21 Dec 2026 05:53:51 GMT",
+        "attempts": 1
+      },
+      {
+        "category": "校務公告",
+        "feedId": "95PXGjq3979",
+        "sourceUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=95PXGjq3979&vector=private&static=false",
+        "success": true,
+        "status": 200,
+        "itemCount": 100,
+        "lastBuildDate": "Mon, 21 Dec 2026 05:53:52 GMT",
+        "attempts": 1
+      },
+      {
+        "category": "獎補助資訊",
+        "feedId": "Vm6nnlI2161",
+        "sourceUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=Vm6nnlI2161&vector=private&static=false",
+        "success": true,
+        "status": 200,
+        "itemCount": 100,
+        "lastBuildDate": "Mon, 21 Dec 2026 05:53:52 GMT",
+        "attempts": 1
+      },
+      {
+        "category": "公文公告",
+        "feedId": "Hu8gUdk3979",
+        "sourceUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=Hu8gUdk3979&vector=private&static=false",
+        "success": true,
+        "status": 200,
+        "itemCount": 100,
+        "lastBuildDate": "Mon, 21 Dec 2026 05:53:52 GMT",
+        "attempts": 1
+      },
+      {
+        "category": "活動/競賽",
+        "feedId": "kXDwJ9n3979",
+        "sourceUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=kXDwJ9n3979&vector=private&static=false",
+        "success": true,
+        "status": 200,
+        "itemCount": 100,
+        "lastBuildDate": "Mon, 21 Dec 2026 05:53:53 GMT",
+        "attempts": 1
+      },
+      {
+        "category": "研習進修",
+        "feedId": "aat9lsX3979",
+        "sourceUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=aat9lsX3979&vector=private&static=false",
+        "success": true,
+        "status": 200,
+        "itemCount": 100,
+        "lastBuildDate": "Mon, 21 Dec 2026 05:53:53 GMT",
+        "attempts": 1
+      },
+      {
+        "category": "人事服務",
+        "feedId": "81zyXD27774",
+        "sourceUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=81zyXD27774&vector=private&static=false",
+        "success": true,
+        "status": 200,
+        "itemCount": 100,
+        "lastBuildDate": "Mon, 21 Dec 2026 05:53:53 GMT",
+        "attempts": 1
+      },
+      {
+        "category": "音樂班聯招",
+        "feedId": "UJ1gWuT7619",
+        "sourceUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=UJ1gWuT7619&vector=private&static=false",
+        "success": true,
+        "status": 200,
+        "itemCount": 29,
+        "lastBuildDate": "Mon, 21 Dec 2026 05:53:54 GMT",
+        "attempts": 1
+      },
+      {
+        "category": "教師甄選",
+        "feedId": "aX20QyZ5090",
+        "sourceUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=aX20QyZ5090&vector=private&static=false",
+        "success": true,
+        "status": 200,
+        "itemCount": 10,
+        "lastBuildDate": "Mon, 21 Dec 2026 05:53:54 GMT",
+        "attempts": 1
+      }
+    ],
+    "lastBuildDate": "Mon, 21 Dec 2026 05:53:51 GMT",
+    "fallbackUsed": false
+  },
+  "recovery": {
+    "baseLookbackHours": 24,
+    "effectiveLookbackHours": 27,
+    "catchupApplied": true,
+    "gapHours": 24.61,
+    "cappedByMaxCatchup": false,
+    "lastSuccessfulScanAt": "2026-12-20T05:17:26.983Z",
+    "rssFallbackUsed": false
+  },
+  "email": {
+    "attempted": true,
+    "sent": true,
+    "attempts": 1,
+    "provider": "Gmail SMTP",
+    "response": "250 2.0.0 OK  1797832435 6a1803df08f44-9248204e122sm30909176d6.20 - gsmtp"
+  },
+  "sentState": {
+    "path": "state/sent-announcements.json",
+    "loadedFromFile": true,
+    "safeToSend": true,
+    "readError": "",
+    "recordsBeforeImport": 347,
+    "recordsAfterImport": 347,
+    "historicalLogsRead": 133,
+    "historicalSuccessfulLogs": 81,
+    "historicalVersionsImported": 0,
+    "historicalVersionsRefreshed": 0,
+    "historyErrors": [],
+    "markedAfterEmailSuccess": 1,
+    "recordsAfterRun": 348,
+    "contentHashesUpdated": 1,
+    "contentHashesPruned": 0,
+    "contentHashesTotal": 166,
+    "saved": true,
+    "saveError": "",
+    "saveNeeded": true,
+    "saveReason": "已儲存已寄送狀態"
+  },
+  "status": "relevant_found",
+  "noEmailReason": "",
+  "failureReason": "",
+  "health": {
+    "healthy": true,
+    "degraded": false,
+    "domChangedSuspected": false,
+    "failureSignature": "",
+    "summary": "掃描正常完成",
+    "issues": [],
+    "warnings": [],
+    "consecutiveFailures": 0,
+    "activeIncident": false,
+    "firstFailureAt": "",
+    "lastSuccessfulScanAt": "2026-12-21T05:53:50.583Z",
+    "stateLoadedFromFile": true,
+    "bootstrappedFromLogs": false,
+    "stateReadError": "",
+    "stateSaved": true,
+    "stateSaveError": ""
+  },
+  "alert": {
+    "action": "none",
+    "attempted": false,
+    "sent": false,
+    "reason": "掃描正常且無進行中的異常事件"
+  },
+  "logFiles": {
+    "archivePath": "/home/runner/work/school-anouncement-notifier/school-anouncement-notifier/logs/2026-12-21/scan-2026-12-21-135350-55c65a88-0e68-4b8a-9fbb-1bae56cdaef1.json",
+    "latestPath": "/home/runner/work/school-anouncement-notifier/school-anouncement-notifier/logs/latest.json"
+  }
+}

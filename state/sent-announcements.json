@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T05:27:34.697Z",
+  "updatedAt": "2026-12-21T05:53:55.628Z",
   "sentVersions": {
     "01043480e16869b2b63254dc037fb2cb6516152871990bea8e1bc9399b4f0c7a": {
       "title": "【轉知】機器人微課程手冊",
@@ -447,6 +447,18 @@
       "firstSentAt": "2026-10-23T04:21:10.452Z",
       "lastSentAt": "2026-10-23T04:21:10.455Z",
       "source": "log:logs/2026-10-23/scan-2026-10-23-121826-54dc4673-a5f6-422a-b0c5-1cfcedea23cc.json"
+    },
+    "20f487f735a5261757ddb82a2a65af52e6b193e34ed01ce3f7d2e7107ea010c7": {
+      "title": "社團法人台灣無毒世界協會辦理「無毒世代・舞所不在|REAL BEAT舞蹈競賽」活動",
+      "category": "活動/競賽",
+      "publishedDate": "2026/12/21",
+      "updatedDate": "2026/12/21",
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2872440ac9ea1ccfc81d83",
+      "identityType": "originalUrl",
+      "contentHash": "778739d66c9d8f4bc1cf79f82f70034aeb963cfcaa6739b615635904d91025c7",
+      "firstSentAt": "2026-12-21T05:53:55.628Z",
+      "lastSentAt": "2026-12-21T05:53:55.628Z",
+      "source": "smtp"
     },
     "20fc100a6b05b41725a5647f3988328f8d9608da39a5429378c28a020fbd4c7a": {
       "title": "財團法人永長興社會福利慈善基金會「贊助體育團隊參賽補助辦法」",
@@ -4838,6 +4850,18 @@
       "title": "【轉知】臺北市115學年度高級中等以下學校教師交流實施計畫",
       "firstSeenAt": "2026-12-18T05:37:22.540Z",
       "lastSeenAt": "2026-12-18T05:37:22.540Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b286f6b694f301a46c6e7c2": {
+      "contentHash": "51be921d3b04d128b12931e22b2518d900824ecacc8ca722ecc2573e2813f924",
+      "title": "2026年社團法人台灣無毒世界協會全省各地區免費反毒講座",
+      "firstSeenAt": "2026-12-21T05:53:50.583Z",
+      "lastSeenAt": "2026-12-21T05:53:50.583Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2872440ac9ea1ccfc81d83": {
+      "contentHash": "778739d66c9d8f4bc1cf79f82f70034aeb963cfcaa6739b615635904d91025c7",
+      "title": "社團法人台灣無毒世界協會辦理「無毒世代・舞所不在|REAL BEAT舞蹈競賽」活動",
+      "firstSeenAt": "2026-12-21T05:53:55.628Z",
+      "lastSeenAt": "2026-12-21T05:53:55.628Z"
     }
   }
 }
