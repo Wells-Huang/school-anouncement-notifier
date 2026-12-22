@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T05:53:55.628Z",
+  "updatedAt": "2026-12-22T06:50:51.097Z",
   "sentVersions": {
     "01043480e16869b2b63254dc037fb2cb6516152871990bea8e1bc9399b4f0c7a": {
       "title": "【轉知】機器人微課程手冊",
@@ -236,6 +236,18 @@
       "lastSentAt": "2026-09-17T04:31:52.149Z",
       "source": "log:logs/2026-09-17/scan-2026-09-17-122857-29f89038-2bf2-4425-8995-40fcd3848af6.json"
     },
+    "1339ad83276545c5c9028564fe0ef53d2be0e8ad1f61e75d7161b0e2accbfa84": {
+      "title": "第45屆人格心智潛能激發特訓營報名資訊",
+      "category": "活動/競賽",
+      "publishedDate": "2026/12/21",
+      "updatedDate": "2026/12/21",
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b28ec57d826a53ef25fe288",
+      "identityType": "originalUrl",
+      "contentHash": "e430b29b9cc7ff5f087c74659b68211481f1f143a511120653a2c76d8ae8a5d3",
+      "firstSentAt": "2026-12-22T06:50:51.097Z",
+      "lastSentAt": "2026-12-22T06:50:51.097Z",
+      "source": "smtp"
+    },
     "13975114ce09103b4c545d51121c41d65c5ce7ba0b4e774e16107dbbf9e0b663": {
       "title": "臺北醫學大學「2027寒假小小醫學雙語研習課程」",
       "category": "活動/競賽",
@@ -381,6 +393,18 @@
       "lastSentAt": "2026-12-15T19:40:01.383Z",
       "source": "log:logs/2026-12-16/scan-2026-12-16-033955-3accdaa6-2710-4e4c-8c0f-136810169f48.json"
     },
+    "1e4996bade3b7f1f5e6319e41be9db755a7acff3c082fe4e160747d7ce34d23e": {
+      "title": "115學年度中等以下學校圍棋運動錦標賽報名資訊",
+      "category": "活動/競賽",
+      "publishedDate": "2026/12/21",
+      "updatedDate": "2026/12/21",
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b28f3245c729e4008a274c8",
+      "identityType": "originalUrl",
+      "contentHash": "6139ea8bb7fb47bdb5b920d7418e70955de2b0c0d911cd64ba6c64cf80712b32",
+      "firstSentAt": "2026-12-22T06:50:51.097Z",
+      "lastSentAt": "2026-12-22T06:50:51.097Z",
+      "source": "smtp"
+    },
     "1e9d2854cc8e221ea055f99ea566cb271280d40a72569f18d0fd3b9c541f5889": {
       "title": "財團法人永長興社會福利慈善基金會「115學年度第一學期體育學生獎助學金辦法」",
       "category": "獎補助資訊",
@@ -457,8 +481,8 @@
       "identityType": "originalUrl",
       "contentHash": "778739d66c9d8f4bc1cf79f82f70034aeb963cfcaa6739b615635904d91025c7",
       "firstSentAt": "2026-12-21T05:53:55.628Z",
-      "lastSentAt": "2026-12-21T05:53:55.628Z",
-      "source": "smtp"
+      "lastSentAt": "2026-12-21T05:53:55.632Z",
+      "source": "log:logs/2026-12-21/scan-2026-12-21-135350-55c65a88-0e68-4b8a-9fbb-1bae56cdaef1.json"
     },
     "20fc100a6b05b41725a5647f3988328f8d9608da39a5429378c28a020fbd4c7a": {
       "title": "財團法人永長興社會福利慈善基金會「贊助體育團隊參賽補助辦法」",
@@ -2980,6 +3004,18 @@
       "lastSentAt": "2026-11-20T06:49:00.190Z",
       "source": "log:logs/2026-11-20/scan-2026-11-20-144615-d91712b0-6b73-4d1b-8389-9b513709208c.json"
     },
+    "b65149f3978abe254fed56acb1204236a41a167c65c24821c60ca952164bc064": {
+      "title": "臺北市芳和實驗中學 辦理國小特殊教育學生多元試探與體驗教育扎根計畫",
+      "category": "活動/競賽",
+      "publishedDate": "2026/12/22",
+      "updatedDate": "2026/12/22",
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b29cc351d1da9788c3f034d",
+      "identityType": "originalUrl",
+      "contentHash": "64e2f7c3ece35df2775906fb6a9d2ef0889f95e1deafe039c57ffea926b4e526",
+      "firstSentAt": "2026-12-22T06:50:51.097Z",
+      "lastSentAt": "2026-12-22T06:50:51.097Z",
+      "source": "smtp"
+    },
     "b6d2f7695157b1cb647e0e472ccdeb5b0d6e5cfe6011baa3a0c026251c645024": {
       "title": "高級中等以下學校發給優秀原住民學生獎學金實施計畫(含申請表件)",
       "category": "獎補助資訊",
@@ -3533,6 +3569,18 @@
       "firstSentAt": "2026-10-30T05:21:40.818Z",
       "lastSentAt": "2026-10-31T05:04:46.285Z",
       "source": "log:logs/2026-10-31/scan-2026-10-31-130202-f6b0bd1b-ccb9-4dea-b42b-b45c315eddb0.json"
+    },
+    "df61d6184cf949008c42c73f747f5786e0bff21e34ebc80b020ffa5530ab8825": {
+      "title": "東吳大學2027年寒假兒童營隊報名資訊",
+      "category": "活動/競賽",
+      "publishedDate": "2026/12/21",
+      "updatedDate": "2026/12/21",
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b28eef807ee7b41d7f66073",
+      "identityType": "originalUrl",
+      "contentHash": "4706f72559167a11dfaaf047e13d01fa1b4f606522fbb9a584da17a8a13938d2",
+      "firstSentAt": "2026-12-22T06:50:51.097Z",
+      "lastSentAt": "2026-12-22T06:50:51.097Z",
+      "source": "smtp"
     },
     "dfc4bb57a7c0d828834de22567b163d6589e09a5e3cdb19d1c99ff6c128c6470": {
       "title": "賀!本校學生六年一班 蕭羽希 參加舞蹈及音樂比賽榮獲佳績!",
@@ -4750,10 +4798,10 @@
       "lastSeenAt": "2026-12-15T19:39:55.400Z"
     },
     "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b20dd99c7001623d8a317e7": {
-      "contentHash": "2f491d919e0a7ac0da247acb0a41b7ae5ae5445a0404926bf350d88933af5b6a",
-      "title": "賀!115學年度校內國語文競賽--演說、字音字形、寫字項目得獎名單",
+      "contentHash": "711354e290441377e9949f43e31168b2bf8c61e4d10addc9f4eac12ac805cc28",
+      "title": "賀!115學年度校內國語文競賽--演說、朗讀、字音字形及寫字項目得獎名單",
       "firstSeenAt": "2026-12-15T19:39:55.400Z",
-      "lastSeenAt": "2026-12-18T05:37:22.540Z"
+      "lastSeenAt": "2026-12-22T06:50:45.107Z"
     },
     "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b214672389fc239e513d931": {
       "contentHash": "61ff804d9ddbddd290194320ec36010fa58a6189191acb7aedcc0b04dd1e34cb",
@@ -4862,6 +4910,48 @@
       "title": "社團法人台灣無毒世界協會辦理「無毒世代・舞所不在|REAL BEAT舞蹈競賽」活動",
       "firstSeenAt": "2026-12-21T05:53:55.628Z",
       "lastSeenAt": "2026-12-21T05:53:55.628Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b28d3f528da4436fe9a8796": {
+      "contentHash": "2baa72017017978bd140d8ba83a06204f34c42d33b356305da0c831e057860cf",
+      "title": "115學年度國民中小學本土語言(閩南語、客家語)教學支援工作人員認證計畫",
+      "firstSeenAt": "2026-12-22T06:50:45.107Z",
+      "lastSeenAt": "2026-12-22T06:50:45.107Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b28ec57d826a53ef25fe288": {
+      "contentHash": "e430b29b9cc7ff5f087c74659b68211481f1f143a511120653a2c76d8ae8a5d3",
+      "title": "第45屆人格心智潛能激發特訓營報名資訊",
+      "firstSeenAt": "2026-12-22T06:50:51.097Z",
+      "lastSeenAt": "2026-12-22T06:50:51.097Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b28eef807ee7b41d7f66073": {
+      "contentHash": "4706f72559167a11dfaaf047e13d01fa1b4f606522fbb9a584da17a8a13938d2",
+      "title": "東吳大學2027年寒假兒童營隊報名資訊",
+      "firstSeenAt": "2026-12-22T06:50:51.097Z",
+      "lastSeenAt": "2026-12-22T06:50:51.097Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b28f3245c729e4008a274c8": {
+      "contentHash": "6139ea8bb7fb47bdb5b920d7418e70955de2b0c0d911cd64ba6c64cf80712b32",
+      "title": "115學年度中等以下學校圍棋運動錦標賽報名資訊",
+      "firstSeenAt": "2026-12-22T06:50:51.097Z",
+      "lastSeenAt": "2026-12-22T06:50:51.097Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b29c69d441beb71be322bed": {
+      "contentHash": "c7bc88b5e10fa8772eaddc71d45edd5c972431d346f7685a2068cf013ea933c6",
+      "title": "116年臺北市青年盃空手道錦標賽",
+      "firstSeenAt": "2026-12-22T06:50:45.107Z",
+      "lastSeenAt": "2026-12-22T06:50:45.107Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b29cc351d1da9788c3f034d": {
+      "contentHash": "64e2f7c3ece35df2775906fb6a9d2ef0889f95e1deafe039c57ffea926b4e526",
+      "title": "臺北市芳和實驗中學 辦理國小特殊教育學生多元試探與體驗教育扎根計畫",
+      "firstSeenAt": "2026-12-22T06:50:51.097Z",
+      "lastSeenAt": "2026-12-22T06:50:51.097Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b29e89d4d31747fedbe0832": {
+      "contentHash": "acc00917b47371ee0ef6cf3d34210bc68ddc66226dfd9bab25bac3b4ac1f4fd5",
+      "title": "「藝起來尋美-光影的魔法劇場」教師增能研習",
+      "firstSeenAt": "2026-12-22T06:50:45.107Z",
+      "lastSeenAt": "2026-12-22T06:50:45.107Z"
     }
   }
 }
