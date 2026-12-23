@@ -1,0 +1,540 @@
+{
+  "runId": "6ad325d3-3def-4a2e-af12-f989489657eb",
+  "scanMode": "rss",
+  "execution": {
+    "startedAtUtc": "2026-12-23T06:14:54.908Z",
+    "completedAtUtc": "2026-12-23T06:15:00.227Z",
+    "executedAtTaipei": "2026/12/23 14:14:54",
+    "timezone": "Asia/Taipei",
+    "windowStartUtc": "2026-12-22T06:14:54.907Z",
+    "windowEndUtc": "2026-12-23T06:14:54.907Z"
+  },
+  "source": {
+    "pageUrl": "https://www.gtes.tp.edu.tw/nss/p/index"
+  },
+  "methods": [
+    "RSS (9 categories)"
+  ],
+  "page": {
+    "opened": true,
+    "renderedPageSuccess": true,
+    "announcementListSuccess": true,
+    "responseStatus": 200,
+    "loadAttempts": 1,
+    "layoutMode": "rss-9-categories",
+    "jsShellDetected": false,
+    "jsShellSummary": "",
+    "rssUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=sNYL9UH2305&vector=private&static=false",
+    "rssSuccess": true,
+    "rssAnySuccess": true,
+    "rssFeedsRequested": 9,
+    "rssFeedsSucceeded": 9,
+    "rssItemCount": 739,
+    "rssError": "",
+    "searchEngineBackup": null
+  },
+  "categories": {
+    "requested": [
+      "榮譽榜",
+      "校務公告",
+      "獎補助資訊",
+      "公文公告",
+      "活動/競賽",
+      "研習進修",
+      "人事服務",
+      "音樂班聯招",
+      "教師甄選"
+    ],
+    "successful": [
+      "榮譽榜",
+      "校務公告",
+      "獎補助資訊",
+      "公文公告",
+      "活動/競賽",
+      "研習進修",
+      "人事服務",
+      "音樂班聯招",
+      "教師甄選"
+    ],
+    "failed": []
+  },
+  "counts": {
+    "scanned": 739,
+    "recent24h": 15,
+    "contentUpdated": 0,
+    "relevant": 3,
+    "newRelevant": 2,
+    "alreadySent": 1,
+    "sameVersionDuplicates": 0,
+    "skipped": 12,
+    "duplicatesRemoved": 0,
+    "detailAttempts": 0,
+    "detailSuccesses": 0,
+    "detailFailures": 0
+  },
+  "relevantAnnouncements": [
+    {
+      "relevant": true,
+      "bucket": "今天必看",
+      "priority": "高",
+      "title": "115學年度教育盃中小學毽球錦標賽",
+      "publishedDate": "2026/12/23",
+      "updatedDate": "2026/12/23",
+      "category": "活動/競賽",
+      "unit": "",
+      "reason": "提到學生；屬於活動、比賽；有重要日期：2027/01/15，與小五學生或家長的安排有關。",
+      "action": "請留意2027/01/15前的報名、繳費、回覆或收件要求，並依原公告辦理。",
+      "deadline": "2027/01/15",
+      "importantDates": [
+        {
+          "date": "2026/01/15",
+          "context": "期:116年3月23日(星期二)至3月25日(星期四)。 (二)報名日期:即日起至116年1月15日(星期五)截止,請參賽學校務必於報名期限內完成報名,報名截止後一概不得增刪、修改報名資料。"
+        },
+        {
+          "date": "2026/02/17",
+          "context": "活動中心(臺北市內湖區行善路179號)。 (四)領隊及抽籤會議日期(不另函通知):116年2月17日(星期三)下午1時30分於潭美國小會議室舉行,未出席者由承辦單位代為抽籤,不得異議。 三、"
+        },
+        {
+          "date": "2026/03/23",
+          "context": "學毽球競技實力,本局委請潭美國小承辦旨揭賽事,相關資訊摘要如下: (一)比賽日期:116年3月23日(星期二)至3月25日(星期四)。 (二)報名日期:即日起至116年1月15日(星期五)截"
+        },
+        {
+          "date": "2026/03/25",
+          "context": "請潭美國小承辦旨揭賽事,相關資訊摘要如下: (一)比賽日期:116年3月23日(星期二)至3月25日(星期四)。 (二)報名日期:即日起至116年1月15日(星期五)截止,請參賽學校務必於報"
+        },
+        {
+          "date": "2026/12/15",
+          "context": "115學年度教育盃中小學毽球錦標賽 一、依據臺北市內湖區潭美國民小學115年12月15日北市潭國小學字第1156008578號函辦理。 二、為提升本市中小學毽球競技實力,本局委請"
+        },
+        {
+          "date": "2027/01/15",
+          "context": ")比賽日期:116年3月23日(星期二)至3月25日(星期四)。 (二)報名日期:即日起至116年1月15日(星期五)截止,請參賽學校務必於報名期限內完成報名,報名截止後一概不得增刪、修改報名資料。"
+        },
+        {
+          "date": "2027/02/17",
+          "context": "小學3樓活動中心(臺北市內湖區行善路179號)。 (四)領隊及抽籤會議日期(不另函通知):116年2月17日(星期三)下午1時30分於潭美國小會議室舉行,未出席者由承辦單位代為抽籤,不得異議。 三、"
+        },
+        {
+          "date": "2027/03/23",
+          "context": "本市中小學毽球競技實力,本局委請潭美國小承辦旨揭賽事,相關資訊摘要如下: (一)比賽日期:116年3月23日(星期二)至3月25日(星期四)。 (二)報名日期:即日起至116年1月15日(星期五)截"
+        }
+      ],
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2b12bbb0c908cf4cb01252?vector=private&static=false",
+      "summary": "一、依據臺北市內湖區潭美國民小學115年12月15日北市潭國小學字第1156008578號函辦理。 二、為提升本市中小學毽球競技實力,本局委請潭美國小承辦旨揭賽事,相關資訊摘要如下: (一)比賽日期:116年3月23日(星期二)至3月25日(星期四)。",
+      "matchedKeywords": [
+        "學生",
+        "報名",
+        "期限",
+        "比賽",
+        "資訊"
+      ],
+      "exclusionMatches": [],
+      "expired": false,
+      "detailRead": true,
+      "datePrecision": "timestamp",
+      "contentHash": "58762b64b046934988fcd8c8f1464248fa984824f45baeaa977ad75cd855679c",
+      "contentUpdated": false,
+      "attachments": [
+        "競賽規程.pdf"
+      ]
+    },
+    {
+      "relevant": true,
+      "bucket": "今天必看",
+      "priority": "高",
+      "title": "臺北市芳和實驗中學 辦理國小特殊教育學生多元試探與體驗教育扎根計畫",
+      "publishedDate": "2026/12/22",
+      "updatedDate": "2026/12/22",
+      "category": "活動/競賽",
+      "unit": "",
+      "reason": "提到學生；屬於課程、ai，與小五學生或家長的安排有關。",
+      "action": "若女兒有興趣，請查看簡章、資格與期限，再決定是否報名或準備作品。",
+      "deadline": "無明確截止日期",
+      "importantDates": [],
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b29cc351d1da9788c3f034d?vector=private&static=false",
+      "summary": "壹、依據臺北市國民小學特殊教育學生多元試探與體驗教育扎根計畫 貳、目的 提供適合國小特殊教育學生能力、性向及興趣之技藝教育體驗課程,加強職業試探功能,落實生涯發展教育與技藝教育改革精神。 培育國小特殊教育學生具備良好工作態度與建立正確職業價值觀並增進其社會適應能力,培養自立自主精神。",
+      "matchedKeywords": [
+        "學生",
+        "報名",
+        "AI"
+      ],
+      "exclusionMatches": [],
+      "expired": false,
+      "detailRead": true,
+      "datePrecision": "date-only",
+      "contentHash": "64e2f7c3ece35df2775906fb6a9d2ef0889f95e1deafe039c57ffea926b4e526",
+      "contentUpdated": false,
+      "attachments": [
+        "臺北市芳和實驗中學辦理國小特殊教育學生多元試探與體驗教育扎根計畫.pdf"
+      ]
+    },
+    {
+      "relevant": true,
+      "bucket": "適合女兒參加",
+      "priority": "中",
+      "title": "賀!恭喜本校學生參加臺北市115學年度學生音樂比賽榮獲團體組及個人組多項佳績!",
+      "publishedDate": "2026/12/23",
+      "updatedDate": "2026/12/23",
+      "category": "榮譽榜",
+      "unit": "",
+      "reason": "提到學生；屬於比賽、音樂，與小五學生或家長的安排有關。",
+      "action": "若女兒有興趣，請查看簡章、資格與期限，再決定是否報名或準備作品。",
+      "deadline": "無明確截止日期",
+      "importantDates": [],
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2b2cac9f33dad5ca3726cf?vector=private&static=false",
+      "summary": "團體組 國小團體組A組音樂班管弦樂合奏 優等 第一名 古亭國小音樂班學生 國小團體組B組非音樂班管樂合奏 優等 古亭國小管樂團學生 國小團體組B組非音樂班弦樂合奏 優等 古亭國小弦樂團學生 個人組 國小個人組A組音樂班長笛(Flute)獨奏 優等 第一名 六年九班 石家彤 國小個人組A組音樂班長笛(Flute)獨奏 優等 第二名 六年九班 林莊鎮 國小個人組A組音樂班長笛(Flute)獨奏 甲等 五年八班 魏瑶宣 國小個人組A組音樂班雙簧管(Oboe)獨奏 優等 第一名 六年九班 顏語瑢 國小個人組A組音樂班單簧管(Clarinet)獨奏 優等 第一名…",
+      "matchedKeywords": [
+        "學生",
+        "比賽",
+        "音樂"
+      ],
+      "exclusionMatches": [],
+      "expired": false,
+      "detailRead": true,
+      "datePrecision": "timestamp",
+      "contentHash": "61c13a60f72b9b3ae0795a61f9585b516f979d4ea2f861e4005718f664262ba3",
+      "contentUpdated": false,
+      "attachments": []
+    }
+  ],
+  "emailAnnouncements": [
+    {
+      "relevant": true,
+      "bucket": "今天必看",
+      "priority": "高",
+      "title": "115學年度教育盃中小學毽球錦標賽",
+      "publishedDate": "2026/12/23",
+      "updatedDate": "2026/12/23",
+      "category": "活動/競賽",
+      "unit": "",
+      "reason": "提到學生；屬於活動、比賽；有重要日期：2027/01/15，與小五學生或家長的安排有關。",
+      "action": "請留意2027/01/15前的報名、繳費、回覆或收件要求，並依原公告辦理。",
+      "deadline": "2027/01/15",
+      "importantDates": [
+        {
+          "date": "2026/01/15",
+          "context": "期:116年3月23日(星期二)至3月25日(星期四)。 (二)報名日期:即日起至116年1月15日(星期五)截止,請參賽學校務必於報名期限內完成報名,報名截止後一概不得增刪、修改報名資料。"
+        },
+        {
+          "date": "2026/02/17",
+          "context": "活動中心(臺北市內湖區行善路179號)。 (四)領隊及抽籤會議日期(不另函通知):116年2月17日(星期三)下午1時30分於潭美國小會議室舉行,未出席者由承辦單位代為抽籤,不得異議。 三、"
+        },
+        {
+          "date": "2026/03/23",
+          "context": "學毽球競技實力,本局委請潭美國小承辦旨揭賽事,相關資訊摘要如下: (一)比賽日期:116年3月23日(星期二)至3月25日(星期四)。 (二)報名日期:即日起至116年1月15日(星期五)截"
+        },
+        {
+          "date": "2026/03/25",
+          "context": "請潭美國小承辦旨揭賽事,相關資訊摘要如下: (一)比賽日期:116年3月23日(星期二)至3月25日(星期四)。 (二)報名日期:即日起至116年1月15日(星期五)截止,請參賽學校務必於報"
+        },
+        {
+          "date": "2026/12/15",
+          "context": "115學年度教育盃中小學毽球錦標賽 一、依據臺北市內湖區潭美國民小學115年12月15日北市潭國小學字第1156008578號函辦理。 二、為提升本市中小學毽球競技實力,本局委請"
+        },
+        {
+          "date": "2027/01/15",
+          "context": ")比賽日期:116年3月23日(星期二)至3月25日(星期四)。 (二)報名日期:即日起至116年1月15日(星期五)截止,請參賽學校務必於報名期限內完成報名,報名截止後一概不得增刪、修改報名資料。"
+        },
+        {
+          "date": "2027/02/17",
+          "context": "小學3樓活動中心(臺北市內湖區行善路179號)。 (四)領隊及抽籤會議日期(不另函通知):116年2月17日(星期三)下午1時30分於潭美國小會議室舉行,未出席者由承辦單位代為抽籤,不得異議。 三、"
+        },
+        {
+          "date": "2027/03/23",
+          "context": "本市中小學毽球競技實力,本局委請潭美國小承辦旨揭賽事,相關資訊摘要如下: (一)比賽日期:116年3月23日(星期二)至3月25日(星期四)。 (二)報名日期:即日起至116年1月15日(星期五)截"
+        }
+      ],
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2b12bbb0c908cf4cb01252?vector=private&static=false",
+      "summary": "一、依據臺北市內湖區潭美國民小學115年12月15日北市潭國小學字第1156008578號函辦理。 二、為提升本市中小學毽球競技實力,本局委請潭美國小承辦旨揭賽事,相關資訊摘要如下: (一)比賽日期:116年3月23日(星期二)至3月25日(星期四)。",
+      "matchedKeywords": [
+        "學生",
+        "報名",
+        "期限",
+        "比賽",
+        "資訊"
+      ],
+      "exclusionMatches": [],
+      "expired": false,
+      "detailRead": true,
+      "datePrecision": "timestamp",
+      "contentHash": "58762b64b046934988fcd8c8f1464248fa984824f45baeaa977ad75cd855679c",
+      "contentUpdated": false,
+      "attachments": [
+        "競賽規程.pdf"
+      ]
+    },
+    {
+      "relevant": true,
+      "bucket": "適合女兒參加",
+      "priority": "中",
+      "title": "賀!恭喜本校學生參加臺北市115學年度學生音樂比賽榮獲團體組及個人組多項佳績!",
+      "publishedDate": "2026/12/23",
+      "updatedDate": "2026/12/23",
+      "category": "榮譽榜",
+      "unit": "",
+      "reason": "提到學生；屬於比賽、音樂，與小五學生或家長的安排有關。",
+      "action": "若女兒有興趣，請查看簡章、資格與期限，再決定是否報名或準備作品。",
+      "deadline": "無明確截止日期",
+      "importantDates": [],
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2b2cac9f33dad5ca3726cf?vector=private&static=false",
+      "summary": "團體組 國小團體組A組音樂班管弦樂合奏 優等 第一名 古亭國小音樂班學生 國小團體組B組非音樂班管樂合奏 優等 古亭國小管樂團學生 國小團體組B組非音樂班弦樂合奏 優等 古亭國小弦樂團學生 個人組 國小個人組A組音樂班長笛(Flute)獨奏 優等 第一名 六年九班 石家彤 國小個人組A組音樂班長笛(Flute)獨奏 優等 第二名 六年九班 林莊鎮 國小個人組A組音樂班長笛(Flute)獨奏 甲等 五年八班 魏瑶宣 國小個人組A組音樂班雙簧管(Oboe)獨奏 優等 第一名 六年九班 顏語瑢 國小個人組A組音樂班單簧管(Clarinet)獨奏 優等 第一名…",
+      "matchedKeywords": [
+        "學生",
+        "比賽",
+        "音樂"
+      ],
+      "exclusionMatches": [],
+      "expired": false,
+      "detailRead": true,
+      "datePrecision": "timestamp",
+      "contentHash": "61c13a60f72b9b3ae0795a61f9585b516f979d4ea2f861e4005718f664262ba3",
+      "contentUpdated": false,
+      "attachments": []
+    }
+  ],
+  "alreadySentAnnouncements": [
+    {
+      "title": "臺北市芳和實驗中學 辦理國小特殊教育學生多元試探與體驗教育扎根計畫",
+      "publishedDate": "2026/12/22",
+      "updatedDate": "2026/12/22",
+      "category": "活動/競賽",
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b29cc351d1da9788c3f034d?vector=private&static=false",
+      "firstSentAt": "2026-12-22T06:50:51.097Z",
+      "lastSentAt": "2026-12-22T06:50:51.103Z",
+      "reason": "相同原始公告連結與更新日期已成功寄送"
+    }
+  ],
+  "sameVersionDuplicateAnnouncements": [],
+  "skippedAnnouncements": [
+    {
+      "title": "賀!本校四年七班林彥博於115年十一月IGOLF聯誼賽男D組榮獲第五名佳績!",
+      "category": "榮譽榜",
+      "reason": "未達相關條件"
+    },
+    {
+      "title": "賀!本校三年六班廖恩煥於115年第44屆臺北市中正盃溜冰錦標賽國小三年級 男子組 200公尺計時賽榮獲第三名佳績!",
+      "category": "榮譽榜",
+      "reason": "未達相關條件"
+    },
+    {
+      "title": "賀!恭喜六年三班王星樂參加115年全國競技體操錦標賽、臺北市115學年度教育盃中小學競技體操錦標賽榮獲多項佳績!",
+      "category": "榮譽榜",
+      "reason": "未達相關條件"
+    },
+    {
+      "title": "賀!恭喜本校學生參加115年度第48屆中正盃全國溜冰錦標賽榮獲多項佳績!",
+      "category": "榮譽榜",
+      "reason": "未達相關條件"
+    },
+    {
+      "title": "賀!恭喜本校學生參加2026台灣國際滑輪溜冰公開賽榮獲多項佳績!",
+      "category": "榮譽榜",
+      "reason": "未達相關條件"
+    },
+    {
+      "title": "115學年度第25屆青年盃全國中等學校太極拳錦標賽",
+      "category": "活動/競賽",
+      "reason": "未達相關條件"
+    },
+    {
+      "title": "116年臺北市青年盃羽球錦標賽",
+      "category": "活動/競賽",
+      "reason": "未達相關條件"
+    },
+    {
+      "title": "115學年度第25屆青年盃全國中等學校太極拳錦標賽",
+      "category": "活動/競賽",
+      "reason": "未達相關條件"
+    },
+    {
+      "title": "2027年臺北市春季全國田徑公開賽",
+      "category": "活動/競賽",
+      "reason": "未達相關條件"
+    },
+    {
+      "title": "116年臺北市青年盃空手道錦標賽",
+      "category": "活動/競賽",
+      "reason": "未達相關條件"
+    },
+    {
+      "title": "115學年度第2學期「原住民族語教育教學助理計畫」",
+      "category": "研習進修",
+      "reason": "未達相關條件"
+    },
+    {
+      "title": "「藝起來尋美-光影的魔法劇場」教師增能研習",
+      "category": "研習進修",
+      "reason": "未達相關條件"
+    }
+  ],
+  "rss": {
+    "success": true,
+    "sourceUrl": "9 category RSS feeds",
+    "itemCount": 739,
+    "feedsRequested": 9,
+    "feedsSucceeded": 9,
+    "feeds": [
+      {
+        "category": "榮譽榜",
+        "feedId": "sNYL9UH2305",
+        "sourceUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=sNYL9UH2305&vector=private&static=false",
+        "success": true,
+        "status": 200,
+        "itemCount": 100,
+        "lastBuildDate": "Wed, 23 Dec 2026 06:14:56 GMT",
+        "attempts": 1
+      },
+      {
+        "category": "校務公告",
+        "feedId": "95PXGjq3979",
+        "sourceUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=95PXGjq3979&vector=private&static=false",
+        "success": true,
+        "status": 200,
+        "itemCount": 100,
+        "lastBuildDate": "Wed, 23 Dec 2026 06:14:56 GMT",
+        "attempts": 1
+      },
+      {
+        "category": "獎補助資訊",
+        "feedId": "Vm6nnlI2161",
+        "sourceUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=Vm6nnlI2161&vector=private&static=false",
+        "success": true,
+        "status": 200,
+        "itemCount": 100,
+        "lastBuildDate": "Wed, 23 Dec 2026 06:14:57 GMT",
+        "attempts": 1
+      },
+      {
+        "category": "公文公告",
+        "feedId": "Hu8gUdk3979",
+        "sourceUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=Hu8gUdk3979&vector=private&static=false",
+        "success": true,
+        "status": 200,
+        "itemCount": 100,
+        "lastBuildDate": "Wed, 23 Dec 2026 06:14:57 GMT",
+        "attempts": 1
+      },
+      {
+        "category": "活動/競賽",
+        "feedId": "kXDwJ9n3979",
+        "sourceUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=kXDwJ9n3979&vector=private&static=false",
+        "success": true,
+        "status": 200,
+        "itemCount": 100,
+        "lastBuildDate": "Wed, 23 Dec 2026 06:14:57 GMT",
+        "attempts": 1
+      },
+      {
+        "category": "研習進修",
+        "feedId": "aat9lsX3979",
+        "sourceUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=aat9lsX3979&vector=private&static=false",
+        "success": true,
+        "status": 200,
+        "itemCount": 100,
+        "lastBuildDate": "Wed, 23 Dec 2026 06:14:57 GMT",
+        "attempts": 1
+      },
+      {
+        "category": "人事服務",
+        "feedId": "81zyXD27774",
+        "sourceUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=81zyXD27774&vector=private&static=false",
+        "success": true,
+        "status": 200,
+        "itemCount": 100,
+        "lastBuildDate": "Wed, 23 Dec 2026 06:14:58 GMT",
+        "attempts": 1
+      },
+      {
+        "category": "音樂班聯招",
+        "feedId": "UJ1gWuT7619",
+        "sourceUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=UJ1gWuT7619&vector=private&static=false",
+        "success": true,
+        "status": 200,
+        "itemCount": 29,
+        "lastBuildDate": "Wed, 23 Dec 2026 06:14:58 GMT",
+        "attempts": 1
+      },
+      {
+        "category": "教師甄選",
+        "feedId": "aX20QyZ5090",
+        "sourceUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=aX20QyZ5090&vector=private&static=false",
+        "success": true,
+        "status": 200,
+        "itemCount": 10,
+        "lastBuildDate": "Wed, 23 Dec 2026 06:14:58 GMT",
+        "attempts": 1
+      }
+    ],
+    "lastBuildDate": "Wed, 23 Dec 2026 06:14:56 GMT",
+    "fallbackUsed": false
+  },
+  "recovery": {
+    "baseLookbackHours": 24,
+    "effectiveLookbackHours": 24,
+    "catchupApplied": false,
+    "gapHours": 23.4,
+    "cappedByMaxCatchup": false,
+    "lastSuccessfulScanAt": "2026-12-22T06:50:45.107Z",
+    "rssFallbackUsed": false
+  },
+  "email": {
+    "attempted": true,
+    "sent": true,
+    "attempts": 1,
+    "provider": "Gmail SMTP",
+    "response": "250 2.0.0 OK  1798006500 98e67ed59e1d1-3bbd376a0c2sm4363684a91.13 - gsmtp"
+  },
+  "sentState": {
+    "path": "state/sent-announcements.json",
+    "loadedFromFile": true,
+    "safeToSend": true,
+    "readError": "",
+    "recordsBeforeImport": 352,
+    "recordsAfterImport": 352,
+    "historicalLogsRead": 135,
+    "historicalSuccessfulLogs": 83,
+    "historicalVersionsImported": 0,
+    "historicalVersionsRefreshed": 5,
+    "historyErrors": [],
+    "markedAfterEmailSuccess": 2,
+    "recordsAfterRun": 354,
+    "contentHashesUpdated": 11,
+    "contentHashesPruned": 0,
+    "contentHashesTotal": 186,
+    "saved": true,
+    "saveError": "",
+    "saveNeeded": true,
+    "saveReason": "已儲存已寄送狀態"
+  },
+  "status": "relevant_found",
+  "noEmailReason": "",
+  "failureReason": "",
+  "health": {
+    "healthy": true,
+    "degraded": false,
+    "domChangedSuspected": false,
+    "failureSignature": "",
+    "summary": "掃描正常完成",
+    "issues": [],
+    "warnings": [],
+    "consecutiveFailures": 0,
+    "activeIncident": false,
+    "firstFailureAt": "",
+    "lastSuccessfulScanAt": "2026-12-23T06:14:54.907Z",
+    "stateLoadedFromFile": true,
+    "bootstrappedFromLogs": false,
+    "stateReadError": "",
+    "stateSaved": true,
+    "stateSaveError": ""
+  },
+  "alert": {
+    "action": "none",
+    "attempted": false,
+    "sent": false,
+    "reason": "掃描正常且無進行中的異常事件"
+  },
+  "logFiles": {
+    "archivePath": "/home/runner/work/school-anouncement-notifier/school-anouncement-notifier/logs/2026-12-23/scan-2026-12-23-141454-6ad325d3-3def-4a2e-af12-f989489657eb.json",
+    "latestPath": "/home/runner/work/school-anouncement-notifier/school-anouncement-notifier/logs/latest.json"
+  }
+}

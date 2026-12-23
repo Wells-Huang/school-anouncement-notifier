@@ -1,13 +1,13 @@
 {
-  "runId": "4b2fc1af-f51a-476f-a9ed-ab0b36e6e453",
+  "runId": "6ad325d3-3def-4a2e-af12-f989489657eb",
   "scanMode": "rss",
   "execution": {
-    "startedAtUtc": "2026-12-22T06:50:45.108Z",
-    "completedAtUtc": "2026-12-22T06:50:51.103Z",
-    "executedAtTaipei": "2026/12/22 14:50:45",
+    "startedAtUtc": "2026-12-23T06:14:54.908Z",
+    "completedAtUtc": "2026-12-23T06:15:00.227Z",
+    "executedAtTaipei": "2026/12/23 14:14:54",
     "timezone": "Asia/Taipei",
-    "windowStartUtc": "2026-12-21T03:50:45.107Z",
-    "windowEndUtc": "2026-12-22T06:50:45.107Z"
+    "windowStartUtc": "2026-12-22T06:14:54.907Z",
+    "windowEndUtc": "2026-12-23T06:14:54.907Z"
   },
   "source": {
     "pageUrl": "https://www.gtes.tp.edu.tw/nss/p/index"
@@ -60,13 +60,13 @@
   },
   "counts": {
     "scanned": 739,
-    "recent24h": 10,
-    "contentUpdated": 1,
-    "relevant": 5,
-    "newRelevant": 4,
+    "recent24h": 15,
+    "contentUpdated": 0,
+    "relevant": 3,
+    "newRelevant": 2,
     "alreadySent": 1,
     "sameVersionDuplicates": 0,
-    "skipped": 5,
+    "skipped": 12,
     "duplicatesRemoved": 0,
     "detailAttempts": 0,
     "detailSuccesses": 0,
@@ -77,50 +77,50 @@
       "relevant": true,
       "bucket": "今天必看",
       "priority": "高",
-      "title": "115學年度中等以下學校圍棋運動錦標賽報名資訊",
-      "publishedDate": "2026/12/21",
-      "updatedDate": "2026/12/21",
+      "title": "115學年度教育盃中小學毽球錦標賽",
+      "publishedDate": "2026/12/23",
+      "updatedDate": "2026/12/23",
       "category": "活動/競賽",
       "unit": "",
-      "reason": "提到學生；屬於比賽、資訊；有重要日期：2027/01/10，與小五學生或家長的安排有關。",
-      "action": "請留意2027/01/10前的報名、繳費、回覆或收件要求，並依原公告辦理。",
-      "deadline": "2027/01/10",
+      "reason": "提到學生；屬於活動、比賽；有重要日期：2027/01/15，與小五學生或家長的安排有關。",
+      "action": "請留意2027/01/15前的報名、繳費、回覆或收件要求，並依原公告辦理。",
+      "deadline": "2027/01/15",
       "importantDates": [
         {
-          "date": "2026/01/04",
-          "context": "二段63號)。 五、報名期限:即日起至116年1月10日(日)止。 請有意願參與之學生於 1月4日(一)下午16:00前 至訓育組報名。 六、報名費用:個人組每人600元、團體組每隊1,5"
+          "date": "2026/01/15",
+          "context": "期:116年3月23日(星期二)至3月25日(星期四)。 (二)報名日期:即日起至116年1月15日(星期五)截止,請參賽學校務必於報名期限內完成報名,報名截止後一概不得增刪、修改報名資料。"
         },
         {
-          "date": "2026/01/10",
-          "context": "點:臺北市立大安國民中學(臺北市大安區大安路二段63號)。 五、報名期限:即日起至116年1月10日(日)止。 請有意願參與之學生於 1月4日(一)下午16:00前 至訓育組報名。 六、報名"
+          "date": "2026/02/17",
+          "context": "活動中心(臺北市內湖區行善路179號)。 (四)領隊及抽籤會議日期(不另函通知):116年2月17日(星期三)下午1時30分於潭美國小會議室舉行,未出席者由承辦單位代為抽籤,不得異議。 三、"
         },
         {
-          "date": "2026/01/30",
-          "context": "書,由同校在籍學生組隊,每隊3至5人。 三、比賽時間(依附件競賽規程): 個人賽:116年1月30日(六)至1月31日(日)。 團體賽:116年2月1日(一)。 四、比賽地點:臺北市立大安國"
+          "date": "2026/03/23",
+          "context": "學毽球競技實力,本局委請潭美國小承辦旨揭賽事,相關資訊摘要如下: (一)比賽日期:116年3月23日(星期二)至3月25日(星期四)。 (二)報名日期:即日起至116年1月15日(星期五)截"
         },
         {
-          "date": "2026/01/31",
-          "context": "組隊,每隊3至5人。 三、比賽時間(依附件競賽規程): 個人賽:116年1月30日(六)至1月31日(日)。 團體賽:116年2月1日(一)。 四、比賽地點:臺北市立大安國民中學(臺北市大安"
+          "date": "2026/03/25",
+          "context": "請潭美國小承辦旨揭賽事,相關資訊摘要如下: (一)比賽日期:116年3月23日(星期二)至3月25日(星期四)。 (二)報名日期:即日起至116年1月15日(星期五)截止,請參賽學校務必於報"
         },
         {
-          "date": "2026/02/01",
-          "context": "依附件競賽規程): 個人賽:116年1月30日(六)至1月31日(日)。 團體賽:116年2月1日(一)。 四、比賽地點:臺北市立大安國民中學(臺北市大安區大安路二段63號)。 五、報名期"
+          "date": "2026/12/15",
+          "context": "115學年度教育盃中小學毽球錦標賽 一、依據臺北市內湖區潭美國民小學115年12月15日北市潭國小學字第1156008578號函辦理。 二、為提升本市中小學毽球競技實力,本局委請"
         },
         {
-          "date": "2027/01/10",
-          "context": "、比賽地點:臺北市立大安國民中學(臺北市大安區大安路二段63號)。 五、報名期限:即日起至116年1月10日(日)止。 請有意願參與之學生於 1月4日(一)下午16:00前 至訓育組報名。 六、報名"
+          "date": "2027/01/15",
+          "context": ")比賽日期:116年3月23日(星期二)至3月25日(星期四)。 (二)報名日期:即日起至116年1月15日(星期五)截止,請參賽學校務必於報名期限內完成報名,報名截止後一概不得增刪、修改報名資料。"
         },
         {
-          "date": "2027/01/30",
-          "context": "上段位證書,由同校在籍學生組隊,每隊3至5人。 三、比賽時間(依附件競賽規程): 個人賽:116年1月30日(六)至1月31日(日)。 團體賽:116年2月1日(一)。 四、比賽地點:臺北市立大安國"
+          "date": "2027/02/17",
+          "context": "小學3樓活動中心(臺北市內湖區行善路179號)。 (四)領隊及抽籤會議日期(不另函通知):116年2月17日(星期三)下午1時30分於潭美國小會議室舉行,未出席者由承辦單位代為抽籤,不得異議。 三、"
         },
         {
-          "date": "2027/02/01",
-          "context": "賽時間(依附件競賽規程): 個人賽:116年1月30日(六)至1月31日(日)。 團體賽:116年2月1日(一)。 四、比賽地點:臺北市立大安國民中學(臺北市大安區大安路二段63號)。 五、報名期"
+          "date": "2027/03/23",
+          "context": "本市中小學毽球競技實力,本局委請潭美國小承辦旨揭賽事,相關資訊摘要如下: (一)比賽日期:116年3月23日(星期二)至3月25日(星期四)。 (二)報名日期:即日起至116年1月15日(星期五)截"
         }
       ],
-      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b28f3245c729e4008a274c8?vector=private&static=false",
-      "summary": "一、主辦單位:中華民國圍棋協會。 二、國小組參賽資格: 個人賽(國小男子組、國小女子組):具4段(含)以上段位證書。",
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2b12bbb0c908cf4cb01252?vector=private&static=false",
+      "summary": "一、依據臺北市內湖區潭美國民小學115年12月15日北市潭國小學字第1156008578號函辦理。 二、為提升本市中小學毽球競技實力,本局委請潭美國小承辦旨揭賽事,相關資訊摘要如下: (一)比賽日期:116年3月23日(星期二)至3月25日(星期四)。",
       "matchedKeywords": [
         "學生",
         "報名",
@@ -132,144 +132,11 @@
       "expired": false,
       "detailRead": true,
       "datePrecision": "timestamp",
-      "contentHash": "6139ea8bb7fb47bdb5b920d7418e70955de2b0c0d911cd64ba6c64cf80712b32",
+      "contentHash": "58762b64b046934988fcd8c8f1464248fa984824f45baeaa977ad75cd855679c",
       "contentUpdated": false,
       "attachments": [
-        "115學年度中等以下學校圍棋運動錦標賽競賽規程.pdf"
+        "競賽規程.pdf"
       ]
-    },
-    {
-      "relevant": true,
-      "bucket": "今天必看",
-      "priority": "高",
-      "title": "東吳大學2027年寒假兒童營隊報名資訊",
-      "publishedDate": "2026/12/21",
-      "updatedDate": "2026/12/21",
-      "category": "活動/競賽",
-      "unit": "",
-      "reason": "提到學生、家長；屬於活動、營隊；有重要日期：2027/01/09，與小五學生或家長的安排有關。",
-      "action": "請留意2027/01/09前的報名、繳費、回覆或收件要求，並依原公告辦理。",
-      "deadline": "2027/01/09",
-      "importantDates": [
-        {
-          "date": "2026/01/09",
-          "context": "麥塊NASA太空探索營(全天班) Roblox賽車宇宙開發營(下午班) 報名優惠:116年1月9日前報名享優惠價,額滿即止。 課程資訊及報名網址: 東吳大學推廣部寒假兒童營隊 詳細課程內容"
-        },
-        {
-          "date": "2027/01/09",
-          "context": "IGC+麥塊NASA太空探索營(全天班) Roblox賽車宇宙開發營(下午班) 報名優惠:116年1月9日前報名享優惠價,額滿即止。 課程資訊及報名網址: 東吳大學推廣部寒假兒童營隊 詳細課程內容"
-        }
-      ],
-      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b28eef807ee7b41d7f66073?vector=private&static=false",
-      "summary": "營隊課程: 匹克球(上午班) AI星際開拓者麥塊AIGC+麥塊NASA太空探索營(全天班) Roblox賽車宇宙開發營(下午班) 報名優惠:116年1月9日前報名享優惠價,額滿即止。 課程資訊及報名網址: 東吳大學推廣部寒假兒童營隊 詳細課程內容、活動時間及收費方式請參閱附件海報及課程網站,歡迎有興趣的學生及家長自行報名參加。",
-      "matchedKeywords": [
-        "學生",
-        "家長",
-        "報名",
-        "營隊",
-        "資訊",
-        "AI"
-      ],
-      "exclusionMatches": [],
-      "expired": false,
-      "detailRead": true,
-      "datePrecision": "timestamp",
-      "contentHash": "4706f72559167a11dfaaf047e13d01fa1b4f606522fbb9a584da17a8a13938d2",
-      "contentUpdated": false,
-      "attachments": []
-    },
-    {
-      "relevant": true,
-      "bucket": "今天必看",
-      "priority": "高",
-      "title": "社團法人台灣無毒世界協會辦理「無毒世代・舞所不在|REAL BEAT舞蹈競賽」活動",
-      "publishedDate": "2026/12/21",
-      "updatedDate": "2026/12/21",
-      "category": "活動/競賽",
-      "unit": "",
-      "reason": "提到學生、家長、親子；屬於活動、資訊；有重要日期：2027/01/17，與小五學生或家長的安排有關。",
-      "action": "請留意2027/01/17前的報名、繳費、回覆或收件要求，並依原公告辦理。",
-      "deadline": "2027/01/17",
-      "importantDates": [
-        {
-          "date": "2026/01/17",
-          "context": "及大專院校在學學生參加,每隊2至9人,可跨校、跨年級組隊。報名及初審影片上傳期限至116年1月17日止,預計遴選20隊晉級 現場決賽,競賽總獎金新臺幣3萬元。 三、敬請貴校協助公告活動資訊,"
-        },
-        {
-          "date": "2026/02/27",
-          "context": "競賽」活動 一、為深化校園反毒教育,鼓勵青少年以多元創意方式參與反毒宣導,本會訂於116年2月27日至28日,假高雄漢神巨蛋 購物廣場舉辦「第三屆『反毒1加1・讓愛1家1』親子共好反毒公益市"
-        },
-        {
-          "date": "2026/02/27",
-          "context": "假高雄漢神巨蛋 購物廣場舉辦「第三屆『反毒1加1・讓愛1家1』親子共好反毒公益市集」,並於2月27日(星期六)辦理「無毒世代 ・舞所不在|REAL BEAT舞蹈競賽」現場決賽。期望結合舞蹈藝"
-        },
-        {
-          "date": "2027/01/17",
-          "context": "、高中職及大專院校在學學生參加,每隊2至9人,可跨校、跨年級組隊。報名及初審影片上傳期限至116年1月17日止,預計遴選20隊晉級 現場決賽,競賽總獎金新臺幣3萬元。 三、敬請貴校協助公告活動資訊,"
-        },
-        {
-          "date": "2027/02/27",
-          "context": "AT舞蹈競賽」活動 一、為深化校園反毒教育,鼓勵青少年以多元創意方式參與反毒宣導,本會訂於116年2月27日至28日,假高雄漢神巨蛋 購物廣場舉辦「第三屆『反毒1加1・讓愛1家1』親子共好反毒公益市"
-        }
-      ],
-      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2872440ac9ea1ccfc81d83?vector=private&static=false",
-      "summary": "一、為深化校園反毒教育,鼓勵青少年以多元創意方式參與反毒宣導,本會訂於116年2月27日至28日,假高雄漢神巨蛋 購物廣場舉辦「第三屆『反毒1加1・讓愛1家1』親子共好反毒公益市集」,並於2月27日(星期六)辦理「無毒世代 ・舞所不在|REAL BEAT舞蹈競賽」現場決賽。 期望結合舞蹈藝術、團隊合作及反毒理念,讓學生透過創作與展演主動傳遞拒毒觀念,提升青少年自我保護意識。",
-      "matchedKeywords": [
-        "學生",
-        "家長",
-        "親子",
-        "報名",
-        "期限",
-        "社團",
-        "資訊"
-      ],
-      "exclusionMatches": [],
-      "expired": false,
-      "detailRead": true,
-      "datePrecision": "date-only",
-      "contentHash": "778739d66c9d8f4bc1cf79f82f70034aeb963cfcaa6739b615635904d91025c7",
-      "contentUpdated": false,
-      "attachments": [
-        "無毒世代·舞所不在｜REAL BEAT舞蹈競賽活動簡章.pdf"
-      ]
-    },
-    {
-      "relevant": true,
-      "bucket": "今天必看",
-      "priority": "高",
-      "title": "第45屆人格心智潛能激發特訓營報名資訊",
-      "publishedDate": "2026/12/21",
-      "updatedDate": "2026/12/21",
-      "category": "活動/競賽",
-      "unit": "",
-      "reason": "提到學生、家長；屬於活動、課程，與小五學生或家長的安排有關。",
-      "action": "若女兒有興趣，請查看簡章、資格與期限，再決定是否報名或準備作品。",
-      "deadline": "無明確截止日期",
-      "importantDates": [
-        {
-          "date": "2026/02/26",
-          "context": "及創意思考等課程,培養學生邏輯推理、情緒覺察、溝通合作及問題解決能力。 活動時間:116年2月26日(五)下午6時30分起,完整活動時間請參閱附件簡章。 活動地點:2100教育訓練會館(臺中"
-        },
-        {
-          "date": "2027/02/26",
-          "context": "團體任務及創意思考等課程,培養學生邏輯推理、情緒覺察、溝通合作及問題解決能力。 活動時間:116年2月26日(五)下午6時30分起,完整活動時間請參閱附件簡章。 活動地點:2100教育訓練會館(臺中"
-        }
-      ],
-      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b28ec57d826a53ef25fe288?vector=private&static=false",
-      "summary": "活動名稱:第45屆人格心智潛能激發特訓營——大腦藍海策略:理性分析與感性覺知。 活動內容:透過棋藝桌遊、情緒感知劇場、團體任務及創意思考等課程,培養學生邏輯推理、情緒覺察、溝通合作及問題解決能力。",
-      "matchedKeywords": [
-        "學生",
-        "家長",
-        "報名",
-        "資訊"
-      ],
-      "exclusionMatches": [],
-      "expired": false,
-      "detailRead": true,
-      "datePrecision": "timestamp",
-      "contentHash": "e430b29b9cc7ff5f087c74659b68211481f1f143a511120653a2c76d8ae8a5d3",
-      "contentUpdated": false,
-      "attachments": []
     },
     {
       "relevant": true,
@@ -294,12 +161,40 @@
       "exclusionMatches": [],
       "expired": false,
       "detailRead": true,
-      "datePrecision": "timestamp",
+      "datePrecision": "date-only",
       "contentHash": "64e2f7c3ece35df2775906fb6a9d2ef0889f95e1deafe039c57ffea926b4e526",
       "contentUpdated": false,
       "attachments": [
         "臺北市芳和實驗中學辦理國小特殊教育學生多元試探與體驗教育扎根計畫.pdf"
       ]
+    },
+    {
+      "relevant": true,
+      "bucket": "適合女兒參加",
+      "priority": "中",
+      "title": "賀!恭喜本校學生參加臺北市115學年度學生音樂比賽榮獲團體組及個人組多項佳績!",
+      "publishedDate": "2026/12/23",
+      "updatedDate": "2026/12/23",
+      "category": "榮譽榜",
+      "unit": "",
+      "reason": "提到學生；屬於比賽、音樂，與小五學生或家長的安排有關。",
+      "action": "若女兒有興趣，請查看簡章、資格與期限，再決定是否報名或準備作品。",
+      "deadline": "無明確截止日期",
+      "importantDates": [],
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2b2cac9f33dad5ca3726cf?vector=private&static=false",
+      "summary": "團體組 國小團體組A組音樂班管弦樂合奏 優等 第一名 古亭國小音樂班學生 國小團體組B組非音樂班管樂合奏 優等 古亭國小管樂團學生 國小團體組B組非音樂班弦樂合奏 優等 古亭國小弦樂團學生 個人組 國小個人組A組音樂班長笛(Flute)獨奏 優等 第一名 六年九班 石家彤 國小個人組A組音樂班長笛(Flute)獨奏 優等 第二名 六年九班 林莊鎮 國小個人組A組音樂班長笛(Flute)獨奏 甲等 五年八班 魏瑶宣 國小個人組A組音樂班雙簧管(Oboe)獨奏 優等 第一名 六年九班 顏語瑢 國小個人組A組音樂班單簧管(Clarinet)獨奏 優等 第一名…",
+      "matchedKeywords": [
+        "學生",
+        "比賽",
+        "音樂"
+      ],
+      "exclusionMatches": [],
+      "expired": false,
+      "detailRead": true,
+      "datePrecision": "timestamp",
+      "contentHash": "61c13a60f72b9b3ae0795a61f9585b516f979d4ea2f861e4005718f664262ba3",
+      "contentUpdated": false,
+      "attachments": []
     }
   ],
   "emailAnnouncements": [
@@ -307,50 +202,50 @@
       "relevant": true,
       "bucket": "今天必看",
       "priority": "高",
-      "title": "115學年度中等以下學校圍棋運動錦標賽報名資訊",
-      "publishedDate": "2026/12/21",
-      "updatedDate": "2026/12/21",
+      "title": "115學年度教育盃中小學毽球錦標賽",
+      "publishedDate": "2026/12/23",
+      "updatedDate": "2026/12/23",
       "category": "活動/競賽",
       "unit": "",
-      "reason": "提到學生；屬於比賽、資訊；有重要日期：2027/01/10，與小五學生或家長的安排有關。",
-      "action": "請留意2027/01/10前的報名、繳費、回覆或收件要求，並依原公告辦理。",
-      "deadline": "2027/01/10",
+      "reason": "提到學生；屬於活動、比賽；有重要日期：2027/01/15，與小五學生或家長的安排有關。",
+      "action": "請留意2027/01/15前的報名、繳費、回覆或收件要求，並依原公告辦理。",
+      "deadline": "2027/01/15",
       "importantDates": [
         {
-          "date": "2026/01/04",
-          "context": "二段63號)。 五、報名期限:即日起至116年1月10日(日)止。 請有意願參與之學生於 1月4日(一)下午16:00前 至訓育組報名。 六、報名費用:個人組每人600元、團體組每隊1,5"
+          "date": "2026/01/15",
+          "context": "期:116年3月23日(星期二)至3月25日(星期四)。 (二)報名日期:即日起至116年1月15日(星期五)截止,請參賽學校務必於報名期限內完成報名,報名截止後一概不得增刪、修改報名資料。"
         },
         {
-          "date": "2026/01/10",
-          "context": "點:臺北市立大安國民中學(臺北市大安區大安路二段63號)。 五、報名期限:即日起至116年1月10日(日)止。 請有意願參與之學生於 1月4日(一)下午16:00前 至訓育組報名。 六、報名"
+          "date": "2026/02/17",
+          "context": "活動中心(臺北市內湖區行善路179號)。 (四)領隊及抽籤會議日期(不另函通知):116年2月17日(星期三)下午1時30分於潭美國小會議室舉行,未出席者由承辦單位代為抽籤,不得異議。 三、"
         },
         {
-          "date": "2026/01/30",
-          "context": "書,由同校在籍學生組隊,每隊3至5人。 三、比賽時間(依附件競賽規程): 個人賽:116年1月30日(六)至1月31日(日)。 團體賽:116年2月1日(一)。 四、比賽地點:臺北市立大安國"
+          "date": "2026/03/23",
+          "context": "學毽球競技實力,本局委請潭美國小承辦旨揭賽事,相關資訊摘要如下: (一)比賽日期:116年3月23日(星期二)至3月25日(星期四)。 (二)報名日期:即日起至116年1月15日(星期五)截"
         },
         {
-          "date": "2026/01/31",
-          "context": "組隊,每隊3至5人。 三、比賽時間(依附件競賽規程): 個人賽:116年1月30日(六)至1月31日(日)。 團體賽:116年2月1日(一)。 四、比賽地點:臺北市立大安國民中學(臺北市大安"
+          "date": "2026/03/25",
+          "context": "請潭美國小承辦旨揭賽事,相關資訊摘要如下: (一)比賽日期:116年3月23日(星期二)至3月25日(星期四)。 (二)報名日期:即日起至116年1月15日(星期五)截止,請參賽學校務必於報"
         },
         {
-          "date": "2026/02/01",
-          "context": "依附件競賽規程): 個人賽:116年1月30日(六)至1月31日(日)。 團體賽:116年2月1日(一)。 四、比賽地點:臺北市立大安國民中學(臺北市大安區大安路二段63號)。 五、報名期"
+          "date": "2026/12/15",
+          "context": "115學年度教育盃中小學毽球錦標賽 一、依據臺北市內湖區潭美國民小學115年12月15日北市潭國小學字第1156008578號函辦理。 二、為提升本市中小學毽球競技實力,本局委請"
         },
         {
-          "date": "2027/01/10",
-          "context": "、比賽地點:臺北市立大安國民中學(臺北市大安區大安路二段63號)。 五、報名期限:即日起至116年1月10日(日)止。 請有意願參與之學生於 1月4日(一)下午16:00前 至訓育組報名。 六、報名"
+          "date": "2027/01/15",
+          "context": ")比賽日期:116年3月23日(星期二)至3月25日(星期四)。 (二)報名日期:即日起至116年1月15日(星期五)截止,請參賽學校務必於報名期限內完成報名,報名截止後一概不得增刪、修改報名資料。"
         },
         {
-          "date": "2027/01/30",
-          "context": "上段位證書,由同校在籍學生組隊,每隊3至5人。 三、比賽時間(依附件競賽規程): 個人賽:116年1月30日(六)至1月31日(日)。 團體賽:116年2月1日(一)。 四、比賽地點:臺北市立大安國"
+          "date": "2027/02/17",
+          "context": "小學3樓活動中心(臺北市內湖區行善路179號)。 (四)領隊及抽籤會議日期(不另函通知):116年2月17日(星期三)下午1時30分於潭美國小會議室舉行,未出席者由承辦單位代為抽籤,不得異議。 三、"
         },
         {
-          "date": "2027/02/01",
-          "context": "賽時間(依附件競賽規程): 個人賽:116年1月30日(六)至1月31日(日)。 團體賽:116年2月1日(一)。 四、比賽地點:臺北市立大安國民中學(臺北市大安區大安路二段63號)。 五、報名期"
+          "date": "2027/03/23",
+          "context": "本市中小學毽球競技實力,本局委請潭美國小承辦旨揭賽事,相關資訊摘要如下: (一)比賽日期:116年3月23日(星期二)至3月25日(星期四)。 (二)報名日期:即日起至116年1月15日(星期五)截"
         }
       ],
-      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b28f3245c729e4008a274c8?vector=private&static=false",
-      "summary": "一、主辦單位:中華民國圍棋協會。 二、國小組參賽資格: 個人賽(國小男子組、國小女子組):具4段(含)以上段位證書。",
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2b12bbb0c908cf4cb01252?vector=private&static=false",
+      "summary": "一、依據臺北市內湖區潭美國民小學115年12月15日北市潭國小學字第1156008578號函辦理。 二、為提升本市中小學毽球競技實力,本局委請潭美國小承辦旨揭賽事,相關資訊摘要如下: (一)比賽日期:116年3月23日(星期二)至3月25日(星期四)。",
       "matchedKeywords": [
         "學生",
         "報名",
@@ -362,138 +257,98 @@
       "expired": false,
       "detailRead": true,
       "datePrecision": "timestamp",
-      "contentHash": "6139ea8bb7fb47bdb5b920d7418e70955de2b0c0d911cd64ba6c64cf80712b32",
+      "contentHash": "58762b64b046934988fcd8c8f1464248fa984824f45baeaa977ad75cd855679c",
       "contentUpdated": false,
       "attachments": [
-        "115學年度中等以下學校圍棋運動錦標賽競賽規程.pdf"
+        "競賽規程.pdf"
       ]
     },
     {
       "relevant": true,
-      "bucket": "今天必看",
-      "priority": "高",
-      "title": "東吳大學2027年寒假兒童營隊報名資訊",
-      "publishedDate": "2026/12/21",
-      "updatedDate": "2026/12/21",
-      "category": "活動/競賽",
+      "bucket": "適合女兒參加",
+      "priority": "中",
+      "title": "賀!恭喜本校學生參加臺北市115學年度學生音樂比賽榮獲團體組及個人組多項佳績!",
+      "publishedDate": "2026/12/23",
+      "updatedDate": "2026/12/23",
+      "category": "榮譽榜",
       "unit": "",
-      "reason": "提到學生、家長；屬於活動、營隊；有重要日期：2027/01/09，與小五學生或家長的安排有關。",
-      "action": "請留意2027/01/09前的報名、繳費、回覆或收件要求，並依原公告辦理。",
-      "deadline": "2027/01/09",
-      "importantDates": [
-        {
-          "date": "2026/01/09",
-          "context": "麥塊NASA太空探索營(全天班) Roblox賽車宇宙開發營(下午班) 報名優惠:116年1月9日前報名享優惠價,額滿即止。 課程資訊及報名網址: 東吳大學推廣部寒假兒童營隊 詳細課程內容"
-        },
-        {
-          "date": "2027/01/09",
-          "context": "IGC+麥塊NASA太空探索營(全天班) Roblox賽車宇宙開發營(下午班) 報名優惠:116年1月9日前報名享優惠價,額滿即止。 課程資訊及報名網址: 東吳大學推廣部寒假兒童營隊 詳細課程內容"
-        }
-      ],
-      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b28eef807ee7b41d7f66073?vector=private&static=false",
-      "summary": "營隊課程: 匹克球(上午班) AI星際開拓者麥塊AIGC+麥塊NASA太空探索營(全天班) Roblox賽車宇宙開發營(下午班) 報名優惠:116年1月9日前報名享優惠價,額滿即止。 課程資訊及報名網址: 東吳大學推廣部寒假兒童營隊 詳細課程內容、活動時間及收費方式請參閱附件海報及課程網站,歡迎有興趣的學生及家長自行報名參加。",
-      "matchedKeywords": [
-        "學生",
-        "家長",
-        "報名",
-        "營隊",
-        "資訊",
-        "AI"
-      ],
-      "exclusionMatches": [],
-      "expired": false,
-      "detailRead": true,
-      "datePrecision": "timestamp",
-      "contentHash": "4706f72559167a11dfaaf047e13d01fa1b4f606522fbb9a584da17a8a13938d2",
-      "contentUpdated": false,
-      "attachments": []
-    },
-    {
-      "relevant": true,
-      "bucket": "今天必看",
-      "priority": "高",
-      "title": "第45屆人格心智潛能激發特訓營報名資訊",
-      "publishedDate": "2026/12/21",
-      "updatedDate": "2026/12/21",
-      "category": "活動/競賽",
-      "unit": "",
-      "reason": "提到學生、家長；屬於活動、課程，與小五學生或家長的安排有關。",
-      "action": "若女兒有興趣，請查看簡章、資格與期限，再決定是否報名或準備作品。",
-      "deadline": "無明確截止日期",
-      "importantDates": [
-        {
-          "date": "2026/02/26",
-          "context": "及創意思考等課程,培養學生邏輯推理、情緒覺察、溝通合作及問題解決能力。 活動時間:116年2月26日(五)下午6時30分起,完整活動時間請參閱附件簡章。 活動地點:2100教育訓練會館(臺中"
-        },
-        {
-          "date": "2027/02/26",
-          "context": "團體任務及創意思考等課程,培養學生邏輯推理、情緒覺察、溝通合作及問題解決能力。 活動時間:116年2月26日(五)下午6時30分起,完整活動時間請參閱附件簡章。 活動地點:2100教育訓練會館(臺中"
-        }
-      ],
-      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b28ec57d826a53ef25fe288?vector=private&static=false",
-      "summary": "活動名稱:第45屆人格心智潛能激發特訓營——大腦藍海策略:理性分析與感性覺知。 活動內容:透過棋藝桌遊、情緒感知劇場、團體任務及創意思考等課程,培養學生邏輯推理、情緒覺察、溝通合作及問題解決能力。",
-      "matchedKeywords": [
-        "學生",
-        "家長",
-        "報名",
-        "資訊"
-      ],
-      "exclusionMatches": [],
-      "expired": false,
-      "detailRead": true,
-      "datePrecision": "timestamp",
-      "contentHash": "e430b29b9cc7ff5f087c74659b68211481f1f143a511120653a2c76d8ae8a5d3",
-      "contentUpdated": false,
-      "attachments": []
-    },
-    {
-      "relevant": true,
-      "bucket": "今天必看",
-      "priority": "高",
-      "title": "臺北市芳和實驗中學 辦理國小特殊教育學生多元試探與體驗教育扎根計畫",
-      "publishedDate": "2026/12/22",
-      "updatedDate": "2026/12/22",
-      "category": "活動/競賽",
-      "unit": "",
-      "reason": "提到學生；屬於課程、ai，與小五學生或家長的安排有關。",
+      "reason": "提到學生；屬於比賽、音樂，與小五學生或家長的安排有關。",
       "action": "若女兒有興趣，請查看簡章、資格與期限，再決定是否報名或準備作品。",
       "deadline": "無明確截止日期",
       "importantDates": [],
-      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b29cc351d1da9788c3f034d?vector=private&static=false",
-      "summary": "壹、依據臺北市國民小學特殊教育學生多元試探與體驗教育扎根計畫 貳、目的 提供適合國小特殊教育學生能力、性向及興趣之技藝教育體驗課程,加強職業試探功能,落實生涯發展教育與技藝教育改革精神。 培育國小特殊教育學生具備良好工作態度與建立正確職業價值觀並增進其社會適應能力,培養自立自主精神。",
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2b2cac9f33dad5ca3726cf?vector=private&static=false",
+      "summary": "團體組 國小團體組A組音樂班管弦樂合奏 優等 第一名 古亭國小音樂班學生 國小團體組B組非音樂班管樂合奏 優等 古亭國小管樂團學生 國小團體組B組非音樂班弦樂合奏 優等 古亭國小弦樂團學生 個人組 國小個人組A組音樂班長笛(Flute)獨奏 優等 第一名 六年九班 石家彤 國小個人組A組音樂班長笛(Flute)獨奏 優等 第二名 六年九班 林莊鎮 國小個人組A組音樂班長笛(Flute)獨奏 甲等 五年八班 魏瑶宣 國小個人組A組音樂班雙簧管(Oboe)獨奏 優等 第一名 六年九班 顏語瑢 國小個人組A組音樂班單簧管(Clarinet)獨奏 優等 第一名…",
       "matchedKeywords": [
         "學生",
-        "報名",
-        "AI"
+        "比賽",
+        "音樂"
       ],
       "exclusionMatches": [],
       "expired": false,
       "detailRead": true,
       "datePrecision": "timestamp",
-      "contentHash": "64e2f7c3ece35df2775906fb6a9d2ef0889f95e1deafe039c57ffea926b4e526",
+      "contentHash": "61c13a60f72b9b3ae0795a61f9585b516f979d4ea2f861e4005718f664262ba3",
       "contentUpdated": false,
-      "attachments": [
-        "臺北市芳和實驗中學辦理國小特殊教育學生多元試探與體驗教育扎根計畫.pdf"
-      ]
+      "attachments": []
     }
   ],
   "alreadySentAnnouncements": [
     {
-      "title": "社團法人台灣無毒世界協會辦理「無毒世代・舞所不在|REAL BEAT舞蹈競賽」活動",
-      "publishedDate": "2026/12/21",
-      "updatedDate": "2026/12/21",
+      "title": "臺北市芳和實驗中學 辦理國小特殊教育學生多元試探與體驗教育扎根計畫",
+      "publishedDate": "2026/12/22",
+      "updatedDate": "2026/12/22",
       "category": "活動/競賽",
-      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2872440ac9ea1ccfc81d83?vector=private&static=false",
-      "firstSentAt": "2026-12-21T05:53:55.628Z",
-      "lastSentAt": "2026-12-21T05:53:55.632Z",
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b29cc351d1da9788c3f034d?vector=private&static=false",
+      "firstSentAt": "2026-12-22T06:50:51.097Z",
+      "lastSentAt": "2026-12-22T06:50:51.103Z",
       "reason": "相同原始公告連結與更新日期已成功寄送"
     }
   ],
   "sameVersionDuplicateAnnouncements": [],
   "skippedAnnouncements": [
     {
-      "title": "賀!115學年度校內國語文競賽--演說、朗讀、字音字形及寫字項目得獎名單",
+      "title": "賀!本校四年七班林彥博於115年十一月IGOLF聯誼賽男D組榮獲第五名佳績!",
       "category": "榮譽榜",
+      "reason": "未達相關條件"
+    },
+    {
+      "title": "賀!本校三年六班廖恩煥於115年第44屆臺北市中正盃溜冰錦標賽國小三年級 男子組 200公尺計時賽榮獲第三名佳績!",
+      "category": "榮譽榜",
+      "reason": "未達相關條件"
+    },
+    {
+      "title": "賀!恭喜六年三班王星樂參加115年全國競技體操錦標賽、臺北市115學年度教育盃中小學競技體操錦標賽榮獲多項佳績!",
+      "category": "榮譽榜",
+      "reason": "未達相關條件"
+    },
+    {
+      "title": "賀!恭喜本校學生參加115年度第48屆中正盃全國溜冰錦標賽榮獲多項佳績!",
+      "category": "榮譽榜",
+      "reason": "未達相關條件"
+    },
+    {
+      "title": "賀!恭喜本校學生參加2026台灣國際滑輪溜冰公開賽榮獲多項佳績!",
+      "category": "榮譽榜",
+      "reason": "未達相關條件"
+    },
+    {
+      "title": "115學年度第25屆青年盃全國中等學校太極拳錦標賽",
+      "category": "活動/競賽",
+      "reason": "未達相關條件"
+    },
+    {
+      "title": "116年臺北市青年盃羽球錦標賽",
+      "category": "活動/競賽",
+      "reason": "未達相關條件"
+    },
+    {
+      "title": "115學年度第25屆青年盃全國中等學校太極拳錦標賽",
+      "category": "活動/競賽",
+      "reason": "未達相關條件"
+    },
+    {
+      "title": "2027年臺北市春季全國田徑公開賽",
+      "category": "活動/競賽",
       "reason": "未達相關條件"
     },
     {
@@ -502,17 +357,12 @@
       "reason": "未達相關條件"
     },
     {
-      "title": "2026年社團法人台灣無毒世界協會全省各地區免費反毒講座",
-      "category": "活動/競賽",
-      "reason": "未達相關條件"
-    },
-    {
-      "title": "「藝起來尋美-光影的魔法劇場」教師增能研習",
+      "title": "115學年度第2學期「原住民族語教育教學助理計畫」",
       "category": "研習進修",
       "reason": "未達相關條件"
     },
     {
-      "title": "115學年度國民中小學本土語言(閩南語、客家語)教學支援工作人員認證計畫",
+      "title": "「藝起來尋美-光影的魔法劇場」教師增能研習",
       "category": "研習進修",
       "reason": "未達相關條件"
     }
@@ -531,7 +381,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Tue, 22 Dec 2026 06:50:46 GMT",
+        "lastBuildDate": "Wed, 23 Dec 2026 06:14:56 GMT",
         "attempts": 1
       },
       {
@@ -541,7 +391,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Tue, 22 Dec 2026 06:50:46 GMT",
+        "lastBuildDate": "Wed, 23 Dec 2026 06:14:56 GMT",
         "attempts": 1
       },
       {
@@ -551,7 +401,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Tue, 22 Dec 2026 06:50:47 GMT",
+        "lastBuildDate": "Wed, 23 Dec 2026 06:14:57 GMT",
         "attempts": 1
       },
       {
@@ -561,7 +411,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Tue, 22 Dec 2026 06:50:47 GMT",
+        "lastBuildDate": "Wed, 23 Dec 2026 06:14:57 GMT",
         "attempts": 1
       },
       {
@@ -571,7 +421,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Tue, 22 Dec 2026 06:50:47 GMT",
+        "lastBuildDate": "Wed, 23 Dec 2026 06:14:57 GMT",
         "attempts": 1
       },
       {
@@ -581,7 +431,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Tue, 22 Dec 2026 06:50:47 GMT",
+        "lastBuildDate": "Wed, 23 Dec 2026 06:14:57 GMT",
         "attempts": 1
       },
       {
@@ -591,7 +441,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Tue, 22 Dec 2026 06:50:48 GMT",
+        "lastBuildDate": "Wed, 23 Dec 2026 06:14:58 GMT",
         "attempts": 1
       },
       {
@@ -601,7 +451,7 @@
         "success": true,
         "status": 200,
         "itemCount": 29,
-        "lastBuildDate": "Tue, 22 Dec 2026 06:50:48 GMT",
+        "lastBuildDate": "Wed, 23 Dec 2026 06:14:58 GMT",
         "attempts": 1
       },
       {
@@ -611,20 +461,20 @@
         "success": true,
         "status": 200,
         "itemCount": 10,
-        "lastBuildDate": "Tue, 22 Dec 2026 06:50:48 GMT",
+        "lastBuildDate": "Wed, 23 Dec 2026 06:14:58 GMT",
         "attempts": 1
       }
     ],
-    "lastBuildDate": "Tue, 22 Dec 2026 06:50:46 GMT",
+    "lastBuildDate": "Wed, 23 Dec 2026 06:14:56 GMT",
     "fallbackUsed": false
   },
   "recovery": {
     "baseLookbackHours": 24,
-    "effectiveLookbackHours": 27,
-    "catchupApplied": true,
-    "gapHours": 24.95,
+    "effectiveLookbackHours": 24,
+    "catchupApplied": false,
+    "gapHours": 23.4,
     "cappedByMaxCatchup": false,
-    "lastSuccessfulScanAt": "2026-12-21T05:53:50.583Z",
+    "lastSuccessfulScanAt": "2026-12-22T06:50:45.107Z",
     "rssFallbackUsed": false
   },
   "email": {
@@ -632,25 +482,25 @@
     "sent": true,
     "attempts": 1,
     "provider": "Gmail SMTP",
-    "response": "250 2.0.0 OK  1797922251 d9443c01a7336-2f749003e7fsm30172935ad.64 - gsmtp"
+    "response": "250 2.0.0 OK  1798006500 98e67ed59e1d1-3bbd376a0c2sm4363684a91.13 - gsmtp"
   },
   "sentState": {
     "path": "state/sent-announcements.json",
     "loadedFromFile": true,
     "safeToSend": true,
     "readError": "",
-    "recordsBeforeImport": 348,
-    "recordsAfterImport": 348,
-    "historicalLogsRead": 134,
-    "historicalSuccessfulLogs": 82,
+    "recordsBeforeImport": 352,
+    "recordsAfterImport": 352,
+    "historicalLogsRead": 135,
+    "historicalSuccessfulLogs": 83,
     "historicalVersionsImported": 0,
-    "historicalVersionsRefreshed": 1,
+    "historicalVersionsRefreshed": 5,
     "historyErrors": [],
-    "markedAfterEmailSuccess": 4,
-    "recordsAfterRun": 352,
-    "contentHashesUpdated": 4,
+    "markedAfterEmailSuccess": 2,
+    "recordsAfterRun": 354,
+    "contentHashesUpdated": 11,
     "contentHashesPruned": 0,
-    "contentHashesTotal": 173,
+    "contentHashesTotal": 186,
     "saved": true,
     "saveError": "",
     "saveNeeded": true,
@@ -670,7 +520,7 @@
     "consecutiveFailures": 0,
     "activeIncident": false,
     "firstFailureAt": "",
-    "lastSuccessfulScanAt": "2026-12-22T06:50:45.107Z",
+    "lastSuccessfulScanAt": "2026-12-23T06:14:54.907Z",
     "stateLoadedFromFile": true,
     "bootstrappedFromLogs": false,
     "stateReadError": "",
@@ -684,7 +534,7 @@
     "reason": "掃描正常且無進行中的異常事件"
   },
   "logFiles": {
-    "archivePath": "/home/runner/work/school-anouncement-notifier/school-anouncement-notifier/logs/2026-12-22/scan-2026-12-22-145045-4b2fc1af-f51a-476f-a9ed-ab0b36e6e453.json",
+    "archivePath": "/home/runner/work/school-anouncement-notifier/school-anouncement-notifier/logs/2026-12-23/scan-2026-12-23-141454-6ad325d3-3def-4a2e-af12-f989489657eb.json",
     "latestPath": "/home/runner/work/school-anouncement-notifier/school-anouncement-notifier/logs/latest.json"
   }
 }

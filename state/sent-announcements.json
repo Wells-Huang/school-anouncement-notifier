@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T06:50:51.097Z",
+  "updatedAt": "2026-12-23T06:15:00.221Z",
   "sentVersions": {
     "01043480e16869b2b63254dc037fb2cb6516152871990bea8e1bc9399b4f0c7a": {
       "title": "【轉知】機器人微課程手冊",
@@ -245,8 +245,8 @@
       "identityType": "originalUrl",
       "contentHash": "e430b29b9cc7ff5f087c74659b68211481f1f143a511120653a2c76d8ae8a5d3",
       "firstSentAt": "2026-12-22T06:50:51.097Z",
-      "lastSentAt": "2026-12-22T06:50:51.097Z",
-      "source": "smtp"
+      "lastSentAt": "2026-12-22T06:50:51.103Z",
+      "source": "log:logs/2026-12-22/scan-2026-12-22-145045-4b2fc1af-f51a-476f-a9ed-ab0b36e6e453.json"
     },
     "13975114ce09103b4c545d51121c41d65c5ce7ba0b4e774e16107dbbf9e0b663": {
       "title": "臺北醫學大學「2027寒假小小醫學雙語研習課程」",
@@ -402,8 +402,8 @@
       "identityType": "originalUrl",
       "contentHash": "6139ea8bb7fb47bdb5b920d7418e70955de2b0c0d911cd64ba6c64cf80712b32",
       "firstSentAt": "2026-12-22T06:50:51.097Z",
-      "lastSentAt": "2026-12-22T06:50:51.097Z",
-      "source": "smtp"
+      "lastSentAt": "2026-12-22T06:50:51.103Z",
+      "source": "log:logs/2026-12-22/scan-2026-12-22-145045-4b2fc1af-f51a-476f-a9ed-ab0b36e6e453.json"
     },
     "1e9d2854cc8e221ea055f99ea566cb271280d40a72569f18d0fd3b9c541f5889": {
       "title": "財團法人永長興社會福利慈善基金會「115學年度第一學期體育學生獎助學金辦法」",
@@ -481,8 +481,8 @@
       "identityType": "originalUrl",
       "contentHash": "778739d66c9d8f4bc1cf79f82f70034aeb963cfcaa6739b615635904d91025c7",
       "firstSentAt": "2026-12-21T05:53:55.628Z",
-      "lastSentAt": "2026-12-21T05:53:55.632Z",
-      "source": "log:logs/2026-12-21/scan-2026-12-21-135350-55c65a88-0e68-4b8a-9fbb-1bae56cdaef1.json"
+      "lastSentAt": "2026-12-22T06:50:51.103Z",
+      "source": "log:logs/2026-12-22/scan-2026-12-22-145045-4b2fc1af-f51a-476f-a9ed-ab0b36e6e453.json"
     },
     "20fc100a6b05b41725a5647f3988328f8d9608da39a5429378c28a020fbd4c7a": {
       "title": "財團法人永長興社會福利慈善基金會「贊助體育團隊參賽補助辦法」",
@@ -1572,6 +1572,18 @@
       "lastSentAt": "2026-10-15T04:12:24.759Z",
       "source": "log:logs/2026-10-15/scan-2026-10-15-120937-3c0e7046-889f-43f9-ad49-58dc2c75da8e.json"
     },
+    "5d7cdf5509f7f5956dad8eabc66333d36ad7f52aee52b77e921c5f8c1c495e77": {
+      "title": "115學年度教育盃中小學毽球錦標賽",
+      "category": "活動/競賽",
+      "publishedDate": "2026/12/23",
+      "updatedDate": "2026/12/23",
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2b12bbb0c908cf4cb01252",
+      "identityType": "originalUrl",
+      "contentHash": "58762b64b046934988fcd8c8f1464248fa984824f45baeaa977ad75cd855679c",
+      "firstSentAt": "2026-12-23T06:15:00.221Z",
+      "lastSentAt": "2026-12-23T06:15:00.221Z",
+      "source": "smtp"
+    },
     "5f9b8037f967d1f2cd5b69190fd2c51feffe6ad238c2587bc178ceec54144e54": {
       "title": "【重要】115學年度第2學期課外社團招生簡章暨報名資訊公告",
       "category": "校務公告",
@@ -2014,6 +2026,18 @@
       "firstSentAt": "2026-09-19T04:12:39.035Z",
       "lastSentAt": "2026-09-19T04:12:39.037Z",
       "source": "log:logs/2026-09-19/scan-2026-09-19-120945-e7a1c475-3cd0-4ef9-881b-0d85380ce24c.json"
+    },
+    "7b83128ca3e82d95b500463d0ad7bd60f309f456400ef0eddf688440fbcab03e": {
+      "title": "賀!恭喜本校學生參加臺北市115學年度學生音樂比賽榮獲團體組及個人組多項佳績!",
+      "category": "榮譽榜",
+      "publishedDate": "2026/12/23",
+      "updatedDate": "2026/12/23",
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2b2cac9f33dad5ca3726cf",
+      "identityType": "originalUrl",
+      "contentHash": "61c13a60f72b9b3ae0795a61f9585b516f979d4ea2f861e4005718f664262ba3",
+      "firstSentAt": "2026-12-23T06:15:00.221Z",
+      "lastSentAt": "2026-12-23T06:15:00.221Z",
+      "source": "smtp"
     },
     "7bbe9e425c37d122228b0de292b211af67e9b684ede8f8b2d87581e35d7ff396": {
       "title": "轉知財團法人王月蘭慈善基金會2026年辦理「月蘭獎」 申請辦法與報名表",
@@ -3013,8 +3037,8 @@
       "identityType": "originalUrl",
       "contentHash": "64e2f7c3ece35df2775906fb6a9d2ef0889f95e1deafe039c57ffea926b4e526",
       "firstSentAt": "2026-12-22T06:50:51.097Z",
-      "lastSentAt": "2026-12-22T06:50:51.097Z",
-      "source": "smtp"
+      "lastSentAt": "2026-12-22T06:50:51.103Z",
+      "source": "log:logs/2026-12-22/scan-2026-12-22-145045-4b2fc1af-f51a-476f-a9ed-ab0b36e6e453.json"
     },
     "b6d2f7695157b1cb647e0e472ccdeb5b0d6e5cfe6011baa3a0c026251c645024": {
       "title": "高級中等以下學校發給優秀原住民學生獎學金實施計畫(含申請表件)",
@@ -3579,8 +3603,8 @@
       "identityType": "originalUrl",
       "contentHash": "4706f72559167a11dfaaf047e13d01fa1b4f606522fbb9a584da17a8a13938d2",
       "firstSentAt": "2026-12-22T06:50:51.097Z",
-      "lastSentAt": "2026-12-22T06:50:51.097Z",
-      "source": "smtp"
+      "lastSentAt": "2026-12-22T06:50:51.103Z",
+      "source": "log:logs/2026-12-22/scan-2026-12-22-145045-4b2fc1af-f51a-476f-a9ed-ab0b36e6e453.json"
     },
     "dfc4bb57a7c0d828834de22567b163d6589e09a5e3cdb19d1c99ff6c128c6470": {
       "title": "賀!本校學生六年一班 蕭羽希 參加舞蹈及音樂比賽榮獲佳績!",
@@ -4695,6 +4719,12 @@
       "firstSeenAt": "2026-12-11T08:36:00.999Z",
       "lastSeenAt": "2026-12-11T08:36:00.999Z"
     },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b19ff8d11f90a1409e5d9f3": {
+      "contentHash": "3bf0c37105bedb531b65afd9308ab71b47002b03b13533059c4a3c3a27c59846",
+      "title": "115學年度教育盃國民小學排球錦標賽",
+      "firstSeenAt": "2026-12-23T06:14:54.907Z",
+      "lastSeenAt": "2026-12-23T06:14:54.907Z"
+    },
     "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b1b7f795b101eecb44d81c5": {
       "contentHash": "644efd8ebe196a4aa2120927c8e7a4c8625c195b78b9c107cb07752c741e5b26",
       "title": "親子天下「桂冠2026創新線上小聚-SEL教學不卡關!如何從概念設計走向課堂實踐」",
@@ -4952,6 +4982,78 @@
       "title": "「藝起來尋美-光影的魔法劇場」教師增能研習",
       "firstSeenAt": "2026-12-22T06:50:45.107Z",
       "lastSeenAt": "2026-12-22T06:50:45.107Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2b104ac0d2e0cdb6756df3": {
+      "contentHash": "949b15ccf8129f9f22c323f66e79dd4a4421b35942c5e592ec2c9642fe30763f",
+      "title": "2027年臺北市春季全國田徑公開賽",
+      "firstSeenAt": "2026-12-23T06:14:54.907Z",
+      "lastSeenAt": "2026-12-23T06:14:54.907Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2b12bbb0c908cf4cb01252": {
+      "contentHash": "58762b64b046934988fcd8c8f1464248fa984824f45baeaa977ad75cd855679c",
+      "title": "115學年度教育盃中小學毽球錦標賽",
+      "firstSeenAt": "2026-12-23T06:15:00.221Z",
+      "lastSeenAt": "2026-12-23T06:15:00.221Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2b1668f4a857cf0cb8a4e0": {
+      "contentHash": "dd880a54c145d0462ee8d2ebf161ab8af44d45778c72e984fe3196f0dd551f7a",
+      "title": "115學年度第25屆青年盃全國中等學校太極拳錦標賽",
+      "firstSeenAt": "2026-12-23T06:14:54.907Z",
+      "lastSeenAt": "2026-12-23T06:14:54.907Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2b2677d1b33cd353ed5929": {
+      "contentHash": "b43fc010c300b1636210f91dbb8b99bd90c20feb3a0476be0094eabaf7a885fd",
+      "title": "116年臺北市青年盃羽球錦標賽",
+      "firstSeenAt": "2026-12-23T06:14:54.907Z",
+      "lastSeenAt": "2026-12-23T06:14:54.907Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2b2700d1b33cd353ed8407": {
+      "contentHash": "6f5aa1fbae0788cf77c2b1469846c49e01beca4973e3b80992e022238dbb5eb9",
+      "title": "115學年度第25屆青年盃全國中等學校太極拳錦標賽",
+      "firstSeenAt": "2026-12-23T06:14:54.907Z",
+      "lastSeenAt": "2026-12-23T06:14:54.907Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2b2a75411cefd59ec80a46": {
+      "contentHash": "2d3cea4b14f6b5cbb056e6600682385bc38f6861565e0676c0b8ae666ee56197",
+      "title": "賀!恭喜本校學生參加2026台灣國際滑輪溜冰公開賽榮獲多項佳績!",
+      "firstSeenAt": "2026-12-23T06:14:54.907Z",
+      "lastSeenAt": "2026-12-23T06:14:54.907Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2b2aa9c7964bd557c4fa8e": {
+      "contentHash": "5375e387fc197771d1094a804718f37e634cba99e12f4b5bc332a92fccb6f85d",
+      "title": "賀!恭喜本校學生參加115年度第48屆中正盃全國溜冰錦標賽榮獲多項佳績!",
+      "firstSeenAt": "2026-12-23T06:14:54.907Z",
+      "lastSeenAt": "2026-12-23T06:14:54.907Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2b2b0149a259d56bee682f": {
+      "contentHash": "72c640ac787843578fcc63301b95444f918066be0096c3ebe74ec23d6bc3e794",
+      "title": "賀!恭喜六年三班王星樂參加115年全國競技體操錦標賽、臺北市115學年度教育盃中小學競技體操錦標賽榮獲多項佳績!",
+      "firstSeenAt": "2026-12-23T06:14:54.907Z",
+      "lastSeenAt": "2026-12-23T06:14:54.907Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2b2c4f1c25dcd5aa89f065": {
+      "contentHash": "bf85c9718a6f66017a762fa5486fafbc8e110c404fbfa08752acbd91f87d375c",
+      "title": "115學年度第2學期「原住民族語教育教學助理計畫」",
+      "firstSeenAt": "2026-12-23T06:14:54.907Z",
+      "lastSeenAt": "2026-12-23T06:14:54.907Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2b2cac9f33dad5ca3726cf": {
+      "contentHash": "61c13a60f72b9b3ae0795a61f9585b516f979d4ea2f861e4005718f664262ba3",
+      "title": "賀!恭喜本校學生參加臺北市115學年度學生音樂比賽榮獲團體組及個人組多項佳績!",
+      "firstSeenAt": "2026-12-23T06:15:00.221Z",
+      "lastSeenAt": "2026-12-23T06:15:00.221Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2b2e311c25dcd5aa8ac5b2": {
+      "contentHash": "90efc1bf3c99882ef29c2e52e73b5f244f32b99c38f571e4cd03e6650e0f2fd0",
+      "title": "賀!本校三年六班廖恩煥於115年第44屆臺北市中正盃溜冰錦標賽國小三年級 男子組 200公尺計時賽榮獲第三名佳績!",
+      "firstSeenAt": "2026-12-23T06:14:54.907Z",
+      "lastSeenAt": "2026-12-23T06:14:54.907Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2b2e6d8e69c8d57d25c89c": {
+      "contentHash": "9937dad81b65e1ba2368e15452bca60e46495786429e3fbd77f38e0b9a9720b0",
+      "title": "賀!本校四年七班林彥博於115年十一月IGOLF聯誼賽男D組榮獲第五名佳績!",
+      "firstSeenAt": "2026-12-23T06:14:54.907Z",
+      "lastSeenAt": "2026-12-23T06:14:54.907Z"
     }
   }
 }
