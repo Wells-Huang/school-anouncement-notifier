@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T06:15:00.221Z",
+  "updatedAt": "2026-12-24T06:23:14.648Z",
   "sentVersions": {
     "01043480e16869b2b63254dc037fb2cb6516152871990bea8e1bc9399b4f0c7a": {
       "title": "【轉知】機器人微課程手冊",
@@ -1360,6 +1360,18 @@
       "lastSentAt": "2026-11-25T08:01:00.675Z",
       "source": "log:logs/2026-11-25/scan-2026-11-25-155758-b5e0ef2e-5419-4118-8e51-fdeaad131a89.json"
     },
+    "538a67a0950fd650e932d30274463c6f473fd033ab57d09ee478d912293189df": {
+      "title": "2026-2027賽季數學無國界大賽",
+      "category": "活動/競賽",
+      "publishedDate": "2026/12/24",
+      "updatedDate": "2026/12/24",
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2cb361ded340bab68d65ed",
+      "identityType": "originalUrl",
+      "contentHash": "91022796fa95f50c68b9534286a265dca2655a3a43c348fe69e0cd55c07d2a7f",
+      "firstSentAt": "2026-12-24T06:23:14.648Z",
+      "lastSentAt": "2026-12-24T06:23:14.648Z",
+      "source": "smtp"
+    },
     "53930c4bb07bea7af89fe7b9e064a28219c16b8d2dcc55caed8490aacdd696d2": {
       "title": "115年度「臺北市本土小學堂」教學活動教案甄選計畫",
       "category": "活動/競賽",
@@ -1581,8 +1593,8 @@
       "identityType": "originalUrl",
       "contentHash": "58762b64b046934988fcd8c8f1464248fa984824f45baeaa977ad75cd855679c",
       "firstSentAt": "2026-12-23T06:15:00.221Z",
-      "lastSentAt": "2026-12-23T06:15:00.221Z",
-      "source": "smtp"
+      "lastSentAt": "2026-12-23T06:15:00.227Z",
+      "source": "log:logs/2026-12-23/scan-2026-12-23-141454-6ad325d3-3def-4a2e-af12-f989489657eb.json"
     },
     "5f9b8037f967d1f2cd5b69190fd2c51feffe6ad238c2587bc178ceec54144e54": {
       "title": "【重要】115學年度第2學期課外社團招生簡章暨報名資訊公告",
@@ -1729,6 +1741,18 @@
       "firstSentAt": "2026-12-15T19:40:01.377Z",
       "lastSentAt": "2026-12-16T11:48:42.492Z",
       "source": "log:logs/2026-12-16/scan-2026-12-16-194836-c6dc72a2-9c4c-497c-b633-06b608df6ed8.json"
+    },
+    "66736b6b01f44a8e6a8726442daa5e748ebde03aacc317a951d958d2417466bf": {
+      "title": "【轉知】115學年度第2學期「原住民族語教育教學助理計畫」",
+      "category": "公文公告",
+      "publishedDate": "2026/12/23",
+      "updatedDate": "2026/12/23",
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2b2c4f1c25dcd5aa89f065",
+      "identityType": "originalUrl",
+      "contentHash": "cbd8f42789e6cb2f507d966c3a349558f53c67042153d057e9bc1773957bd54e",
+      "firstSentAt": "2026-12-24T06:23:14.648Z",
+      "lastSentAt": "2026-12-24T06:23:14.648Z",
+      "source": "smtp"
     },
     "66d90c1524e79a9b5127a2442c2e494ce8631d769413631eef91af93fa48d7e0": {
       "title": "【轉知】新北市政府教育局--116學年度學前入小一身心障礙學生特殊教育鑑定安置暨【暫緩入學】實施計畫、宣導海報及摺頁電子檔",
@@ -2036,8 +2060,8 @@
       "identityType": "originalUrl",
       "contentHash": "61c13a60f72b9b3ae0795a61f9585b516f979d4ea2f861e4005718f664262ba3",
       "firstSentAt": "2026-12-23T06:15:00.221Z",
-      "lastSentAt": "2026-12-23T06:15:00.221Z",
-      "source": "smtp"
+      "lastSentAt": "2026-12-23T06:15:00.227Z",
+      "source": "log:logs/2026-12-23/scan-2026-12-23-141454-6ad325d3-3def-4a2e-af12-f989489657eb.json"
     },
     "7bbe9e425c37d122228b0de292b211af67e9b684ede8f8b2d87581e35d7ff396": {
       "title": "轉知財團法人王月蘭慈善基金會2026年辦理「月蘭獎」 申請辦法與報名表",
@@ -3037,8 +3061,8 @@
       "identityType": "originalUrl",
       "contentHash": "64e2f7c3ece35df2775906fb6a9d2ef0889f95e1deafe039c57ffea926b4e526",
       "firstSentAt": "2026-12-22T06:50:51.097Z",
-      "lastSentAt": "2026-12-22T06:50:51.103Z",
-      "source": "log:logs/2026-12-22/scan-2026-12-22-145045-4b2fc1af-f51a-476f-a9ed-ab0b36e6e453.json"
+      "lastSentAt": "2026-12-23T06:15:00.227Z",
+      "source": "log:logs/2026-12-23/scan-2026-12-23-141454-6ad325d3-3def-4a2e-af12-f989489657eb.json"
     },
     "b6d2f7695157b1cb647e0e472ccdeb5b0d6e5cfe6011baa3a0c026251c645024": {
       "title": "高級中等以下學校發給優秀原住民學生獎學金實施計畫(含申請表件)",
@@ -4978,10 +5002,10 @@
       "lastSeenAt": "2026-12-22T06:50:51.097Z"
     },
     "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b29e89d4d31747fedbe0832": {
-      "contentHash": "acc00917b47371ee0ef6cf3d34210bc68ddc66226dfd9bab25bac3b4ac1f4fd5",
+      "contentHash": "b2b811f00523bba9e47bb20457d54e5282e01fc6af9f1e4b7bace962f544df82",
       "title": "「藝起來尋美-光影的魔法劇場」教師增能研習",
       "firstSeenAt": "2026-12-22T06:50:45.107Z",
-      "lastSeenAt": "2026-12-22T06:50:45.107Z"
+      "lastSeenAt": "2026-12-24T06:23:03.202Z"
     },
     "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2b104ac0d2e0cdb6756df3": {
       "contentHash": "949b15ccf8129f9f22c323f66e79dd4a4421b35942c5e592ec2c9642fe30763f",
@@ -5032,10 +5056,10 @@
       "lastSeenAt": "2026-12-23T06:14:54.907Z"
     },
     "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2b2c4f1c25dcd5aa89f065": {
-      "contentHash": "bf85c9718a6f66017a762fa5486fafbc8e110c404fbfa08752acbd91f87d375c",
-      "title": "115學年度第2學期「原住民族語教育教學助理計畫」",
+      "contentHash": "cbd8f42789e6cb2f507d966c3a349558f53c67042153d057e9bc1773957bd54e",
+      "title": "【轉知】115學年度第2學期「原住民族語教育教學助理計畫」",
       "firstSeenAt": "2026-12-23T06:14:54.907Z",
-      "lastSeenAt": "2026-12-23T06:14:54.907Z"
+      "lastSeenAt": "2026-12-24T06:23:14.648Z"
     },
     "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2b2cac9f33dad5ca3726cf": {
       "contentHash": "61c13a60f72b9b3ae0795a61f9585b516f979d4ea2f861e4005718f664262ba3",
@@ -5054,6 +5078,12 @@
       "title": "賀!本校四年七班林彥博於115年十一月IGOLF聯誼賽男D組榮獲第五名佳績!",
       "firstSeenAt": "2026-12-23T06:14:54.907Z",
       "lastSeenAt": "2026-12-23T06:14:54.907Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2cb361ded340bab68d65ed": {
+      "contentHash": "91022796fa95f50c68b9534286a265dca2655a3a43c348fe69e0cd55c07d2a7f",
+      "title": "2026-2027賽季數學無國界大賽",
+      "firstSeenAt": "2026-12-24T06:23:14.648Z",
+      "lastSeenAt": "2026-12-24T06:23:14.648Z"
     }
   }
 }
