@@ -1,13 +1,13 @@
 {
-  "runId": "75e9b90b-4a23-4294-a992-946abf033c35",
+  "runId": "92915913-296e-462a-9ab9-1d0eb2e3b023",
   "scanMode": "rss",
   "execution": {
-    "startedAtUtc": "2026-12-24T06:23:03.202Z",
-    "completedAtUtc": "2026-12-24T06:23:14.652Z",
-    "executedAtTaipei": "2026/12/24 14:23:03",
+    "startedAtUtc": "2026-12-25T06:25:21.683Z",
+    "completedAtUtc": "2026-12-25T06:25:26.801Z",
+    "executedAtTaipei": "2026/12/25 14:25:21",
     "timezone": "Asia/Taipei",
-    "windowStartUtc": "2026-12-23T03:23:03.202Z",
-    "windowEndUtc": "2026-12-24T06:23:03.202Z"
+    "windowStartUtc": "2026-12-24T03:25:21.682Z",
+    "windowEndUtc": "2026-12-25T06:25:21.682Z"
   },
   "source": {
     "pageUrl": "https://www.gtes.tp.edu.tw/nss/p/index"
@@ -60,13 +60,13 @@
   },
   "counts": {
     "scanned": 739,
-    "recent24h": 14,
-    "contentUpdated": 2,
-    "relevant": 4,
-    "newRelevant": 2,
-    "alreadySent": 2,
-    "sameVersionDuplicates": 0,
-    "skipped": 10,
+    "recent24h": 3,
+    "contentUpdated": 0,
+    "relevant": 3,
+    "newRelevant": 1,
+    "alreadySent": 1,
+    "sameVersionDuplicates": 1,
+    "skipped": 0,
     "duplicatesRemoved": 0,
     "detailAttempts": 0,
     "detailSuccesses": 0,
@@ -77,136 +77,126 @@
       "relevant": true,
       "bucket": "今天必看",
       "priority": "高",
-      "title": "【轉知】115學年度第2學期「原住民族語教育教學助理計畫」",
-      "publishedDate": "2026/12/23",
-      "updatedDate": "2026/12/23",
-      "category": "公文公告",
+      "title": "115-2課外社團第一階段錄取名單公告",
+      "publishedDate": "2026/12/24",
+      "updatedDate": "2026/12/24",
+      "category": "校務公告",
       "unit": "",
-      "reason": "【內容已更新】提到請假；屬於活動、課程；涉及請假；有重要日期：2027/02/17，與小五學生或家長的安排有關。",
-      "action": "請留意2027/02/17前的報名、繳費、回覆或收件要求，並依原公告辦理。",
-      "deadline": "2027/02/17",
+      "reason": "提到學生；屬於課程、資訊；有重要日期：2027/01/03，與小五學生或家長的安排有關。",
+      "action": "請留意2027/01/03前的報名、繳費、回覆或收件要求，並依原公告辦理。",
+      "deadline": "2027/01/03",
       "importantDates": [
         {
-          "date": "2026/02/17",
-          "context": "試分數進行錄取,以通過中高級者優先錄取。 (三)申請期程: 1、申請期限:即日起至116年2月17日(星期三)。 2、面試時間:116年2月23日(星期二),上午10至12時。 3、期初會議"
+          "date": "2026/01/03",
+          "context": "額之社團進行報名。 四、後續報名時間如下: 第二階段:115年12月28日(一)至116年1月3日(日)。 第三階段:116年1月11日(一)至1月17日(日),僅開放加選。 相關報名及課"
         },
         {
-          "date": "2026/02/23",
-          "context": ")申請期程: 1、申請期限:即日起至116年2月17日(星期三)。 2、面試時間:116年2月23日(星期二),上午10至12時。 3、期初會議:116年3月10日(星期三),下午5時至8時"
+          "date": "2026/01/11",
+          "context": "如下: 第二階段:115年12月28日(一)至116年1月3日(日)。 第三階段:116年1月11日(一)至1月17日(日),僅開放加選。 相關報名及課程資訊,請參閱本校115學年度第2學期"
         },
         {
-          "date": "2026/03/10",
-          "context": "。 2、面試時間:116年2月23日(星期二),上午10至12時。 3、期初會議:116年3月10日(星期三),下午5時至8時。 4、計畫執行:116年3月15日(星期一)至116年6月18"
+          "date": "2026/01/17",
+          "context": "115年12月28日(一)至116年1月3日(日)。 第三階段:116年1月11日(一)至1月17日(日),僅開放加選。 相關報名及課程資訊,請參閱本校115學年度第2學期課外社團招生簡章。"
         },
         {
-          "date": "2026/03/15",
-          "context": "時。 3、期初會議:116年3月10日(星期三),下午5時至8時。 4、計畫執行:116年3月15日(星期一)至116年6月18日(星期五)。 5、實施方式:教學助理每週參與協同教學時間12"
+          "date": "2026/12/28",
+          "context": "名之學生,可於後續報名階段選擇尚有缺額之社團進行報名。 四、後續報名時間如下: 第二階段:115年12月28日(一)至116年1月3日(日)。 第三階段:116年1月11日(一)至1月17日(日),僅"
         },
         {
-          "date": "2026/06/18",
-          "context": "月10日(星期三),下午5時至8時。 4、計畫執行:116年3月15日(星期一)至116年6月18日(星期五)。 5、實施方式:教學助理每週參與協同教學時間12小時,計畫內容為學習並協助族語"
+          "date": "2026/12/28",
+          "context": ",可於後續報名階段選擇尚有缺額之社團進行報名。 四、後續報名時間如下: 第二階段:115年12月28日(一)至116年1月3日(日)。 第三階段:116年1月11日(一)至1月17日(日),僅"
         },
         {
-          "date": "2027/02/17",
-          "context": "將依據面試分數進行錄取,以通過中高級者優先錄取。 (三)申請期程: 1、申請期限:即日起至116年2月17日(星期三)。 2、面試時間:116年2月23日(星期二),上午10至12時。 3、期初會議"
+          "date": "2027/01/03",
+          "context": "擇尚有缺額之社團進行報名。 四、後續報名時間如下: 第二階段:115年12月28日(一)至116年1月3日(日)。 第三階段:116年1月11日(一)至1月17日(日),僅開放加選。 相關報名及課"
         },
         {
-          "date": "2027/02/23",
-          "context": "。 (三)申請期程: 1、申請期限:即日起至116年2月17日(星期三)。 2、面試時間:116年2月23日(星期二),上午10至12時。 3、期初會議:116年3月10日(星期三),下午5時至8時"
-        },
-        {
-          "date": "2027/03/10",
-          "context": "星期三)。 2、面試時間:116年2月23日(星期二),上午10至12時。 3、期初會議:116年3月10日(星期三),下午5時至8時。 4、計畫執行:116年3月15日(星期一)至116年6月18"
-        },
-        {
-          "date": "2027/03/15",
-          "context": "0至12時。 3、期初會議:116年3月10日(星期三),下午5時至8時。 4、計畫執行:116年3月15日(星期一)至116年6月18日(星期五)。 5、實施方式:教學助理每週參與協同教學時間12"
-        },
-        {
-          "date": "2027/06/18",
-          "context": "16年3月10日(星期三),下午5時至8時。 4、計畫執行:116年3月15日(星期一)至116年6月18日(星期五)。 5、實施方式:教學助理每週參與協同教學時間12小時,計畫內容為學習並協助族語"
+          "date": "2027/01/11",
+          "context": "報名時間如下: 第二階段:115年12月28日(一)至116年1月3日(日)。 第三階段:116年1月11日(一)至1月17日(日),僅開放加選。 相關報名及課程資訊,請參閱本校115學年度第2學期"
         }
       ],
-      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2b2c4f1c25dcd5aa89f065?vector=private&static=false",
-      "summary": "一、依據《原住民族教育法》、本市原住民族教育方案(115—119年)及本市115學年度原住民族教育資源中心計畫辦理。 二、為培育本市原住民族語師資,傳承原住民族文化及語言,本市特訂定旨揭計畫,希透過協同教學及文化傳承活動,提供未來有意願擔任族語教師者觀摩機會,培養族語教學能量及促進對族語教學現場之認識,激發其教學動機及意願。",
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2cdc5c262197cde255f1c9?vector=private&static=false",
+      "summary": "一、本校115學年度第2學期課外社團第一階段報名及抽籤作業已完成,錄取名單詳如附件。 二、社團名稱如為進階班及高階班,須經教練考核通過後,始得錄取。",
       "matchedKeywords": [
-        "期限",
-        "AI",
-        "請假"
+        "學生",
+        "報名",
+        "社團",
+        "資訊"
       ],
       "exclusionMatches": [],
       "expired": false,
       "detailRead": true,
-      "datePrecision": "content-hash",
-      "contentHash": "cbd8f42789e6cb2f507d966c3a349558f53c67042153d057e9bc1773957bd54e",
-      "contentUpdated": true,
+      "datePrecision": "timestamp",
+      "contentHash": "7bf7da9dbb46771c2fde10bd04803c34f4abad982d6a5c69261023009ee49bdb",
+      "contentUpdated": false,
       "attachments": [
-        "實施計畫.pdf"
+        "115-2課外社團第一階段錄取名單-週一.pdf",
+        "115-2課外社團第一階段錄取名單-週二.pdf",
+        "115-2課外社團第一階段錄取名單-週四.pdf",
+        "115-2課外社團第一階段錄取名單-週五.pdf"
       ]
     },
     {
       "relevant": true,
       "bucket": "今天必看",
       "priority": "高",
-      "title": "115學年度教育盃中小學毽球錦標賽",
-      "publishedDate": "2026/12/23",
-      "updatedDate": "2026/12/23",
+      "title": "115-2課外社團第一階段錄取名單公告",
+      "publishedDate": "2026/12/24",
+      "updatedDate": "2026/12/24",
       "category": "活動/競賽",
       "unit": "",
-      "reason": "提到學生；屬於活動、比賽；有重要日期：2027/01/15，與小五學生或家長的安排有關。",
-      "action": "請留意2027/01/15前的報名、繳費、回覆或收件要求，並依原公告辦理。",
-      "deadline": "2027/01/15",
+      "reason": "提到學生；屬於課程、資訊；有重要日期：2027/01/03，與小五學生或家長的安排有關。",
+      "action": "請留意2027/01/03前的報名、繳費、回覆或收件要求，並依原公告辦理。",
+      "deadline": "2027/01/03",
       "importantDates": [
         {
-          "date": "2026/01/15",
-          "context": "期:116年3月23日(星期二)至3月25日(星期四)。 (二)報名日期:即日起至116年1月15日(星期五)截止,請參賽學校務必於報名期限內完成報名,報名截止後一概不得增刪、修改報名資料。"
+          "date": "2026/01/03",
+          "context": "額之社團進行報名。 四、後續報名時間如下: 第二階段:115年12月28日(一)至116年1月3日(日)。 第三階段:116年1月11日(一)至1月17日(日),僅開放加選。 相關報名及課"
         },
         {
-          "date": "2026/02/17",
-          "context": "活動中心(臺北市內湖區行善路179號)。 (四)領隊及抽籤會議日期(不另函通知):116年2月17日(星期三)下午1時30分於潭美國小會議室舉行,未出席者由承辦單位代為抽籤,不得異議。 三、"
+          "date": "2026/01/11",
+          "context": "如下: 第二階段:115年12月28日(一)至116年1月3日(日)。 第三階段:116年1月11日(一)至1月17日(日),僅開放加選。 相關報名及課程資訊,請參閱本校115學年度第2學期"
         },
         {
-          "date": "2026/03/23",
-          "context": "學毽球競技實力,本局委請潭美國小承辦旨揭賽事,相關資訊摘要如下: (一)比賽日期:116年3月23日(星期二)至3月25日(星期四)。 (二)報名日期:即日起至116年1月15日(星期五)截"
+          "date": "2026/01/17",
+          "context": "115年12月28日(一)至116年1月3日(日)。 第三階段:116年1月11日(一)至1月17日(日),僅開放加選。 相關報名及課程資訊,請參閱本校115學年度第2學期課外社團招生簡章。"
         },
         {
-          "date": "2026/03/25",
-          "context": "請潭美國小承辦旨揭賽事,相關資訊摘要如下: (一)比賽日期:116年3月23日(星期二)至3月25日(星期四)。 (二)報名日期:即日起至116年1月15日(星期五)截止,請參賽學校務必於報"
+          "date": "2026/12/28",
+          "context": "名之學生,可於後續報名階段選擇尚有缺額之社團進行報名。 四、後續報名時間如下: 第二階段:115年12月28日(一)至116年1月3日(日)。 第三階段:116年1月11日(一)至1月17日(日),僅"
         },
         {
-          "date": "2026/12/15",
-          "context": "115學年度教育盃中小學毽球錦標賽 一、依據臺北市內湖區潭美國民小學115年12月15日北市潭國小學字第1156008578號函辦理。 二、為提升本市中小學毽球競技實力,本局委請"
+          "date": "2026/12/28",
+          "context": ",可於後續報名階段選擇尚有缺額之社團進行報名。 四、後續報名時間如下: 第二階段:115年12月28日(一)至116年1月3日(日)。 第三階段:116年1月11日(一)至1月17日(日),僅"
         },
         {
-          "date": "2027/01/15",
-          "context": ")比賽日期:116年3月23日(星期二)至3月25日(星期四)。 (二)報名日期:即日起至116年1月15日(星期五)截止,請參賽學校務必於報名期限內完成報名,報名截止後一概不得增刪、修改報名資料。"
+          "date": "2027/01/03",
+          "context": "擇尚有缺額之社團進行報名。 四、後續報名時間如下: 第二階段:115年12月28日(一)至116年1月3日(日)。 第三階段:116年1月11日(一)至1月17日(日),僅開放加選。 相關報名及課"
         },
         {
-          "date": "2027/02/17",
-          "context": "小學3樓活動中心(臺北市內湖區行善路179號)。 (四)領隊及抽籤會議日期(不另函通知):116年2月17日(星期三)下午1時30分於潭美國小會議室舉行,未出席者由承辦單位代為抽籤,不得異議。 三、"
-        },
-        {
-          "date": "2027/03/23",
-          "context": "本市中小學毽球競技實力,本局委請潭美國小承辦旨揭賽事,相關資訊摘要如下: (一)比賽日期:116年3月23日(星期二)至3月25日(星期四)。 (二)報名日期:即日起至116年1月15日(星期五)截"
+          "date": "2027/01/11",
+          "context": "報名時間如下: 第二階段:115年12月28日(一)至116年1月3日(日)。 第三階段:116年1月11日(一)至1月17日(日),僅開放加選。 相關報名及課程資訊,請參閱本校115學年度第2學期"
         }
       ],
-      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2b12bbb0c908cf4cb01252?vector=private&static=false",
-      "summary": "一、依據臺北市內湖區潭美國民小學115年12月15日北市潭國小學字第1156008578號函辦理。 二、為提升本市中小學毽球競技實力,本局委請潭美國小承辦旨揭賽事,相關資訊摘要如下: (一)比賽日期:116年3月23日(星期二)至3月25日(星期四)。",
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2cdc5c262197cde255f1c9?vector=private&static=false",
+      "summary": "一、本校115學年度第2學期課外社團第一階段報名及抽籤作業已完成,錄取名單詳如附件。 二、社團名稱如為進階班及高階班,須經教練考核通過後,始得錄取。",
       "matchedKeywords": [
         "學生",
         "報名",
-        "期限",
-        "比賽",
+        "社團",
         "資訊"
       ],
       "exclusionMatches": [],
       "expired": false,
       "detailRead": true,
-      "datePrecision": "date-only",
-      "contentHash": "58762b64b046934988fcd8c8f1464248fa984824f45baeaa977ad75cd855679c",
+      "datePrecision": "timestamp",
+      "contentHash": "7bf7da9dbb46771c2fde10bd04803c34f4abad982d6a5c69261023009ee49bdb",
       "contentUpdated": false,
       "attachments": [
-        "競賽規程.pdf"
+        "115-2課外社團第一階段錄取名單-週一.pdf",
+        "115-2課外社團第一階段錄取名單-週二.pdf",
+        "115-2課外社團第一階段錄取名單-週四.pdf",
+        "115-2課外社團第一階段錄取名單-週五.pdf"
       ]
     },
     {
@@ -238,34 +228,6 @@
       "attachments": [
         "附件.pdf"
       ]
-    },
-    {
-      "relevant": true,
-      "bucket": "適合女兒參加",
-      "priority": "中",
-      "title": "賀!恭喜本校學生參加臺北市115學年度學生音樂比賽榮獲團體組及個人組多項佳績!",
-      "publishedDate": "2026/12/23",
-      "updatedDate": "2026/12/23",
-      "category": "榮譽榜",
-      "unit": "",
-      "reason": "提到學生；屬於比賽、音樂，與小五學生或家長的安排有關。",
-      "action": "若女兒有興趣，請查看簡章、資格與期限，再決定是否報名或準備作品。",
-      "deadline": "無明確截止日期",
-      "importantDates": [],
-      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2b2cac9f33dad5ca3726cf?vector=private&static=false",
-      "summary": "團體組 國小團體組A組音樂班管弦樂合奏 優等 第一名 古亭國小音樂班學生 國小團體組B組非音樂班管樂合奏 優等 古亭國小管樂團學生 國小團體組B組非音樂班弦樂合奏 優等 古亭國小弦樂團學生 個人組 國小個人組A組音樂班長笛(Flute)獨奏 優等 第一名 六年九班 石家彤 國小個人組A組音樂班長笛(Flute)獨奏 優等 第二名 六年九班 林莊鎮 國小個人組A組音樂班長笛(Flute)獨奏 甲等 五年八班 魏瑶宣 國小個人組A組音樂班雙簧管(Oboe)獨奏 優等 第一名 六年九班 顏語瑢 國小個人組A組音樂班單簧管(Clarinet)獨奏 優等 第一名…",
-      "matchedKeywords": [
-        "學生",
-        "比賽",
-        "音樂"
-      ],
-      "exclusionMatches": [],
-      "expired": false,
-      "detailRead": true,
-      "datePrecision": "date-only",
-      "contentHash": "61c13a60f72b9b3ae0795a61f9585b516f979d4ea2f861e4005718f664262ba3",
-      "contentUpdated": false,
-      "attachments": []
     }
   ],
   "emailAnnouncements": [
@@ -273,179 +235,89 @@
       "relevant": true,
       "bucket": "今天必看",
       "priority": "高",
-      "title": "【轉知】115學年度第2學期「原住民族語教育教學助理計畫」",
-      "publishedDate": "2026/12/23",
-      "updatedDate": "2026/12/23",
-      "category": "公文公告",
-      "unit": "",
-      "reason": "【內容已更新】提到請假；屬於活動、課程；涉及請假；有重要日期：2027/02/17，與小五學生或家長的安排有關。",
-      "action": "請留意2027/02/17前的報名、繳費、回覆或收件要求，並依原公告辦理。",
-      "deadline": "2027/02/17",
-      "importantDates": [
-        {
-          "date": "2026/02/17",
-          "context": "試分數進行錄取,以通過中高級者優先錄取。 (三)申請期程: 1、申請期限:即日起至116年2月17日(星期三)。 2、面試時間:116年2月23日(星期二),上午10至12時。 3、期初會議"
-        },
-        {
-          "date": "2026/02/23",
-          "context": ")申請期程: 1、申請期限:即日起至116年2月17日(星期三)。 2、面試時間:116年2月23日(星期二),上午10至12時。 3、期初會議:116年3月10日(星期三),下午5時至8時"
-        },
-        {
-          "date": "2026/03/10",
-          "context": "。 2、面試時間:116年2月23日(星期二),上午10至12時。 3、期初會議:116年3月10日(星期三),下午5時至8時。 4、計畫執行:116年3月15日(星期一)至116年6月18"
-        },
-        {
-          "date": "2026/03/15",
-          "context": "時。 3、期初會議:116年3月10日(星期三),下午5時至8時。 4、計畫執行:116年3月15日(星期一)至116年6月18日(星期五)。 5、實施方式:教學助理每週參與協同教學時間12"
-        },
-        {
-          "date": "2026/06/18",
-          "context": "月10日(星期三),下午5時至8時。 4、計畫執行:116年3月15日(星期一)至116年6月18日(星期五)。 5、實施方式:教學助理每週參與協同教學時間12小時,計畫內容為學習並協助族語"
-        },
-        {
-          "date": "2027/02/17",
-          "context": "將依據面試分數進行錄取,以通過中高級者優先錄取。 (三)申請期程: 1、申請期限:即日起至116年2月17日(星期三)。 2、面試時間:116年2月23日(星期二),上午10至12時。 3、期初會議"
-        },
-        {
-          "date": "2027/02/23",
-          "context": "。 (三)申請期程: 1、申請期限:即日起至116年2月17日(星期三)。 2、面試時間:116年2月23日(星期二),上午10至12時。 3、期初會議:116年3月10日(星期三),下午5時至8時"
-        },
-        {
-          "date": "2027/03/10",
-          "context": "星期三)。 2、面試時間:116年2月23日(星期二),上午10至12時。 3、期初會議:116年3月10日(星期三),下午5時至8時。 4、計畫執行:116年3月15日(星期一)至116年6月18"
-        },
-        {
-          "date": "2027/03/15",
-          "context": "0至12時。 3、期初會議:116年3月10日(星期三),下午5時至8時。 4、計畫執行:116年3月15日(星期一)至116年6月18日(星期五)。 5、實施方式:教學助理每週參與協同教學時間12"
-        },
-        {
-          "date": "2027/06/18",
-          "context": "16年3月10日(星期三),下午5時至8時。 4、計畫執行:116年3月15日(星期一)至116年6月18日(星期五)。 5、實施方式:教學助理每週參與協同教學時間12小時,計畫內容為學習並協助族語"
-        }
-      ],
-      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2b2c4f1c25dcd5aa89f065?vector=private&static=false",
-      "summary": "一、依據《原住民族教育法》、本市原住民族教育方案(115—119年)及本市115學年度原住民族教育資源中心計畫辦理。 二、為培育本市原住民族語師資,傳承原住民族文化及語言,本市特訂定旨揭計畫,希透過協同教學及文化傳承活動,提供未來有意願擔任族語教師者觀摩機會,培養族語教學能量及促進對族語教學現場之認識,激發其教學動機及意願。",
-      "matchedKeywords": [
-        "期限",
-        "AI",
-        "請假"
-      ],
-      "exclusionMatches": [],
-      "expired": false,
-      "detailRead": true,
-      "datePrecision": "content-hash",
-      "contentHash": "cbd8f42789e6cb2f507d966c3a349558f53c67042153d057e9bc1773957bd54e",
-      "contentUpdated": true,
-      "attachments": [
-        "實施計畫.pdf"
-      ]
-    },
-    {
-      "relevant": true,
-      "bucket": "適合女兒參加",
-      "priority": "中",
-      "title": "2026-2027賽季數學無國界大賽",
+      "title": "115-2課外社團第一階段錄取名單公告",
       "publishedDate": "2026/12/24",
       "updatedDate": "2026/12/24",
-      "category": "活動/競賽",
+      "category": "校務公告",
       "unit": "",
-      "reason": "提到學生；屬於比賽、資訊，與小五學生或家長的安排有關。",
-      "action": "若女兒有興趣，請查看簡章、資格與期限，再決定是否報名或準備作品。",
-      "deadline": "無明確截止日期",
-      "importantDates": [],
-      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2cb361ded340bab68d65ed?vector=private&static=false",
-      "summary": "一、本競賽宗旨為:為提升國內學生數學程度,與國際數學接軌,發掘優秀人才。 二、本競賽為國際競賽,試題為全英文試題,可以準備紙本的英文字典或一張A4的單字表作為參考。",
+      "reason": "提到學生；屬於課程、資訊；有重要日期：2027/01/03，與小五學生或家長的安排有關。",
+      "action": "請留意2027/01/03前的報名、繳費、回覆或收件要求，並依原公告辦理。",
+      "deadline": "2027/01/03",
+      "importantDates": [
+        {
+          "date": "2026/01/03",
+          "context": "額之社團進行報名。 四、後續報名時間如下: 第二階段:115年12月28日(一)至116年1月3日(日)。 第三階段:116年1月11日(一)至1月17日(日),僅開放加選。 相關報名及課"
+        },
+        {
+          "date": "2026/01/11",
+          "context": "如下: 第二階段:115年12月28日(一)至116年1月3日(日)。 第三階段:116年1月11日(一)至1月17日(日),僅開放加選。 相關報名及課程資訊,請參閱本校115學年度第2學期"
+        },
+        {
+          "date": "2026/01/17",
+          "context": "115年12月28日(一)至116年1月3日(日)。 第三階段:116年1月11日(一)至1月17日(日),僅開放加選。 相關報名及課程資訊,請參閱本校115學年度第2學期課外社團招生簡章。"
+        },
+        {
+          "date": "2026/12/28",
+          "context": "名之學生,可於後續報名階段選擇尚有缺額之社團進行報名。 四、後續報名時間如下: 第二階段:115年12月28日(一)至116年1月3日(日)。 第三階段:116年1月11日(一)至1月17日(日),僅"
+        },
+        {
+          "date": "2026/12/28",
+          "context": ",可於後續報名階段選擇尚有缺額之社團進行報名。 四、後續報名時間如下: 第二階段:115年12月28日(一)至116年1月3日(日)。 第三階段:116年1月11日(一)至1月17日(日),僅"
+        },
+        {
+          "date": "2027/01/03",
+          "context": "擇尚有缺額之社團進行報名。 四、後續報名時間如下: 第二階段:115年12月28日(一)至116年1月3日(日)。 第三階段:116年1月11日(一)至1月17日(日),僅開放加選。 相關報名及課"
+        },
+        {
+          "date": "2027/01/11",
+          "context": "報名時間如下: 第二階段:115年12月28日(一)至116年1月3日(日)。 第三階段:116年1月11日(一)至1月17日(日),僅開放加選。 相關報名及課程資訊,請參閱本校115學年度第2學期"
+        }
+      ],
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2cdc5c262197cde255f1c9?vector=private&static=false",
+      "summary": "一、本校115學年度第2學期課外社團第一階段報名及抽籤作業已完成,錄取名單詳如附件。 二、社團名稱如為進階班及高階班,須經教練考核通過後,始得錄取。",
       "matchedKeywords": [
         "學生",
-        "比賽",
+        "報名",
+        "社團",
         "資訊"
       ],
       "exclusionMatches": [],
       "expired": false,
       "detailRead": true,
       "datePrecision": "timestamp",
-      "contentHash": "91022796fa95f50c68b9534286a265dca2655a3a43c348fe69e0cd55c07d2a7f",
+      "contentHash": "7bf7da9dbb46771c2fde10bd04803c34f4abad982d6a5c69261023009ee49bdb",
       "contentUpdated": false,
       "attachments": [
-        "附件.pdf"
+        "115-2課外社團第一階段錄取名單-週一.pdf",
+        "115-2課外社團第一階段錄取名單-週二.pdf",
+        "115-2課外社團第一階段錄取名單-週四.pdf",
+        "115-2課外社團第一階段錄取名單-週五.pdf"
       ]
     }
   ],
   "alreadySentAnnouncements": [
     {
-      "title": "115學年度教育盃中小學毽球錦標賽",
-      "publishedDate": "2026/12/23",
-      "updatedDate": "2026/12/23",
+      "title": "2026-2027賽季數學無國界大賽",
+      "publishedDate": "2026/12/24",
+      "updatedDate": "2026/12/24",
       "category": "活動/競賽",
-      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2b12bbb0c908cf4cb01252?vector=private&static=false",
-      "firstSentAt": "2026-12-23T06:15:00.221Z",
-      "lastSentAt": "2026-12-23T06:15:00.227Z",
-      "reason": "相同原始公告連結與更新日期已成功寄送"
-    },
-    {
-      "title": "賀!恭喜本校學生參加臺北市115學年度學生音樂比賽榮獲團體組及個人組多項佳績!",
-      "publishedDate": "2026/12/23",
-      "updatedDate": "2026/12/23",
-      "category": "榮譽榜",
-      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2b2cac9f33dad5ca3726cf?vector=private&static=false",
-      "firstSentAt": "2026-12-23T06:15:00.221Z",
-      "lastSentAt": "2026-12-23T06:15:00.227Z",
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2cb361ded340bab68d65ed?vector=private&static=false",
+      "firstSentAt": "2026-12-24T06:23:14.648Z",
+      "lastSentAt": "2026-12-24T06:23:14.652Z",
       "reason": "相同原始公告連結與更新日期已成功寄送"
     }
   ],
-  "sameVersionDuplicateAnnouncements": [],
-  "skippedAnnouncements": [
+  "sameVersionDuplicateAnnouncements": [
     {
-      "title": "賀!本校四年七班林彥博於115年十一月IGOLF聯誼賽男D組榮獲第五名佳績!",
-      "category": "榮譽榜",
-      "reason": "未達相關條件"
-    },
-    {
-      "title": "賀!本校三年六班廖恩煥於115年第44屆臺北市中正盃溜冰錦標賽國小三年級 男子組 200公尺計時賽榮獲第三名佳績!",
-      "category": "榮譽榜",
-      "reason": "未達相關條件"
-    },
-    {
-      "title": "賀!恭喜六年三班王星樂參加115年全國競技體操錦標賽、臺北市115學年度教育盃中小學競技體操錦標賽榮獲多項佳績!",
-      "category": "榮譽榜",
-      "reason": "未達相關條件"
-    },
-    {
-      "title": "賀!恭喜本校學生參加115年度第48屆中正盃全國溜冰錦標賽榮獲多項佳績!",
-      "category": "榮譽榜",
-      "reason": "未達相關條件"
-    },
-    {
-      "title": "賀!恭喜本校學生參加2026台灣國際滑輪溜冰公開賽榮獲多項佳績!",
-      "category": "榮譽榜",
-      "reason": "未達相關條件"
-    },
-    {
-      "title": "115學年度第25屆青年盃全國中等學校太極拳錦標賽",
+      "title": "115-2課外社團第一階段錄取名單公告",
+      "publishedDate": "2026/12/24",
+      "updatedDate": "2026/12/24",
       "category": "活動/競賽",
-      "reason": "已截止"
-    },
-    {
-      "title": "116年臺北市青年盃羽球錦標賽",
-      "category": "活動/競賽",
-      "reason": "未達相關條件"
-    },
-    {
-      "title": "115學年度第25屆青年盃全國中等學校太極拳錦標賽",
-      "category": "活動/競賽",
-      "reason": "已截止"
-    },
-    {
-      "title": "2027年臺北市春季全國田徑公開賽",
-      "category": "活動/競賽",
-      "reason": "未達相關條件"
-    },
-    {
-      "title": "「藝起來尋美-光影的魔法劇場」教師增能研習",
-      "category": "研習進修",
-      "reason": "未達相關條件"
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2cdc5c262197cde255f1c9?vector=private&static=false",
+      "reason": "本次掃描已有相同原始公告連結與更新日期，僅保留一則"
     }
   ],
+  "skippedAnnouncements": [],
   "rss": {
     "success": true,
     "sourceUrl": "9 category RSS feeds",
@@ -460,7 +332,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Thu, 24 Dec 2026 06:23:04 GMT",
+        "lastBuildDate": "Fri, 25 Dec 2026 06:25:22 GMT",
         "attempts": 1
       },
       {
@@ -470,7 +342,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Thu, 24 Dec 2026 06:23:05 GMT",
+        "lastBuildDate": "Fri, 25 Dec 2026 06:25:23 GMT",
         "attempts": 1
       },
       {
@@ -480,7 +352,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Thu, 24 Dec 2026 06:23:06 GMT",
+        "lastBuildDate": "Fri, 25 Dec 2026 06:25:23 GMT",
         "attempts": 1
       },
       {
@@ -490,7 +362,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Thu, 24 Dec 2026 06:23:08 GMT",
+        "lastBuildDate": "Fri, 25 Dec 2026 06:25:23 GMT",
         "attempts": 1
       },
       {
@@ -500,7 +372,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Thu, 24 Dec 2026 06:23:08 GMT",
+        "lastBuildDate": "Fri, 25 Dec 2026 06:25:24 GMT",
         "attempts": 1
       },
       {
@@ -510,7 +382,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Thu, 24 Dec 2026 06:23:09 GMT",
+        "lastBuildDate": "Fri, 25 Dec 2026 06:25:24 GMT",
         "attempts": 1
       },
       {
@@ -520,7 +392,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Thu, 24 Dec 2026 06:23:11 GMT",
+        "lastBuildDate": "Fri, 25 Dec 2026 06:25:24 GMT",
         "attempts": 1
       },
       {
@@ -530,7 +402,7 @@
         "success": true,
         "status": 200,
         "itemCount": 29,
-        "lastBuildDate": "Thu, 24 Dec 2026 06:23:12 GMT",
+        "lastBuildDate": "Fri, 25 Dec 2026 06:25:24 GMT",
         "attempts": 1
       },
       {
@@ -540,20 +412,20 @@
         "success": true,
         "status": 200,
         "itemCount": 10,
-        "lastBuildDate": "Thu, 24 Dec 2026 06:23:13 GMT",
+        "lastBuildDate": "Fri, 25 Dec 2026 06:25:25 GMT",
         "attempts": 1
       }
     ],
-    "lastBuildDate": "Thu, 24 Dec 2026 06:23:04 GMT",
+    "lastBuildDate": "Fri, 25 Dec 2026 06:25:22 GMT",
     "fallbackUsed": false
   },
   "recovery": {
     "baseLookbackHours": 24,
     "effectiveLookbackHours": 27,
     "catchupApplied": true,
-    "gapHours": 24.14,
+    "gapHours": 24.04,
     "cappedByMaxCatchup": false,
-    "lastSuccessfulScanAt": "2026-12-23T06:14:54.907Z",
+    "lastSuccessfulScanAt": "2026-12-24T06:23:03.202Z",
     "rssFallbackUsed": false
   },
   "email": {
@@ -561,25 +433,25 @@
     "sent": true,
     "attempts": 1,
     "provider": "Gmail SMTP",
-    "response": "250 2.0.0 OK  1798093394 d9443c01a7336-2f7a4f45381sm18622005ad.14 - gsmtp"
+    "response": "250 2.0.0 OK  1798179926 5614622812f47-58565cad3d7sm12869882b6e.3 - gsmtp"
   },
   "sentState": {
     "path": "state/sent-announcements.json",
     "loadedFromFile": true,
     "safeToSend": true,
     "readError": "",
-    "recordsBeforeImport": 354,
-    "recordsAfterImport": 354,
-    "historicalLogsRead": 136,
-    "historicalSuccessfulLogs": 84,
+    "recordsBeforeImport": 356,
+    "recordsAfterImport": 356,
+    "historicalLogsRead": 137,
+    "historicalSuccessfulLogs": 85,
     "historicalVersionsImported": 0,
-    "historicalVersionsRefreshed": 3,
+    "historicalVersionsRefreshed": 4,
     "historyErrors": [],
-    "markedAfterEmailSuccess": 2,
-    "recordsAfterRun": 356,
-    "contentHashesUpdated": 1,
+    "markedAfterEmailSuccess": 1,
+    "recordsAfterRun": 357,
+    "contentHashesUpdated": 0,
     "contentHashesPruned": 0,
-    "contentHashesTotal": 187,
+    "contentHashesTotal": 188,
     "saved": true,
     "saveError": "",
     "saveNeeded": true,
@@ -599,7 +471,7 @@
     "consecutiveFailures": 0,
     "activeIncident": false,
     "firstFailureAt": "",
-    "lastSuccessfulScanAt": "2026-12-24T06:23:03.202Z",
+    "lastSuccessfulScanAt": "2026-12-25T06:25:21.682Z",
     "stateLoadedFromFile": true,
     "bootstrappedFromLogs": false,
     "stateReadError": "",
@@ -613,7 +485,7 @@
     "reason": "掃描正常且無進行中的異常事件"
   },
   "logFiles": {
-    "archivePath": "/home/runner/work/school-anouncement-notifier/school-anouncement-notifier/logs/2026-12-24/scan-2026-12-24-142303-75e9b90b-4a23-4294-a992-946abf033c35.json",
+    "archivePath": "/home/runner/work/school-anouncement-notifier/school-anouncement-notifier/logs/2026-12-25/scan-2026-12-25-142521-92915913-296e-462a-9ab9-1d0eb2e3b023.json",
     "latestPath": "/home/runner/work/school-anouncement-notifier/school-anouncement-notifier/logs/latest.json"
   }
 }
