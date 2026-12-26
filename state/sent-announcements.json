@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T06:25:26.796Z",
+  "updatedAt": "2026-12-25T06:25:26.801Z",
   "sentVersions": {
     "01043480e16869b2b63254dc037fb2cb6516152871990bea8e1bc9399b4f0c7a": {
       "title": "【轉知】機器人微課程手冊",
@@ -201,8 +201,8 @@
       "identityType": "originalUrl",
       "contentHash": "7bf7da9dbb46771c2fde10bd04803c34f4abad982d6a5c69261023009ee49bdb",
       "firstSentAt": "2026-12-25T06:25:26.796Z",
-      "lastSentAt": "2026-12-25T06:25:26.796Z",
-      "source": "smtp"
+      "lastSentAt": "2026-12-25T06:25:26.801Z",
+      "source": "log:logs/2026-12-25/scan-2026-12-25-142521-92915913-296e-462a-9ab9-1d0eb2e3b023.json"
     },
     "1128d90bea50c25203291f44ea78ed8c4340ec38e0b92a582df0fa42ab29455f": {
       "title": "士林區社子國民小學與臺北市教育關懷協會共同辦理「臺北市115學年度第1學期獨輪車實施計畫暨兒童專注力與SEL情緒管理訓練」",
@@ -1381,8 +1381,8 @@
       "identityType": "originalUrl",
       "contentHash": "91022796fa95f50c68b9534286a265dca2655a3a43c348fe69e0cd55c07d2a7f",
       "firstSentAt": "2026-12-24T06:23:14.648Z",
-      "lastSentAt": "2026-12-24T06:23:14.652Z",
-      "source": "log:logs/2026-12-24/scan-2026-12-24-142303-75e9b90b-4a23-4294-a992-946abf033c35.json"
+      "lastSentAt": "2026-12-25T06:25:26.801Z",
+      "source": "log:logs/2026-12-25/scan-2026-12-25-142521-92915913-296e-462a-9ab9-1d0eb2e3b023.json"
     },
     "53930c4bb07bea7af89fe7b9e064a28219c16b8d2dcc55caed8490aacdd696d2": {
       "title": "115年度「臺北市本土小學堂」教學活動教案甄選計畫",

@@ -1,13 +1,13 @@
 {
-  "runId": "92915913-296e-462a-9ab9-1d0eb2e3b023",
+  "runId": "18aba46a-d15c-48d3-bf4f-c06271f6a0cb",
   "scanMode": "rss",
   "execution": {
-    "startedAtUtc": "2026-12-25T06:25:21.683Z",
-    "completedAtUtc": "2026-12-25T06:25:26.801Z",
-    "executedAtTaipei": "2026/12/25 14:25:21",
+    "startedAtUtc": "2026-12-26T06:11:54.938Z",
+    "completedAtUtc": "2026-12-26T06:11:58.634Z",
+    "executedAtTaipei": "2026/12/26 14:11:54",
     "timezone": "Asia/Taipei",
-    "windowStartUtc": "2026-12-24T03:25:21.682Z",
-    "windowEndUtc": "2026-12-25T06:25:21.682Z"
+    "windowStartUtc": "2026-12-25T06:11:54.938Z",
+    "windowEndUtc": "2026-12-26T06:11:54.938Z"
   },
   "source": {
     "pageUrl": "https://www.gtes.tp.edu.tw/nss/p/index"
@@ -60,263 +60,22 @@
   },
   "counts": {
     "scanned": 739,
-    "recent24h": 3,
+    "recent24h": 0,
     "contentUpdated": 0,
-    "relevant": 3,
-    "newRelevant": 1,
-    "alreadySent": 1,
-    "sameVersionDuplicates": 1,
+    "relevant": 0,
+    "newRelevant": 0,
+    "alreadySent": 0,
+    "sameVersionDuplicates": 0,
     "skipped": 0,
     "duplicatesRemoved": 0,
     "detailAttempts": 0,
     "detailSuccesses": 0,
     "detailFailures": 0
   },
-  "relevantAnnouncements": [
-    {
-      "relevant": true,
-      "bucket": "今天必看",
-      "priority": "高",
-      "title": "115-2課外社團第一階段錄取名單公告",
-      "publishedDate": "2026/12/24",
-      "updatedDate": "2026/12/24",
-      "category": "校務公告",
-      "unit": "",
-      "reason": "提到學生；屬於課程、資訊；有重要日期：2027/01/03，與小五學生或家長的安排有關。",
-      "action": "請留意2027/01/03前的報名、繳費、回覆或收件要求，並依原公告辦理。",
-      "deadline": "2027/01/03",
-      "importantDates": [
-        {
-          "date": "2026/01/03",
-          "context": "額之社團進行報名。 四、後續報名時間如下: 第二階段:115年12月28日(一)至116年1月3日(日)。 第三階段:116年1月11日(一)至1月17日(日),僅開放加選。 相關報名及課"
-        },
-        {
-          "date": "2026/01/11",
-          "context": "如下: 第二階段:115年12月28日(一)至116年1月3日(日)。 第三階段:116年1月11日(一)至1月17日(日),僅開放加選。 相關報名及課程資訊,請參閱本校115學年度第2學期"
-        },
-        {
-          "date": "2026/01/17",
-          "context": "115年12月28日(一)至116年1月3日(日)。 第三階段:116年1月11日(一)至1月17日(日),僅開放加選。 相關報名及課程資訊,請參閱本校115學年度第2學期課外社團招生簡章。"
-        },
-        {
-          "date": "2026/12/28",
-          "context": "名之學生,可於後續報名階段選擇尚有缺額之社團進行報名。 四、後續報名時間如下: 第二階段:115年12月28日(一)至116年1月3日(日)。 第三階段:116年1月11日(一)至1月17日(日),僅"
-        },
-        {
-          "date": "2026/12/28",
-          "context": ",可於後續報名階段選擇尚有缺額之社團進行報名。 四、後續報名時間如下: 第二階段:115年12月28日(一)至116年1月3日(日)。 第三階段:116年1月11日(一)至1月17日(日),僅"
-        },
-        {
-          "date": "2027/01/03",
-          "context": "擇尚有缺額之社團進行報名。 四、後續報名時間如下: 第二階段:115年12月28日(一)至116年1月3日(日)。 第三階段:116年1月11日(一)至1月17日(日),僅開放加選。 相關報名及課"
-        },
-        {
-          "date": "2027/01/11",
-          "context": "報名時間如下: 第二階段:115年12月28日(一)至116年1月3日(日)。 第三階段:116年1月11日(一)至1月17日(日),僅開放加選。 相關報名及課程資訊,請參閱本校115學年度第2學期"
-        }
-      ],
-      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2cdc5c262197cde255f1c9?vector=private&static=false",
-      "summary": "一、本校115學年度第2學期課外社團第一階段報名及抽籤作業已完成,錄取名單詳如附件。 二、社團名稱如為進階班及高階班,須經教練考核通過後,始得錄取。",
-      "matchedKeywords": [
-        "學生",
-        "報名",
-        "社團",
-        "資訊"
-      ],
-      "exclusionMatches": [],
-      "expired": false,
-      "detailRead": true,
-      "datePrecision": "timestamp",
-      "contentHash": "7bf7da9dbb46771c2fde10bd04803c34f4abad982d6a5c69261023009ee49bdb",
-      "contentUpdated": false,
-      "attachments": [
-        "115-2課外社團第一階段錄取名單-週一.pdf",
-        "115-2課外社團第一階段錄取名單-週二.pdf",
-        "115-2課外社團第一階段錄取名單-週四.pdf",
-        "115-2課外社團第一階段錄取名單-週五.pdf"
-      ]
-    },
-    {
-      "relevant": true,
-      "bucket": "今天必看",
-      "priority": "高",
-      "title": "115-2課外社團第一階段錄取名單公告",
-      "publishedDate": "2026/12/24",
-      "updatedDate": "2026/12/24",
-      "category": "活動/競賽",
-      "unit": "",
-      "reason": "提到學生；屬於課程、資訊；有重要日期：2027/01/03，與小五學生或家長的安排有關。",
-      "action": "請留意2027/01/03前的報名、繳費、回覆或收件要求，並依原公告辦理。",
-      "deadline": "2027/01/03",
-      "importantDates": [
-        {
-          "date": "2026/01/03",
-          "context": "額之社團進行報名。 四、後續報名時間如下: 第二階段:115年12月28日(一)至116年1月3日(日)。 第三階段:116年1月11日(一)至1月17日(日),僅開放加選。 相關報名及課"
-        },
-        {
-          "date": "2026/01/11",
-          "context": "如下: 第二階段:115年12月28日(一)至116年1月3日(日)。 第三階段:116年1月11日(一)至1月17日(日),僅開放加選。 相關報名及課程資訊,請參閱本校115學年度第2學期"
-        },
-        {
-          "date": "2026/01/17",
-          "context": "115年12月28日(一)至116年1月3日(日)。 第三階段:116年1月11日(一)至1月17日(日),僅開放加選。 相關報名及課程資訊,請參閱本校115學年度第2學期課外社團招生簡章。"
-        },
-        {
-          "date": "2026/12/28",
-          "context": "名之學生,可於後續報名階段選擇尚有缺額之社團進行報名。 四、後續報名時間如下: 第二階段:115年12月28日(一)至116年1月3日(日)。 第三階段:116年1月11日(一)至1月17日(日),僅"
-        },
-        {
-          "date": "2026/12/28",
-          "context": ",可於後續報名階段選擇尚有缺額之社團進行報名。 四、後續報名時間如下: 第二階段:115年12月28日(一)至116年1月3日(日)。 第三階段:116年1月11日(一)至1月17日(日),僅"
-        },
-        {
-          "date": "2027/01/03",
-          "context": "擇尚有缺額之社團進行報名。 四、後續報名時間如下: 第二階段:115年12月28日(一)至116年1月3日(日)。 第三階段:116年1月11日(一)至1月17日(日),僅開放加選。 相關報名及課"
-        },
-        {
-          "date": "2027/01/11",
-          "context": "報名時間如下: 第二階段:115年12月28日(一)至116年1月3日(日)。 第三階段:116年1月11日(一)至1月17日(日),僅開放加選。 相關報名及課程資訊,請參閱本校115學年度第2學期"
-        }
-      ],
-      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2cdc5c262197cde255f1c9?vector=private&static=false",
-      "summary": "一、本校115學年度第2學期課外社團第一階段報名及抽籤作業已完成,錄取名單詳如附件。 二、社團名稱如為進階班及高階班,須經教練考核通過後,始得錄取。",
-      "matchedKeywords": [
-        "學生",
-        "報名",
-        "社團",
-        "資訊"
-      ],
-      "exclusionMatches": [],
-      "expired": false,
-      "detailRead": true,
-      "datePrecision": "timestamp",
-      "contentHash": "7bf7da9dbb46771c2fde10bd04803c34f4abad982d6a5c69261023009ee49bdb",
-      "contentUpdated": false,
-      "attachments": [
-        "115-2課外社團第一階段錄取名單-週一.pdf",
-        "115-2課外社團第一階段錄取名單-週二.pdf",
-        "115-2課外社團第一階段錄取名單-週四.pdf",
-        "115-2課外社團第一階段錄取名單-週五.pdf"
-      ]
-    },
-    {
-      "relevant": true,
-      "bucket": "適合女兒參加",
-      "priority": "中",
-      "title": "2026-2027賽季數學無國界大賽",
-      "publishedDate": "2026/12/24",
-      "updatedDate": "2026/12/24",
-      "category": "活動/競賽",
-      "unit": "",
-      "reason": "提到學生；屬於比賽、資訊，與小五學生或家長的安排有關。",
-      "action": "若女兒有興趣，請查看簡章、資格與期限，再決定是否報名或準備作品。",
-      "deadline": "無明確截止日期",
-      "importantDates": [],
-      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2cb361ded340bab68d65ed?vector=private&static=false",
-      "summary": "一、本競賽宗旨為:為提升國內學生數學程度,與國際數學接軌,發掘優秀人才。 二、本競賽為國際競賽,試題為全英文試題,可以準備紙本的英文字典或一張A4的單字表作為參考。",
-      "matchedKeywords": [
-        "學生",
-        "比賽",
-        "資訊"
-      ],
-      "exclusionMatches": [],
-      "expired": false,
-      "detailRead": true,
-      "datePrecision": "timestamp",
-      "contentHash": "91022796fa95f50c68b9534286a265dca2655a3a43c348fe69e0cd55c07d2a7f",
-      "contentUpdated": false,
-      "attachments": [
-        "附件.pdf"
-      ]
-    }
-  ],
-  "emailAnnouncements": [
-    {
-      "relevant": true,
-      "bucket": "今天必看",
-      "priority": "高",
-      "title": "115-2課外社團第一階段錄取名單公告",
-      "publishedDate": "2026/12/24",
-      "updatedDate": "2026/12/24",
-      "category": "校務公告",
-      "unit": "",
-      "reason": "提到學生；屬於課程、資訊；有重要日期：2027/01/03，與小五學生或家長的安排有關。",
-      "action": "請留意2027/01/03前的報名、繳費、回覆或收件要求，並依原公告辦理。",
-      "deadline": "2027/01/03",
-      "importantDates": [
-        {
-          "date": "2026/01/03",
-          "context": "額之社團進行報名。 四、後續報名時間如下: 第二階段:115年12月28日(一)至116年1月3日(日)。 第三階段:116年1月11日(一)至1月17日(日),僅開放加選。 相關報名及課"
-        },
-        {
-          "date": "2026/01/11",
-          "context": "如下: 第二階段:115年12月28日(一)至116年1月3日(日)。 第三階段:116年1月11日(一)至1月17日(日),僅開放加選。 相關報名及課程資訊,請參閱本校115學年度第2學期"
-        },
-        {
-          "date": "2026/01/17",
-          "context": "115年12月28日(一)至116年1月3日(日)。 第三階段:116年1月11日(一)至1月17日(日),僅開放加選。 相關報名及課程資訊,請參閱本校115學年度第2學期課外社團招生簡章。"
-        },
-        {
-          "date": "2026/12/28",
-          "context": "名之學生,可於後續報名階段選擇尚有缺額之社團進行報名。 四、後續報名時間如下: 第二階段:115年12月28日(一)至116年1月3日(日)。 第三階段:116年1月11日(一)至1月17日(日),僅"
-        },
-        {
-          "date": "2026/12/28",
-          "context": ",可於後續報名階段選擇尚有缺額之社團進行報名。 四、後續報名時間如下: 第二階段:115年12月28日(一)至116年1月3日(日)。 第三階段:116年1月11日(一)至1月17日(日),僅"
-        },
-        {
-          "date": "2027/01/03",
-          "context": "擇尚有缺額之社團進行報名。 四、後續報名時間如下: 第二階段:115年12月28日(一)至116年1月3日(日)。 第三階段:116年1月11日(一)至1月17日(日),僅開放加選。 相關報名及課"
-        },
-        {
-          "date": "2027/01/11",
-          "context": "報名時間如下: 第二階段:115年12月28日(一)至116年1月3日(日)。 第三階段:116年1月11日(一)至1月17日(日),僅開放加選。 相關報名及課程資訊,請參閱本校115學年度第2學期"
-        }
-      ],
-      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2cdc5c262197cde255f1c9?vector=private&static=false",
-      "summary": "一、本校115學年度第2學期課外社團第一階段報名及抽籤作業已完成,錄取名單詳如附件。 二、社團名稱如為進階班及高階班,須經教練考核通過後,始得錄取。",
-      "matchedKeywords": [
-        "學生",
-        "報名",
-        "社團",
-        "資訊"
-      ],
-      "exclusionMatches": [],
-      "expired": false,
-      "detailRead": true,
-      "datePrecision": "timestamp",
-      "contentHash": "7bf7da9dbb46771c2fde10bd04803c34f4abad982d6a5c69261023009ee49bdb",
-      "contentUpdated": false,
-      "attachments": [
-        "115-2課外社團第一階段錄取名單-週一.pdf",
-        "115-2課外社團第一階段錄取名單-週二.pdf",
-        "115-2課外社團第一階段錄取名單-週四.pdf",
-        "115-2課外社團第一階段錄取名單-週五.pdf"
-      ]
-    }
-  ],
-  "alreadySentAnnouncements": [
-    {
-      "title": "2026-2027賽季數學無國界大賽",
-      "publishedDate": "2026/12/24",
-      "updatedDate": "2026/12/24",
-      "category": "活動/競賽",
-      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2cb361ded340bab68d65ed?vector=private&static=false",
-      "firstSentAt": "2026-12-24T06:23:14.648Z",
-      "lastSentAt": "2026-12-24T06:23:14.652Z",
-      "reason": "相同原始公告連結與更新日期已成功寄送"
-    }
-  ],
-  "sameVersionDuplicateAnnouncements": [
-    {
-      "title": "115-2課外社團第一階段錄取名單公告",
-      "publishedDate": "2026/12/24",
-      "updatedDate": "2026/12/24",
-      "category": "活動/競賽",
-      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b2cdc5c262197cde255f1c9?vector=private&static=false",
-      "reason": "本次掃描已有相同原始公告連結與更新日期，僅保留一則"
-    }
-  ],
+  "relevantAnnouncements": [],
+  "emailAnnouncements": [],
+  "alreadySentAnnouncements": [],
+  "sameVersionDuplicateAnnouncements": [],
   "skippedAnnouncements": [],
   "rss": {
     "success": true,
@@ -332,7 +91,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Fri, 25 Dec 2026 06:25:22 GMT",
+        "lastBuildDate": "Sat, 26 Dec 2026 06:11:56 GMT",
         "attempts": 1
       },
       {
@@ -342,7 +101,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Fri, 25 Dec 2026 06:25:23 GMT",
+        "lastBuildDate": "Sat, 26 Dec 2026 06:11:56 GMT",
         "attempts": 1
       },
       {
@@ -352,7 +111,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Fri, 25 Dec 2026 06:25:23 GMT",
+        "lastBuildDate": "Sat, 26 Dec 2026 06:11:56 GMT",
         "attempts": 1
       },
       {
@@ -362,7 +121,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Fri, 25 Dec 2026 06:25:23 GMT",
+        "lastBuildDate": "Sat, 26 Dec 2026 06:11:57 GMT",
         "attempts": 1
       },
       {
@@ -372,7 +131,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Fri, 25 Dec 2026 06:25:24 GMT",
+        "lastBuildDate": "Sat, 26 Dec 2026 06:11:57 GMT",
         "attempts": 1
       },
       {
@@ -382,7 +141,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Fri, 25 Dec 2026 06:25:24 GMT",
+        "lastBuildDate": "Sat, 26 Dec 2026 06:11:57 GMT",
         "attempts": 1
       },
       {
@@ -392,7 +151,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Fri, 25 Dec 2026 06:25:24 GMT",
+        "lastBuildDate": "Sat, 26 Dec 2026 06:11:58 GMT",
         "attempts": 1
       },
       {
@@ -402,7 +161,7 @@
         "success": true,
         "status": 200,
         "itemCount": 29,
-        "lastBuildDate": "Fri, 25 Dec 2026 06:25:24 GMT",
+        "lastBuildDate": "Sat, 26 Dec 2026 06:11:58 GMT",
         "attempts": 1
       },
       {
@@ -412,42 +171,40 @@
         "success": true,
         "status": 200,
         "itemCount": 10,
-        "lastBuildDate": "Fri, 25 Dec 2026 06:25:25 GMT",
+        "lastBuildDate": "Sat, 26 Dec 2026 06:11:58 GMT",
         "attempts": 1
       }
     ],
-    "lastBuildDate": "Fri, 25 Dec 2026 06:25:22 GMT",
+    "lastBuildDate": "Sat, 26 Dec 2026 06:11:56 GMT",
     "fallbackUsed": false
   },
   "recovery": {
     "baseLookbackHours": 24,
-    "effectiveLookbackHours": 27,
-    "catchupApplied": true,
-    "gapHours": 24.04,
+    "effectiveLookbackHours": 24,
+    "catchupApplied": false,
+    "gapHours": 23.78,
     "cappedByMaxCatchup": false,
-    "lastSuccessfulScanAt": "2026-12-24T06:23:03.202Z",
+    "lastSuccessfulScanAt": "2026-12-25T06:25:21.682Z",
     "rssFallbackUsed": false
   },
   "email": {
-    "attempted": true,
-    "sent": true,
-    "attempts": 1,
-    "provider": "Gmail SMTP",
-    "response": "250 2.0.0 OK  1798179926 5614622812f47-58565cad3d7sm12869882b6e.3 - gsmtp"
+    "attempted": false,
+    "sent": false,
+    "reason": "今日無相關公告；僅記錄 log，不寄送掃描狀態信"
   },
   "sentState": {
     "path": "state/sent-announcements.json",
     "loadedFromFile": true,
     "safeToSend": true,
     "readError": "",
-    "recordsBeforeImport": 356,
-    "recordsAfterImport": 356,
-    "historicalLogsRead": 137,
-    "historicalSuccessfulLogs": 85,
+    "recordsBeforeImport": 357,
+    "recordsAfterImport": 357,
+    "historicalLogsRead": 138,
+    "historicalSuccessfulLogs": 86,
     "historicalVersionsImported": 0,
-    "historicalVersionsRefreshed": 4,
+    "historicalVersionsRefreshed": 2,
     "historyErrors": [],
-    "markedAfterEmailSuccess": 1,
+    "markedAfterEmailSuccess": 0,
     "recordsAfterRun": 357,
     "contentHashesUpdated": 0,
     "contentHashesPruned": 0,
@@ -457,8 +214,8 @@
     "saveNeeded": true,
     "saveReason": "已儲存已寄送狀態"
   },
-  "status": "relevant_found",
-  "noEmailReason": "",
+  "status": "no_related_announcements",
+  "noEmailReason": "今日無相關公告；僅記錄 log，不寄送掃描狀態信",
   "failureReason": "",
   "health": {
     "healthy": true,
@@ -471,7 +228,7 @@
     "consecutiveFailures": 0,
     "activeIncident": false,
     "firstFailureAt": "",
-    "lastSuccessfulScanAt": "2026-12-25T06:25:21.682Z",
+    "lastSuccessfulScanAt": "2026-12-26T06:11:54.938Z",
     "stateLoadedFromFile": true,
     "bootstrappedFromLogs": false,
     "stateReadError": "",
@@ -485,7 +242,7 @@
     "reason": "掃描正常且無進行中的異常事件"
   },
   "logFiles": {
-    "archivePath": "/home/runner/work/school-anouncement-notifier/school-anouncement-notifier/logs/2026-12-25/scan-2026-12-25-142521-92915913-296e-462a-9ab9-1d0eb2e3b023.json",
+    "archivePath": "/home/runner/work/school-anouncement-notifier/school-anouncement-notifier/logs/2026-12-26/scan-2026-12-26-141154-18aba46a-d15c-48d3-bf4f-c06271f6a0cb.json",
     "latestPath": "/home/runner/work/school-anouncement-notifier/school-anouncement-notifier/logs/latest.json"
   }
 }
