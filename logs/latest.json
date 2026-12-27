@@ -1,13 +1,13 @@
 {
-  "runId": "18aba46a-d15c-48d3-bf4f-c06271f6a0cb",
+  "runId": "5e937d59-076e-4ba4-9550-22044dbb7c10",
   "scanMode": "rss",
   "execution": {
-    "startedAtUtc": "2026-12-26T06:11:54.938Z",
-    "completedAtUtc": "2026-12-26T06:11:58.634Z",
-    "executedAtTaipei": "2026/12/26 14:11:54",
+    "startedAtUtc": "2026-12-27T05:58:51.554Z",
+    "completedAtUtc": "2026-12-27T05:58:55.052Z",
+    "executedAtTaipei": "2026/12/27 13:58:51",
     "timezone": "Asia/Taipei",
-    "windowStartUtc": "2026-12-25T06:11:54.938Z",
-    "windowEndUtc": "2026-12-26T06:11:54.938Z"
+    "windowStartUtc": "2026-12-26T05:58:51.554Z",
+    "windowEndUtc": "2026-12-27T05:58:51.554Z"
   },
   "source": {
     "pageUrl": "https://www.gtes.tp.edu.tw/nss/p/index"
@@ -91,7 +91,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Sat, 26 Dec 2026 06:11:56 GMT",
+        "lastBuildDate": "Sun, 27 Dec 2026 05:58:52 GMT",
         "attempts": 1
       },
       {
@@ -101,7 +101,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Sat, 26 Dec 2026 06:11:56 GMT",
+        "lastBuildDate": "Sun, 27 Dec 2026 05:58:52 GMT",
         "attempts": 1
       },
       {
@@ -111,7 +111,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Sat, 26 Dec 2026 06:11:56 GMT",
+        "lastBuildDate": "Sun, 27 Dec 2026 05:58:53 GMT",
         "attempts": 1
       },
       {
@@ -121,7 +121,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Sat, 26 Dec 2026 06:11:57 GMT",
+        "lastBuildDate": "Sun, 27 Dec 2026 05:58:53 GMT",
         "attempts": 1
       },
       {
@@ -131,7 +131,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Sat, 26 Dec 2026 06:11:57 GMT",
+        "lastBuildDate": "Sun, 27 Dec 2026 05:58:53 GMT",
         "attempts": 1
       },
       {
@@ -141,7 +141,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Sat, 26 Dec 2026 06:11:57 GMT",
+        "lastBuildDate": "Sun, 27 Dec 2026 05:58:54 GMT",
         "attempts": 1
       },
       {
@@ -151,7 +151,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Sat, 26 Dec 2026 06:11:58 GMT",
+        "lastBuildDate": "Sun, 27 Dec 2026 05:58:54 GMT",
         "attempts": 1
       },
       {
@@ -161,7 +161,7 @@
         "success": true,
         "status": 200,
         "itemCount": 29,
-        "lastBuildDate": "Sat, 26 Dec 2026 06:11:58 GMT",
+        "lastBuildDate": "Sun, 27 Dec 2026 05:58:54 GMT",
         "attempts": 1
       },
       {
@@ -171,11 +171,11 @@
         "success": true,
         "status": 200,
         "itemCount": 10,
-        "lastBuildDate": "Sat, 26 Dec 2026 06:11:58 GMT",
+        "lastBuildDate": "Sun, 27 Dec 2026 05:58:54 GMT",
         "attempts": 1
       }
     ],
-    "lastBuildDate": "Sat, 26 Dec 2026 06:11:56 GMT",
+    "lastBuildDate": "Sun, 27 Dec 2026 05:58:52 GMT",
     "fallbackUsed": false
   },
   "recovery": {
@@ -184,7 +184,7 @@
     "catchupApplied": false,
     "gapHours": 23.78,
     "cappedByMaxCatchup": false,
-    "lastSuccessfulScanAt": "2026-12-25T06:25:21.682Z",
+    "lastSuccessfulScanAt": "2026-12-26T06:11:54.938Z",
     "rssFallbackUsed": false
   },
   "email": {
@@ -199,20 +199,20 @@
     "readError": "",
     "recordsBeforeImport": 357,
     "recordsAfterImport": 357,
-    "historicalLogsRead": 138,
+    "historicalLogsRead": 139,
     "historicalSuccessfulLogs": 86,
     "historicalVersionsImported": 0,
-    "historicalVersionsRefreshed": 2,
+    "historicalVersionsRefreshed": 0,
     "historyErrors": [],
     "markedAfterEmailSuccess": 0,
     "recordsAfterRun": 357,
     "contentHashesUpdated": 0,
     "contentHashesPruned": 0,
     "contentHashesTotal": 188,
-    "saved": true,
+    "saved": false,
     "saveError": "",
-    "saveNeeded": true,
-    "saveReason": "已儲存已寄送狀態"
+    "saveNeeded": false,
+    "saveReason": "已寄送狀態無變更"
   },
   "status": "no_related_announcements",
   "noEmailReason": "今日無相關公告；僅記錄 log，不寄送掃描狀態信",
@@ -228,7 +228,7 @@
     "consecutiveFailures": 0,
     "activeIncident": false,
     "firstFailureAt": "",
-    "lastSuccessfulScanAt": "2026-12-26T06:11:54.938Z",
+    "lastSuccessfulScanAt": "2026-12-27T05:58:51.554Z",
     "stateLoadedFromFile": true,
     "bootstrappedFromLogs": false,
     "stateReadError": "",
@@ -242,7 +242,7 @@
     "reason": "掃描正常且無進行中的異常事件"
   },
   "logFiles": {
-    "archivePath": "/home/runner/work/school-anouncement-notifier/school-anouncement-notifier/logs/2026-12-26/scan-2026-12-26-141154-18aba46a-d15c-48d3-bf4f-c06271f6a0cb.json",
+    "archivePath": "/home/runner/work/school-anouncement-notifier/school-anouncement-notifier/logs/2026-12-27/scan-2026-12-27-135851-5e937d59-076e-4ba4-9550-22044dbb7c10.json",
     "latestPath": "/home/runner/work/school-anouncement-notifier/school-anouncement-notifier/logs/latest.json"
   }
 }
