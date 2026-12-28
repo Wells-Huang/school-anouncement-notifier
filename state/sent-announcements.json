@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T06:25:26.801Z",
+  "updatedAt": "2026-12-28T06:56:07.842Z",
   "sentVersions": {
     "01043480e16869b2b63254dc037fb2cb6516152871990bea8e1bc9399b4f0c7a": {
       "title": "【轉知】機器人微課程手冊",
@@ -1206,6 +1206,18 @@
       "firstSentAt": "2026-09-12T04:11:51.078Z",
       "lastSentAt": "2026-09-12T04:11:51.079Z",
       "source": "log:logs/2026-09-12/scan-2026-09-12-120832-9582ec32-2436-414e-b8ed-5804341d3246.json"
+    },
+    "477fdd19f8dd2d605c2ea7739031eb309ea1169c0f260bbfdf08338aace01c3c": {
+      "title": "【轉知】科學展覽作品屬人類研究作品檢核作業",
+      "category": "公文公告",
+      "publishedDate": "2026/12/28",
+      "updatedDate": "2026/12/28",
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b31ac8df47172395f1b42d4",
+      "identityType": "originalUrl",
+      "contentHash": "88a098a230d430ac3ac5a0d5b801aca59ea378d83f269cc17c03f3333c5e2bed",
+      "firstSentAt": "2026-12-28T06:56:07.842Z",
+      "lastSentAt": "2026-12-28T06:56:07.842Z",
+      "source": "smtp"
     },
     "48e4ad9abf7a08cd1a086b165a890daade717a98c6ba87c367b431f1d69147ae": {
       "title": "賀!115學年度台北市美術展校內得獎名單!",
@@ -4864,10 +4876,10 @@
       "lastSeenAt": "2026-12-15T19:39:55.400Z"
     },
     "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b20dd99c7001623d8a317e7": {
-      "contentHash": "711354e290441377e9949f43e31168b2bf8c61e4d10addc9f4eac12ac805cc28",
-      "title": "賀!115學年度校內國語文競賽--演說、朗讀、字音字形及寫字項目得獎名單",
+      "contentHash": "90b9f5015608a1c6b9343e5edcfd4a8d2bb9938e56e79c8f5e786f2daca4fd8f",
+      "title": "賀!115學年度校內國語文競賽--演說、朗讀、字音字形、寫字及硬筆書法項目得獎名單",
       "firstSeenAt": "2026-12-15T19:39:55.400Z",
-      "lastSeenAt": "2026-12-22T06:50:45.107Z"
+      "lastSeenAt": "2026-12-28T06:56:03.060Z"
     },
     "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b214672389fc239e513d931": {
       "contentHash": "61ff804d9ddbddd290194320ec36010fa58a6189191acb7aedcc0b04dd1e34cb",
@@ -5102,6 +5114,12 @@
       "title": "115-2課外社團第一階段錄取名單公告",
       "firstSeenAt": "2026-12-25T06:25:26.796Z",
       "lastSeenAt": "2026-12-25T06:25:26.796Z"
+    },
+    "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b31ac8df47172395f1b42d4": {
+      "contentHash": "88a098a230d430ac3ac5a0d5b801aca59ea378d83f269cc17c03f3333c5e2bed",
+      "title": "【轉知】科學展覽作品屬人類研究作品檢核作業",
+      "firstSeenAt": "2026-12-28T06:56:07.842Z",
+      "lastSeenAt": "2026-12-28T06:56:07.842Z"
     }
   }
 }

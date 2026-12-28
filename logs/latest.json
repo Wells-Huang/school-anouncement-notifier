@@ -1,13 +1,13 @@
 {
-  "runId": "5e937d59-076e-4ba4-9550-22044dbb7c10",
+  "runId": "b16b5924-deef-40cc-8d8f-5b95459bc337",
   "scanMode": "rss",
   "execution": {
-    "startedAtUtc": "2026-12-27T05:58:51.554Z",
-    "completedAtUtc": "2026-12-27T05:58:55.052Z",
-    "executedAtTaipei": "2026/12/27 13:58:51",
+    "startedAtUtc": "2026-12-28T06:56:03.060Z",
+    "completedAtUtc": "2026-12-28T06:56:07.847Z",
+    "executedAtTaipei": "2026/12/28 14:56:03",
     "timezone": "Asia/Taipei",
-    "windowStartUtc": "2026-12-26T05:58:51.554Z",
-    "windowEndUtc": "2026-12-27T05:58:51.554Z"
+    "windowStartUtc": "2026-12-27T03:56:03.060Z",
+    "windowEndUtc": "2026-12-28T06:56:03.060Z"
   },
   "source": {
     "pageUrl": "https://www.gtes.tp.edu.tw/nss/p/index"
@@ -60,23 +60,123 @@
   },
   "counts": {
     "scanned": 739,
-    "recent24h": 0,
-    "contentUpdated": 0,
-    "relevant": 0,
-    "newRelevant": 0,
+    "recent24h": 2,
+    "contentUpdated": 1,
+    "relevant": 1,
+    "newRelevant": 1,
     "alreadySent": 0,
     "sameVersionDuplicates": 0,
-    "skipped": 0,
+    "skipped": 1,
     "duplicatesRemoved": 0,
     "detailAttempts": 0,
     "detailSuccesses": 0,
     "detailFailures": 0
   },
-  "relevantAnnouncements": [],
-  "emailAnnouncements": [],
+  "relevantAnnouncements": [
+    {
+      "relevant": true,
+      "bucket": "今天必看",
+      "priority": "高",
+      "title": "【轉知】科學展覽作品屬人類研究作品檢核作業",
+      "publishedDate": "2026/12/28",
+      "updatedDate": "2026/12/28",
+      "category": "公文公告",
+      "unit": "",
+      "reason": "提到學生；屬於展覽、科學；有重要日期：2027/01/11，與小五學生或家長的安排有關。",
+      "action": "請留意2027/01/11前的報名、繳費、回覆或收件要求，並依原公告辦理。",
+      "deadline": "2027/01/11",
+      "importantDates": [
+        {
+          "date": "2026/01/11",
+          "context": ",並彙整報送本局審查,無須報局者留校備 查。 2、教育局審查階段: (1)請各校於116年1月11日(星期一)前將研究對象為人類之作品提報表彙整報局。 (2)由本局成立審查小組進行審查後,另"
+        },
+        {
+          "date": "2026/11/04",
+          "context": "【轉知】科學展覽作品屬人類研究作品檢核作業 一、依據國立臺灣科學教育館115年11月4日科實字第11502005790號函及本市第60屆中小學科學展覽會實施計畫辦理。 二、為配合"
+        },
+        {
+          "date": "2027/01/11",
+          "context": "品提報表,並彙整報送本局審查,無須報局者留校備 查。 2、教育局審查階段: (1)請各校於116年1月11日(星期一)前將研究對象為人類之作品提報表彙整報局。 (2)由本局成立審查小組進行審查後,另"
+        }
+      ],
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b31ac8df47172395f1b42d4?vector=private&static=false",
+      "summary": "一、依據國立臺灣科學教育館115年11月4日科實字第11502005790號函及本市第60屆中小學科學展覽會實施計畫辦理。 二、為配合全國科展之重要政策,落實加強本市師生之正確科學研究道德觀念與研究倫理意識,本局規劃辦理「臺北市教育局所屬學校科學展覽作品屬人類研究作品檢核作業」,並自本市第60屆中小學科學展覽會起試辦2年,辦理方式說明如下: (一)檢核對象與範圍:凡本市學校科學展覽研究作品,其研究內容涉及「人類參與者」,包含問卷調查、訪談、行為觀察、生理數據測量、人體樣本採集或心理測驗等,均須納入檢核。",
+      "matchedKeywords": [
+        "學生",
+        "報名",
+        "展覽",
+        "科學"
+      ],
+      "exclusionMatches": [],
+      "expired": false,
+      "detailRead": true,
+      "datePrecision": "timestamp",
+      "contentHash": "88a098a230d430ac3ac5a0d5b801aca59ea378d83f269cc17c03f3333c5e2bed",
+      "contentUpdated": false,
+      "attachments": [
+        "科展作品研究主題及研究對象自我檢核參考原則.pdf",
+        "科展提報表.docx",
+        "科展提報表.odt"
+      ]
+    }
+  ],
+  "emailAnnouncements": [
+    {
+      "relevant": true,
+      "bucket": "今天必看",
+      "priority": "高",
+      "title": "【轉知】科學展覽作品屬人類研究作品檢核作業",
+      "publishedDate": "2026/12/28",
+      "updatedDate": "2026/12/28",
+      "category": "公文公告",
+      "unit": "",
+      "reason": "提到學生；屬於展覽、科學；有重要日期：2027/01/11，與小五學生或家長的安排有關。",
+      "action": "請留意2027/01/11前的報名、繳費、回覆或收件要求，並依原公告辦理。",
+      "deadline": "2027/01/11",
+      "importantDates": [
+        {
+          "date": "2026/01/11",
+          "context": ",並彙整報送本局審查,無須報局者留校備 查。 2、教育局審查階段: (1)請各校於116年1月11日(星期一)前將研究對象為人類之作品提報表彙整報局。 (2)由本局成立審查小組進行審查後,另"
+        },
+        {
+          "date": "2026/11/04",
+          "context": "【轉知】科學展覽作品屬人類研究作品檢核作業 一、依據國立臺灣科學教育館115年11月4日科實字第11502005790號函及本市第60屆中小學科學展覽會實施計畫辦理。 二、為配合"
+        },
+        {
+          "date": "2027/01/11",
+          "context": "品提報表,並彙整報送本局審查,無須報局者留校備 查。 2、教育局審查階段: (1)請各校於116年1月11日(星期一)前將研究對象為人類之作品提報表彙整報局。 (2)由本局成立審查小組進行審查後,另"
+        }
+      ],
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b31ac8df47172395f1b42d4?vector=private&static=false",
+      "summary": "一、依據國立臺灣科學教育館115年11月4日科實字第11502005790號函及本市第60屆中小學科學展覽會實施計畫辦理。 二、為配合全國科展之重要政策,落實加強本市師生之正確科學研究道德觀念與研究倫理意識,本局規劃辦理「臺北市教育局所屬學校科學展覽作品屬人類研究作品檢核作業」,並自本市第60屆中小學科學展覽會起試辦2年,辦理方式說明如下: (一)檢核對象與範圍:凡本市學校科學展覽研究作品,其研究內容涉及「人類參與者」,包含問卷調查、訪談、行為觀察、生理數據測量、人體樣本採集或心理測驗等,均須納入檢核。",
+      "matchedKeywords": [
+        "學生",
+        "報名",
+        "展覽",
+        "科學"
+      ],
+      "exclusionMatches": [],
+      "expired": false,
+      "detailRead": true,
+      "datePrecision": "timestamp",
+      "contentHash": "88a098a230d430ac3ac5a0d5b801aca59ea378d83f269cc17c03f3333c5e2bed",
+      "contentUpdated": false,
+      "attachments": [
+        "科展作品研究主題及研究對象自我檢核參考原則.pdf",
+        "科展提報表.docx",
+        "科展提報表.odt"
+      ]
+    }
+  ],
   "alreadySentAnnouncements": [],
   "sameVersionDuplicateAnnouncements": [],
-  "skippedAnnouncements": [],
+  "skippedAnnouncements": [
+    {
+      "title": "賀!115學年度校內國語文競賽--演說、朗讀、字音字形、寫字及硬筆書法項目得獎名單",
+      "category": "榮譽榜",
+      "reason": "未達相關條件"
+    }
+  ],
   "rss": {
     "success": true,
     "sourceUrl": "9 category RSS feeds",
@@ -91,7 +191,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Sun, 27 Dec 2026 05:58:52 GMT",
+        "lastBuildDate": "Mon, 28 Dec 2026 06:56:04 GMT",
         "attempts": 1
       },
       {
@@ -101,7 +201,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Sun, 27 Dec 2026 05:58:52 GMT",
+        "lastBuildDate": "Mon, 28 Dec 2026 06:56:04 GMT",
         "attempts": 1
       },
       {
@@ -111,7 +211,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Sun, 27 Dec 2026 05:58:53 GMT",
+        "lastBuildDate": "Mon, 28 Dec 2026 06:56:04 GMT",
         "attempts": 1
       },
       {
@@ -121,7 +221,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Sun, 27 Dec 2026 05:58:53 GMT",
+        "lastBuildDate": "Mon, 28 Dec 2026 06:56:04 GMT",
         "attempts": 1
       },
       {
@@ -131,7 +231,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Sun, 27 Dec 2026 05:58:53 GMT",
+        "lastBuildDate": "Mon, 28 Dec 2026 06:56:05 GMT",
         "attempts": 1
       },
       {
@@ -141,7 +241,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Sun, 27 Dec 2026 05:58:54 GMT",
+        "lastBuildDate": "Mon, 28 Dec 2026 06:56:05 GMT",
         "attempts": 1
       },
       {
@@ -151,7 +251,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Sun, 27 Dec 2026 05:58:54 GMT",
+        "lastBuildDate": "Mon, 28 Dec 2026 06:56:05 GMT",
         "attempts": 1
       },
       {
@@ -161,7 +261,7 @@
         "success": true,
         "status": 200,
         "itemCount": 29,
-        "lastBuildDate": "Sun, 27 Dec 2026 05:58:54 GMT",
+        "lastBuildDate": "Mon, 28 Dec 2026 06:56:05 GMT",
         "attempts": 1
       },
       {
@@ -171,26 +271,28 @@
         "success": true,
         "status": 200,
         "itemCount": 10,
-        "lastBuildDate": "Sun, 27 Dec 2026 05:58:54 GMT",
+        "lastBuildDate": "Mon, 28 Dec 2026 06:56:06 GMT",
         "attempts": 1
       }
     ],
-    "lastBuildDate": "Sun, 27 Dec 2026 05:58:52 GMT",
+    "lastBuildDate": "Mon, 28 Dec 2026 06:56:04 GMT",
     "fallbackUsed": false
   },
   "recovery": {
     "baseLookbackHours": 24,
-    "effectiveLookbackHours": 24,
-    "catchupApplied": false,
-    "gapHours": 23.78,
+    "effectiveLookbackHours": 27,
+    "catchupApplied": true,
+    "gapHours": 24.95,
     "cappedByMaxCatchup": false,
-    "lastSuccessfulScanAt": "2026-12-26T06:11:54.938Z",
+    "lastSuccessfulScanAt": "2026-12-27T05:58:51.554Z",
     "rssFallbackUsed": false
   },
   "email": {
-    "attempted": false,
-    "sent": false,
-    "reason": "今日無相關公告；僅記錄 log，不寄送掃描狀態信"
+    "attempted": true,
+    "sent": true,
+    "attempts": 1,
+    "provider": "Gmail SMTP",
+    "response": "250 2.0.0 OK  1798440967 d2e1a72fcca58-8f2462928c5sm19338915b3a.51 - gsmtp"
   },
   "sentState": {
     "path": "state/sent-announcements.json",
@@ -199,23 +301,23 @@
     "readError": "",
     "recordsBeforeImport": 357,
     "recordsAfterImport": 357,
-    "historicalLogsRead": 139,
+    "historicalLogsRead": 140,
     "historicalSuccessfulLogs": 86,
     "historicalVersionsImported": 0,
     "historicalVersionsRefreshed": 0,
     "historyErrors": [],
-    "markedAfterEmailSuccess": 0,
-    "recordsAfterRun": 357,
-    "contentHashesUpdated": 0,
+    "markedAfterEmailSuccess": 1,
+    "recordsAfterRun": 358,
+    "contentHashesUpdated": 1,
     "contentHashesPruned": 0,
-    "contentHashesTotal": 188,
-    "saved": false,
+    "contentHashesTotal": 189,
+    "saved": true,
     "saveError": "",
-    "saveNeeded": false,
-    "saveReason": "已寄送狀態無變更"
+    "saveNeeded": true,
+    "saveReason": "已儲存已寄送狀態"
   },
-  "status": "no_related_announcements",
-  "noEmailReason": "今日無相關公告；僅記錄 log，不寄送掃描狀態信",
+  "status": "relevant_found",
+  "noEmailReason": "",
   "failureReason": "",
   "health": {
     "healthy": true,
@@ -228,7 +330,7 @@
     "consecutiveFailures": 0,
     "activeIncident": false,
     "firstFailureAt": "",
-    "lastSuccessfulScanAt": "2026-12-27T05:58:51.554Z",
+    "lastSuccessfulScanAt": "2026-12-28T06:56:03.060Z",
     "stateLoadedFromFile": true,
     "bootstrappedFromLogs": false,
     "stateReadError": "",
@@ -242,7 +344,7 @@
     "reason": "掃描正常且無進行中的異常事件"
   },
   "logFiles": {
-    "archivePath": "/home/runner/work/school-anouncement-notifier/school-anouncement-notifier/logs/2026-12-27/scan-2026-12-27-135851-5e937d59-076e-4ba4-9550-22044dbb7c10.json",
+    "archivePath": "/home/runner/work/school-anouncement-notifier/school-anouncement-notifier/logs/2026-12-28/scan-2026-12-28-145603-b16b5924-deef-40cc-8d8f-5b95459bc337.json",
     "latestPath": "/home/runner/work/school-anouncement-notifier/school-anouncement-notifier/logs/latest.json"
   }
 }
