@@ -1,13 +1,13 @@
 {
-  "runId": "b16b5924-deef-40cc-8d8f-5b95459bc337",
+  "runId": "7b1e57b8-a767-4695-8036-4cb2bfac42a6",
   "scanMode": "rss",
   "execution": {
-    "startedAtUtc": "2026-12-28T06:56:03.060Z",
-    "completedAtUtc": "2026-12-28T06:56:07.847Z",
-    "executedAtTaipei": "2026/12/28 14:56:03",
+    "startedAtUtc": "2026-12-29T07:23:24.263Z",
+    "completedAtUtc": "2026-12-29T07:23:31.600Z",
+    "executedAtTaipei": "2026/12/29 15:23:24",
     "timezone": "Asia/Taipei",
-    "windowStartUtc": "2026-12-27T03:56:03.060Z",
-    "windowEndUtc": "2026-12-28T06:56:03.060Z"
+    "windowStartUtc": "2026-12-28T04:23:24.263Z",
+    "windowEndUtc": "2026-12-29T07:23:24.263Z"
   },
   "source": {
     "pageUrl": "https://www.gtes.tp.edu.tw/nss/p/index"
@@ -60,13 +60,13 @@
   },
   "counts": {
     "scanned": 739,
-    "recent24h": 2,
-    "contentUpdated": 1,
-    "relevant": 1,
-    "newRelevant": 1,
-    "alreadySent": 0,
+    "recent24h": 12,
+    "contentUpdated": 2,
+    "relevant": 6,
+    "newRelevant": 5,
+    "alreadySent": 1,
     "sameVersionDuplicates": 0,
-    "skipped": 1,
+    "skipped": 6,
     "duplicatesRemoved": 0,
     "detailAttempts": 0,
     "detailSuccesses": 0,
@@ -77,50 +77,50 @@
       "relevant": true,
       "bucket": "今天必看",
       "priority": "高",
-      "title": "【轉知】科學展覽作品屬人類研究作品檢核作業",
+      "title": "【轉知】共生通道:臺灣公路工程美學特展",
       "publishedDate": "2026/12/28",
       "updatedDate": "2026/12/28",
       "category": "公文公告",
       "unit": "",
-      "reason": "提到學生；屬於展覽、科學；有重要日期：2027/01/11，與小五學生或家長的安排有關。",
-      "action": "請留意2027/01/11前的報名、繳費、回覆或收件要求，並依原公告辦理。",
-      "deadline": "2027/01/11",
+      "reason": "提到家長、交通；屬於展覽、課程；涉及交通，與小五學生或家長的安排有關。",
+      "action": "請依公告日期調整接送、交通或請假安排。",
+      "deadline": "無明確截止日期",
       "importantDates": [
         {
-          "date": "2026/01/11",
-          "context": ",並彙整報送本局審查,無須報局者留校備 查。 2、教育局審查階段: (1)請各校於116年1月11日(星期一)前將研究對象為人類之作品提報表彙整報局。 (2)由本局成立審查小組進行審查後,另"
+          "date": "2026/03/28",
+          "context": "、展覽名稱:共生通道:臺灣公路工程美學特展。 二、展覽期間:115年12月28日至116年3月28日。 三、開放時間:週一至週五上午9時至下午4時。 四、展覽地點:臺灣公路博物館(臺北市萬華"
         },
         {
-          "date": "2026/11/04",
-          "context": "【轉知】科學展覽作品屬人類研究作品檢核作業 一、依據國立臺灣科學教育館115年11月4日科實字第11502005790號函及本市第60屆中小學科學展覽會實施計畫辦理。 二、為配合"
+          "date": "2026/12/28",
+          "context": "路工程知識及深化環境教育。 一、展覽名稱:共生通道:臺灣公路工程美學特展。 二、展覽期間:115年12月28日至116年3月28日。 三、開放時間:週一至週五上午9時至下午4時。 四、展覽地點:臺灣公"
         },
         {
-          "date": "2027/01/11",
-          "context": "品提報表,並彙整報送本局審查,無須報局者留校備 查。 2、教育局審查階段: (1)請各校於116年1月11日(星期一)前將研究對象為人類之作品提報表彙整報局。 (2)由本局成立審查小組進行審查後,另"
+          "date": "2026/12/28",
+          "context": "識及深化環境教育。 一、展覽名稱:共生通道:臺灣公路工程美學特展。 二、展覽期間:115年12月28日至116年3月28日。 三、開放時間:週一至週五上午9時至下午4時。 四、展覽地點:臺灣公"
+        },
+        {
+          "date": "2027/03/28",
+          "context": "育。 一、展覽名稱:共生通道:臺灣公路工程美學特展。 二、展覽期間:115年12月28日至116年3月28日。 三、開放時間:週一至週五上午9時至下午4時。 四、展覽地點:臺灣公路博物館(臺北市萬華"
         }
       ],
-      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b31ac8df47172395f1b42d4?vector=private&static=false",
-      "summary": "一、依據國立臺灣科學教育館115年11月4日科實字第11502005790號函及本市第60屆中小學科學展覽會實施計畫辦理。 二、為配合全國科展之重要政策,落實加強本市師生之正確科學研究道德觀念與研究倫理意識,本局規劃辦理「臺北市教育局所屬學校科學展覽作品屬人類研究作品檢核作業」,並自本市第60屆中小學科學展覽會起試辦2年,辦理方式說明如下: (一)檢核對象與範圍:凡本市學校科學展覽研究作品,其研究內容涉及「人類參與者」,包含問卷調查、訪談、行為觀察、生理數據測量、人體樣本採集或心理測驗等,均須納入檢核。",
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b321593fb4e6a54ee989bbf?vector=private&static=false",
+      "summary": "交通部公路局辦理「共生通道:臺灣公路工程美學特展」,以淡江大橋、蘇花改、南橫公路梅山段及合歡山公路等為主題,呈現臺灣公路建設與養護成果,推廣公路工程知識及深化環境教育。 一、展覽名稱:共生通道:臺灣公路工程美學特展。",
       "matchedKeywords": [
-        "學生",
-        "報名",
+        "家長",
+        "校外教學",
         "展覽",
-        "科學"
+        "交通"
       ],
       "exclusionMatches": [],
       "expired": false,
       "detailRead": true,
       "datePrecision": "timestamp",
-      "contentHash": "88a098a230d430ac3ac5a0d5b801aca59ea378d83f269cc17c03f3333c5e2bed",
+      "contentHash": "4375a60eddf17bef4b0651964f89124501b9a80ad88457bdbbbe80ba8b4eb51f",
       "contentUpdated": false,
       "attachments": [
-        "科展作品研究主題及研究對象自我檢核參考原則.pdf",
-        "科展提報表.docx",
-        "科展提報表.odt"
+        "海報.pdf"
       ]
-    }
-  ],
-  "emailAnnouncements": [
+    },
     {
       "relevant": true,
       "bucket": "今天必看",
@@ -158,7 +158,7 @@
       "exclusionMatches": [],
       "expired": false,
       "detailRead": true,
-      "datePrecision": "timestamp",
+      "datePrecision": "date-only",
       "contentHash": "88a098a230d430ac3ac5a0d5b801aca59ea378d83f269cc17c03f3333c5e2bed",
       "contentUpdated": false,
       "attachments": [
@@ -166,15 +166,559 @@
         "科展提報表.docx",
         "科展提報表.odt"
       ]
+    },
+    {
+      "relevant": true,
+      "bucket": "今天必看",
+      "priority": "高",
+      "title": "2027格致中學寒假特色營隊",
+      "publishedDate": "2026/12/28",
+      "updatedDate": "2026/12/28",
+      "category": "活動/競賽",
+      "unit": "",
+      "reason": "提到學生；屬於活動、營隊，與小五學生或家長的安排有關。",
+      "action": "若女兒有興趣，請查看簡章、資格與期限，再決定是否報名或準備作品。",
+      "deadline": "無明確截止日期",
+      "importantDates": [],
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b3217f38169cf5321a02413?vector=private&static=false",
+      "summary": "格致中學為提供國小學生多元探索與適性發展機會,於寒假期間辦理特色營隊,結合語文、數理、藝術、人文及科技等領域,讓學生於體驗中學習、於實作中成長。 一、參加對象:國小五、六年級學生。",
+      "matchedKeywords": [
+        "學生",
+        "報名",
+        "營隊",
+        "科學",
+        "資訊"
+      ],
+      "exclusionMatches": [],
+      "expired": false,
+      "detailRead": true,
+      "datePrecision": "timestamp",
+      "contentHash": "5d30d57422b23853ec409b2fb06b4ece5945a3e77b68e57c48efffef0db101e9",
+      "contentUpdated": false,
+      "attachments": [
+        "English Creator Camp-YouTuber  Vlogger.pdf",
+        "TI與數學的相遇.pdf",
+        "心靈圖像靜心之旅~曼陀羅.pdf",
+        "科學動手做-從藝術到工程.pdf",
+        "繩結小達人－生活技能大挑戰.pdf",
+        "鷺江采風-地方學創意工作坊.pdf"
+      ]
+    },
+    {
+      "relevant": true,
+      "bucket": "今天必看",
+      "priority": "高",
+      "title": "北投區桃源國小辦理「116年寒假棒球體驗營」活動",
+      "publishedDate": "2026/12/29",
+      "updatedDate": "2026/12/29",
+      "category": "活動/競賽",
+      "unit": "",
+      "reason": "提到學生；屬於活動、課程，與小五學生或家長的安排有關。",
+      "action": "若女兒有興趣，請查看簡章、資格與期限，再決定是否報名或準備作品。",
+      "deadline": "無明確截止日期",
+      "importantDates": [
+        {
+          "date": "2026/01/25",
+          "context": "暑期棒球體驗營。 二、活動相關資訊如下: (一)活動名稱:寒假棒球體驗營 (二)活動日期:116年 1月 25日(一)至 1月 29日(五) (三)活動時間:每日下午13時50分至18時00分。 (四)"
+        },
+        {
+          "date": "2026/01/25",
+          "context": "驗營。 二、活動相關資訊如下: (一)活動名稱:寒假棒球體驗營 (二)活動日期:116年 1月 25日(一)至 1月 29日(五) (三)活動時間:每日下午13時50分至18時00分。 (四)"
+        },
+        {
+          "date": "2026/01/29",
+          "context": "訊如下: (一)活動名稱:寒假棒球體驗營 (二)活動日期:116年 1月 25日(一)至 1月 29日(五) (三)活動時間:每日下午13時50分至18時00分。 (四)活動地點:本校上操場。"
+        }
+      ],
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b33000caf5063889ec86862?vector=private&static=false",
+      "summary": "一、為推廣基層棒球運動,培養學生良好運動習慣與團隊合作精神,並提供暑期正當休閒活動,本校特辦理暑期棒球體驗營。 二、活動相關資訊如下: (一)活動名稱:寒假棒球體驗營 (二)活動日期:116年 1月 25日(一)至 1月 29日(五) (三)活動時間:每日下午13時50分至18時00分。",
+      "matchedKeywords": [
+        "學生",
+        "報名",
+        "資訊"
+      ],
+      "exclusionMatches": [],
+      "expired": false,
+      "detailRead": true,
+      "datePrecision": "timestamp",
+      "contentHash": "60317dbb33524e40a60e8a4900afd6cf5f168b65a7cd63be0bb994ec3d470202",
+      "contentUpdated": false,
+      "attachments": [
+        "招生簡章.pdf"
+      ]
+    },
+    {
+      "relevant": true,
+      "bucket": "今天必看",
+      "priority": "高",
+      "title": "亞洲大學網路成癮防治中心將辦理「2027青少年幸福不迷網:三天兩夜無網路住宿親子營隊」",
+      "publishedDate": "2026/12/28",
+      "updatedDate": "2026/12/28",
+      "category": "活動/競賽",
+      "unit": "",
+      "reason": "提到家長、親子；屬於活動、營隊；有重要日期：2027/01/22，與小五學生或家長的安排有關。",
+      "action": "請留意2027/01/22前的報名、繳費、回覆或收件要求，並依原公告辦理。",
+      "deadline": "2027/01/22",
+      "importantDates": [
+        {
+          "date": "2026/01/22",
+          "context": "長在營隊前兩週內未曾有新冠肺炎或流感症狀。 三、請至 報名網站 進行報名,即日起至116年1月22日(五)下午5時止。 四、隨函檢附招生簡章1份。"
+        },
+        {
+          "date": "2026/01/29",
+          "context": "。 二、活動詳細資訊: (一)週末親子營隊日期與地點: 1、營隊日期: (1)營隊116年1月29日(五)-116年1月31日 (日)。 (2)再啟程親子工作坊116年2月21日(日)。 ("
+        },
+        {
+          "date": "2026/01/30",
+          "context": "2、 至少有一名家長(主要照顧者)參與家長3C教養與正向親子溝通訓練、親子共學的課程活動、1月30日(六)晚上7點的晚會活動及營後三次一日關機親子工作坊。 3、 青少年學員目前未有物質使用障"
+        },
+        {
+          "date": "2026/01/31",
+          "context": "一)週末親子營隊日期與地點: 1、營隊日期: (1)營隊116年1月29日(五)-116年1月31日 (日)。 (2)再啟程親子工作坊116年2月21日(日)。 (3)再賦能親子工作坊116"
+        },
+        {
+          "date": "2026/02/21",
+          "context": "營隊116年1月29日(五)-116年1月31日 (日)。 (2)再啟程親子工作坊116年2月21日(日)。 (3)再賦能親子工作坊116年3月14日(日)。 (4)大幸福親子工作坊116年"
+        },
+        {
+          "date": "2026/03/14",
+          "context": "(日)。 (2)再啟程親子工作坊116年2月21日(日)。 (3)再賦能親子工作坊116年3月14日(日)。 (4)大幸福親子工作坊116年5月30日(日)。 2、 活動地點:亞洲大學(地址"
+        },
+        {
+          "date": "2026/05/30",
+          "context": "(日)。 (3)再賦能親子工作坊116年3月14日(日)。 (4)大幸福親子工作坊116年5月30日(日)。 2、 活動地點:亞洲大學(地址:臺中市霧峰區柳豐路500號)。 (二)招生對象:"
+        },
+        {
+          "date": "2027/01/22",
+          "context": "、參與家長在營隊前兩週內未曾有新冠肺炎或流感症狀。 三、請至 報名網站 進行報名,即日起至116年1月22日(五)下午5時止。 四、隨函檢附招生簡章1份。"
+        },
+        {
+          "date": "2027/01/29",
+          "context": "子營隊」。 二、活動詳細資訊: (一)週末親子營隊日期與地點: 1、營隊日期: (1)營隊116年1月29日(五)-116年1月31日 (日)。 (2)再啟程親子工作坊116年2月21日(日)。 ("
+        },
+        {
+          "date": "2027/01/31",
+          "context": "訊: (一)週末親子營隊日期與地點: 1、營隊日期: (1)營隊116年1月29日(五)-116年1月31日 (日)。 (2)再啟程親子工作坊116年2月21日(日)。 (3)再賦能親子工作坊116"
+        },
+        {
+          "date": "2027/02/21",
+          "context": "(1)營隊116年1月29日(五)-116年1月31日 (日)。 (2)再啟程親子工作坊116年2月21日(日)。 (3)再賦能親子工作坊116年3月14日(日)。 (4)大幸福親子工作坊116年"
+        },
+        {
+          "date": "2027/03/14",
+          "context": "31日 (日)。 (2)再啟程親子工作坊116年2月21日(日)。 (3)再賦能親子工作坊116年3月14日(日)。 (4)大幸福親子工作坊116年5月30日(日)。 2、 活動地點:亞洲大學(地址"
+        },
+        {
+          "date": "2027/05/30",
+          "context": "月21日(日)。 (3)再賦能親子工作坊116年3月14日(日)。 (4)大幸福親子工作坊116年5月30日(日)。 2、 活動地點:亞洲大學(地址:臺中市霧峰區柳豐路500號)。 (二)招生對象:"
+        }
+      ],
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b3229a9abdf1a59113699b9?vector=private&static=false",
+      "summary": "一、本校中亞聯大網路成癮防治中心,將辦理「2027青少年幸福不迷網:三天兩夜無網路住宿親子營隊」。 二、活動詳細資訊: (一)週末親子營隊日期與地點: 1、營隊日期: (1)營隊116年1月29日(五)-116年1月31日 (日)。",
+      "matchedKeywords": [
+        "家長",
+        "親子",
+        "報名",
+        "營隊",
+        "資訊"
+      ],
+      "exclusionMatches": [],
+      "expired": false,
+      "detailRead": true,
+      "datePrecision": "timestamp",
+      "contentHash": "ff1c1f76dcc4c127e0482f8b33d46d60997d57edf65fca13a924738e230e108b",
+      "contentUpdated": false,
+      "attachments": [
+        "活動簡章.pdf"
+      ]
+    },
+    {
+      "relevant": true,
+      "bucket": "今天必看",
+      "priority": "高",
+      "title": "臺北市115學年度科技教育創意實作競賽-資訊科技組代表隊選訓",
+      "publishedDate": "2026/12/29",
+      "updatedDate": "2026/12/29",
+      "category": "活動/競賽",
+      "unit": "",
+      "reason": "提到學生、請假；屬於課程、資訊；涉及請假；有重要日期：2027/01/06，與小五學生或家長的安排有關。",
+      "action": "請留意2027/01/06前的報名、繳費、回覆或收件要求，並依原公告辦理。",
+      "deadline": "2027/01/06",
+      "importantDates": [
+        {
+          "date": "2026/01/06",
+          "context": "僑學校國小部)學生。 (二)報名時間:自115年12月29日(星期二)上午8時起至116年1月6日(星期三)中午12時止,請至 臺北市科技教育網 ,以「臺北市校園單一身分驗證服務」登入後完"
+        },
+        {
+          "date": "2026/01/08",
+          "context": "市科技教育網 ,以「臺北市校園單一身分驗證服務」登入後完成線上報名,報名成功名單於116年1月8日(星期五)公告於臺北市科技教育網。 (三)第二階段錄取學生應全程參與培訓課程及相關測驗,培"
+        },
+        {
+          "date": "2026/02/01",
+          "context": "超過3次,逾者取消培訓資格,指導老師入課至少1至2次。 (四)本階段報名參訓學生以116年2月1日(星期一)辦理之代表隊徵選測驗成績為選拔依據,依成績高低排序,錄取前6名學生組成2隊,代表"
+        },
+        {
+          "date": "2026/12/29",
+          "context": "對象:本市公私立國民小學(含非學校型態實驗教育及外僑學校國小部)學生。 (二)報名時間:自115年12月29日(星期二)上午8時起至116年1月6日(星期三)中午12時止,請至 臺北市科技教育網 ,以"
+        },
+        {
+          "date": "2026/12/29",
+          "context": "市公私立國民小學(含非學校型態實驗教育及外僑學校國小部)學生。 (二)報名時間:自115年12月29日(星期二)上午8時起至116年1月6日(星期三)中午12時止,請至 臺北市科技教育網 ,以"
+        },
+        {
+          "date": "2027/01/06",
+          "context": "教育及外僑學校國小部)學生。 (二)報名時間:自115年12月29日(星期二)上午8時起至116年1月6日(星期三)中午12時止,請至 臺北市科技教育網 ,以「臺北市校園單一身分驗證服務」登入後完"
+        },
+        {
+          "date": "2027/01/08",
+          "context": "至 臺北市科技教育網 ,以「臺北市校園單一身分驗證服務」登入後完成線上報名,報名成功名單於116年1月8日(星期五)公告於臺北市科技教育網。 (三)第二階段錄取學生應全程參與培訓課程及相關測驗,培"
+        },
+        {
+          "date": "2027/02/01",
+          "context": "累計不得超過3次,逾者取消培訓資格,指導老師入課至少1至2次。 (四)本階段報名參訓學生以116年2月1日(星期一)辦理之代表隊徵選測驗成績為選拔依據,依成績高低排序,錄取前6名學生組成2隊,代表"
+        }
+      ],
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b3329faad8db3926b65be69?vector=private&static=false",
+      "summary": "一、依據「臺北市115學年度科技教育創意實作競賽-資訊科技組代表隊選訓實施計畫」辦理。 二、為培養學生運算思維、程式設計及問題解決能力,擴大學生參與培訓機會,並發掘具資訊科技潛能之學生,遴選優秀選手代表本市參加全國賽,爰增開旨揭計畫國小組第二階段報名。",
+      "matchedKeywords": [
+        "學生",
+        "報名",
+        "資訊",
+        "請假"
+      ],
+      "exclusionMatches": [],
+      "expired": false,
+      "detailRead": true,
+      "datePrecision": "timestamp",
+      "contentHash": "e4353c016e08d94874bb6c6f6762a38868f6076c79aad2fb8bc41d69625049d7",
+      "contentUpdated": false,
+      "attachments": [
+        "臺北市115學年度科技教育創意實作競賽－資訊科技組代表隊選訓實施計畫.pdf"
+      ]
     }
   ],
-  "alreadySentAnnouncements": [],
+  "emailAnnouncements": [
+    {
+      "relevant": true,
+      "bucket": "今天必看",
+      "priority": "高",
+      "title": "【轉知】共生通道:臺灣公路工程美學特展",
+      "publishedDate": "2026/12/28",
+      "updatedDate": "2026/12/28",
+      "category": "公文公告",
+      "unit": "",
+      "reason": "提到家長、交通；屬於展覽、課程；涉及交通，與小五學生或家長的安排有關。",
+      "action": "請依公告日期調整接送、交通或請假安排。",
+      "deadline": "無明確截止日期",
+      "importantDates": [
+        {
+          "date": "2026/03/28",
+          "context": "、展覽名稱:共生通道:臺灣公路工程美學特展。 二、展覽期間:115年12月28日至116年3月28日。 三、開放時間:週一至週五上午9時至下午4時。 四、展覽地點:臺灣公路博物館(臺北市萬華"
+        },
+        {
+          "date": "2026/12/28",
+          "context": "路工程知識及深化環境教育。 一、展覽名稱:共生通道:臺灣公路工程美學特展。 二、展覽期間:115年12月28日至116年3月28日。 三、開放時間:週一至週五上午9時至下午4時。 四、展覽地點:臺灣公"
+        },
+        {
+          "date": "2026/12/28",
+          "context": "識及深化環境教育。 一、展覽名稱:共生通道:臺灣公路工程美學特展。 二、展覽期間:115年12月28日至116年3月28日。 三、開放時間:週一至週五上午9時至下午4時。 四、展覽地點:臺灣公"
+        },
+        {
+          "date": "2027/03/28",
+          "context": "育。 一、展覽名稱:共生通道:臺灣公路工程美學特展。 二、展覽期間:115年12月28日至116年3月28日。 三、開放時間:週一至週五上午9時至下午4時。 四、展覽地點:臺灣公路博物館(臺北市萬華"
+        }
+      ],
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b321593fb4e6a54ee989bbf?vector=private&static=false",
+      "summary": "交通部公路局辦理「共生通道:臺灣公路工程美學特展」,以淡江大橋、蘇花改、南橫公路梅山段及合歡山公路等為主題,呈現臺灣公路建設與養護成果,推廣公路工程知識及深化環境教育。 一、展覽名稱:共生通道:臺灣公路工程美學特展。",
+      "matchedKeywords": [
+        "家長",
+        "校外教學",
+        "展覽",
+        "交通"
+      ],
+      "exclusionMatches": [],
+      "expired": false,
+      "detailRead": true,
+      "datePrecision": "timestamp",
+      "contentHash": "4375a60eddf17bef4b0651964f89124501b9a80ad88457bdbbbe80ba8b4eb51f",
+      "contentUpdated": false,
+      "attachments": [
+        "海報.pdf"
+      ]
+    },
+    {
+      "relevant": true,
+      "bucket": "今天必看",
+      "priority": "高",
+      "title": "2027格致中學寒假特色營隊",
+      "publishedDate": "2026/12/28",
+      "updatedDate": "2026/12/28",
+      "category": "活動/競賽",
+      "unit": "",
+      "reason": "提到學生；屬於活動、營隊，與小五學生或家長的安排有關。",
+      "action": "若女兒有興趣，請查看簡章、資格與期限，再決定是否報名或準備作品。",
+      "deadline": "無明確截止日期",
+      "importantDates": [],
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b3217f38169cf5321a02413?vector=private&static=false",
+      "summary": "格致中學為提供國小學生多元探索與適性發展機會,於寒假期間辦理特色營隊,結合語文、數理、藝術、人文及科技等領域,讓學生於體驗中學習、於實作中成長。 一、參加對象:國小五、六年級學生。",
+      "matchedKeywords": [
+        "學生",
+        "報名",
+        "營隊",
+        "科學",
+        "資訊"
+      ],
+      "exclusionMatches": [],
+      "expired": false,
+      "detailRead": true,
+      "datePrecision": "timestamp",
+      "contentHash": "5d30d57422b23853ec409b2fb06b4ece5945a3e77b68e57c48efffef0db101e9",
+      "contentUpdated": false,
+      "attachments": [
+        "English Creator Camp-YouTuber  Vlogger.pdf",
+        "TI與數學的相遇.pdf",
+        "心靈圖像靜心之旅~曼陀羅.pdf",
+        "科學動手做-從藝術到工程.pdf",
+        "繩結小達人－生活技能大挑戰.pdf",
+        "鷺江采風-地方學創意工作坊.pdf"
+      ]
+    },
+    {
+      "relevant": true,
+      "bucket": "今天必看",
+      "priority": "高",
+      "title": "北投區桃源國小辦理「116年寒假棒球體驗營」活動",
+      "publishedDate": "2026/12/29",
+      "updatedDate": "2026/12/29",
+      "category": "活動/競賽",
+      "unit": "",
+      "reason": "提到學生；屬於活動、課程，與小五學生或家長的安排有關。",
+      "action": "若女兒有興趣，請查看簡章、資格與期限，再決定是否報名或準備作品。",
+      "deadline": "無明確截止日期",
+      "importantDates": [
+        {
+          "date": "2026/01/25",
+          "context": "暑期棒球體驗營。 二、活動相關資訊如下: (一)活動名稱:寒假棒球體驗營 (二)活動日期:116年 1月 25日(一)至 1月 29日(五) (三)活動時間:每日下午13時50分至18時00分。 (四)"
+        },
+        {
+          "date": "2026/01/25",
+          "context": "驗營。 二、活動相關資訊如下: (一)活動名稱:寒假棒球體驗營 (二)活動日期:116年 1月 25日(一)至 1月 29日(五) (三)活動時間:每日下午13時50分至18時00分。 (四)"
+        },
+        {
+          "date": "2026/01/29",
+          "context": "訊如下: (一)活動名稱:寒假棒球體驗營 (二)活動日期:116年 1月 25日(一)至 1月 29日(五) (三)活動時間:每日下午13時50分至18時00分。 (四)活動地點:本校上操場。"
+        }
+      ],
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b33000caf5063889ec86862?vector=private&static=false",
+      "summary": "一、為推廣基層棒球運動,培養學生良好運動習慣與團隊合作精神,並提供暑期正當休閒活動,本校特辦理暑期棒球體驗營。 二、活動相關資訊如下: (一)活動名稱:寒假棒球體驗營 (二)活動日期:116年 1月 25日(一)至 1月 29日(五) (三)活動時間:每日下午13時50分至18時00分。",
+      "matchedKeywords": [
+        "學生",
+        "報名",
+        "資訊"
+      ],
+      "exclusionMatches": [],
+      "expired": false,
+      "detailRead": true,
+      "datePrecision": "timestamp",
+      "contentHash": "60317dbb33524e40a60e8a4900afd6cf5f168b65a7cd63be0bb994ec3d470202",
+      "contentUpdated": false,
+      "attachments": [
+        "招生簡章.pdf"
+      ]
+    },
+    {
+      "relevant": true,
+      "bucket": "今天必看",
+      "priority": "高",
+      "title": "亞洲大學網路成癮防治中心將辦理「2027青少年幸福不迷網:三天兩夜無網路住宿親子營隊」",
+      "publishedDate": "2026/12/28",
+      "updatedDate": "2026/12/28",
+      "category": "活動/競賽",
+      "unit": "",
+      "reason": "提到家長、親子；屬於活動、營隊；有重要日期：2027/01/22，與小五學生或家長的安排有關。",
+      "action": "請留意2027/01/22前的報名、繳費、回覆或收件要求，並依原公告辦理。",
+      "deadline": "2027/01/22",
+      "importantDates": [
+        {
+          "date": "2026/01/22",
+          "context": "長在營隊前兩週內未曾有新冠肺炎或流感症狀。 三、請至 報名網站 進行報名,即日起至116年1月22日(五)下午5時止。 四、隨函檢附招生簡章1份。"
+        },
+        {
+          "date": "2026/01/29",
+          "context": "。 二、活動詳細資訊: (一)週末親子營隊日期與地點: 1、營隊日期: (1)營隊116年1月29日(五)-116年1月31日 (日)。 (2)再啟程親子工作坊116年2月21日(日)。 ("
+        },
+        {
+          "date": "2026/01/30",
+          "context": "2、 至少有一名家長(主要照顧者)參與家長3C教養與正向親子溝通訓練、親子共學的課程活動、1月30日(六)晚上7點的晚會活動及營後三次一日關機親子工作坊。 3、 青少年學員目前未有物質使用障"
+        },
+        {
+          "date": "2026/01/31",
+          "context": "一)週末親子營隊日期與地點: 1、營隊日期: (1)營隊116年1月29日(五)-116年1月31日 (日)。 (2)再啟程親子工作坊116年2月21日(日)。 (3)再賦能親子工作坊116"
+        },
+        {
+          "date": "2026/02/21",
+          "context": "營隊116年1月29日(五)-116年1月31日 (日)。 (2)再啟程親子工作坊116年2月21日(日)。 (3)再賦能親子工作坊116年3月14日(日)。 (4)大幸福親子工作坊116年"
+        },
+        {
+          "date": "2026/03/14",
+          "context": "(日)。 (2)再啟程親子工作坊116年2月21日(日)。 (3)再賦能親子工作坊116年3月14日(日)。 (4)大幸福親子工作坊116年5月30日(日)。 2、 活動地點:亞洲大學(地址"
+        },
+        {
+          "date": "2026/05/30",
+          "context": "(日)。 (3)再賦能親子工作坊116年3月14日(日)。 (4)大幸福親子工作坊116年5月30日(日)。 2、 活動地點:亞洲大學(地址:臺中市霧峰區柳豐路500號)。 (二)招生對象:"
+        },
+        {
+          "date": "2027/01/22",
+          "context": "、參與家長在營隊前兩週內未曾有新冠肺炎或流感症狀。 三、請至 報名網站 進行報名,即日起至116年1月22日(五)下午5時止。 四、隨函檢附招生簡章1份。"
+        },
+        {
+          "date": "2027/01/29",
+          "context": "子營隊」。 二、活動詳細資訊: (一)週末親子營隊日期與地點: 1、營隊日期: (1)營隊116年1月29日(五)-116年1月31日 (日)。 (2)再啟程親子工作坊116年2月21日(日)。 ("
+        },
+        {
+          "date": "2027/01/31",
+          "context": "訊: (一)週末親子營隊日期與地點: 1、營隊日期: (1)營隊116年1月29日(五)-116年1月31日 (日)。 (2)再啟程親子工作坊116年2月21日(日)。 (3)再賦能親子工作坊116"
+        },
+        {
+          "date": "2027/02/21",
+          "context": "(1)營隊116年1月29日(五)-116年1月31日 (日)。 (2)再啟程親子工作坊116年2月21日(日)。 (3)再賦能親子工作坊116年3月14日(日)。 (4)大幸福親子工作坊116年"
+        },
+        {
+          "date": "2027/03/14",
+          "context": "31日 (日)。 (2)再啟程親子工作坊116年2月21日(日)。 (3)再賦能親子工作坊116年3月14日(日)。 (4)大幸福親子工作坊116年5月30日(日)。 2、 活動地點:亞洲大學(地址"
+        },
+        {
+          "date": "2027/05/30",
+          "context": "月21日(日)。 (3)再賦能親子工作坊116年3月14日(日)。 (4)大幸福親子工作坊116年5月30日(日)。 2、 活動地點:亞洲大學(地址:臺中市霧峰區柳豐路500號)。 (二)招生對象:"
+        }
+      ],
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b3229a9abdf1a59113699b9?vector=private&static=false",
+      "summary": "一、本校中亞聯大網路成癮防治中心,將辦理「2027青少年幸福不迷網:三天兩夜無網路住宿親子營隊」。 二、活動詳細資訊: (一)週末親子營隊日期與地點: 1、營隊日期: (1)營隊116年1月29日(五)-116年1月31日 (日)。",
+      "matchedKeywords": [
+        "家長",
+        "親子",
+        "報名",
+        "營隊",
+        "資訊"
+      ],
+      "exclusionMatches": [],
+      "expired": false,
+      "detailRead": true,
+      "datePrecision": "timestamp",
+      "contentHash": "ff1c1f76dcc4c127e0482f8b33d46d60997d57edf65fca13a924738e230e108b",
+      "contentUpdated": false,
+      "attachments": [
+        "活動簡章.pdf"
+      ]
+    },
+    {
+      "relevant": true,
+      "bucket": "今天必看",
+      "priority": "高",
+      "title": "臺北市115學年度科技教育創意實作競賽-資訊科技組代表隊選訓",
+      "publishedDate": "2026/12/29",
+      "updatedDate": "2026/12/29",
+      "category": "活動/競賽",
+      "unit": "",
+      "reason": "提到學生、請假；屬於課程、資訊；涉及請假；有重要日期：2027/01/06，與小五學生或家長的安排有關。",
+      "action": "請留意2027/01/06前的報名、繳費、回覆或收件要求，並依原公告辦理。",
+      "deadline": "2027/01/06",
+      "importantDates": [
+        {
+          "date": "2026/01/06",
+          "context": "僑學校國小部)學生。 (二)報名時間:自115年12月29日(星期二)上午8時起至116年1月6日(星期三)中午12時止,請至 臺北市科技教育網 ,以「臺北市校園單一身分驗證服務」登入後完"
+        },
+        {
+          "date": "2026/01/08",
+          "context": "市科技教育網 ,以「臺北市校園單一身分驗證服務」登入後完成線上報名,報名成功名單於116年1月8日(星期五)公告於臺北市科技教育網。 (三)第二階段錄取學生應全程參與培訓課程及相關測驗,培"
+        },
+        {
+          "date": "2026/02/01",
+          "context": "超過3次,逾者取消培訓資格,指導老師入課至少1至2次。 (四)本階段報名參訓學生以116年2月1日(星期一)辦理之代表隊徵選測驗成績為選拔依據,依成績高低排序,錄取前6名學生組成2隊,代表"
+        },
+        {
+          "date": "2026/12/29",
+          "context": "對象:本市公私立國民小學(含非學校型態實驗教育及外僑學校國小部)學生。 (二)報名時間:自115年12月29日(星期二)上午8時起至116年1月6日(星期三)中午12時止,請至 臺北市科技教育網 ,以"
+        },
+        {
+          "date": "2026/12/29",
+          "context": "市公私立國民小學(含非學校型態實驗教育及外僑學校國小部)學生。 (二)報名時間:自115年12月29日(星期二)上午8時起至116年1月6日(星期三)中午12時止,請至 臺北市科技教育網 ,以"
+        },
+        {
+          "date": "2027/01/06",
+          "context": "教育及外僑學校國小部)學生。 (二)報名時間:自115年12月29日(星期二)上午8時起至116年1月6日(星期三)中午12時止,請至 臺北市科技教育網 ,以「臺北市校園單一身分驗證服務」登入後完"
+        },
+        {
+          "date": "2027/01/08",
+          "context": "至 臺北市科技教育網 ,以「臺北市校園單一身分驗證服務」登入後完成線上報名,報名成功名單於116年1月8日(星期五)公告於臺北市科技教育網。 (三)第二階段錄取學生應全程參與培訓課程及相關測驗,培"
+        },
+        {
+          "date": "2027/02/01",
+          "context": "累計不得超過3次,逾者取消培訓資格,指導老師入課至少1至2次。 (四)本階段報名參訓學生以116年2月1日(星期一)辦理之代表隊徵選測驗成績為選拔依據,依成績高低排序,錄取前6名學生組成2隊,代表"
+        }
+      ],
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b3329faad8db3926b65be69?vector=private&static=false",
+      "summary": "一、依據「臺北市115學年度科技教育創意實作競賽-資訊科技組代表隊選訓實施計畫」辦理。 二、為培養學生運算思維、程式設計及問題解決能力,擴大學生參與培訓機會,並發掘具資訊科技潛能之學生,遴選優秀選手代表本市參加全國賽,爰增開旨揭計畫國小組第二階段報名。",
+      "matchedKeywords": [
+        "學生",
+        "報名",
+        "資訊",
+        "請假"
+      ],
+      "exclusionMatches": [],
+      "expired": false,
+      "detailRead": true,
+      "datePrecision": "timestamp",
+      "contentHash": "e4353c016e08d94874bb6c6f6762a38868f6076c79aad2fb8bc41d69625049d7",
+      "contentUpdated": false,
+      "attachments": [
+        "臺北市115學年度科技教育創意實作競賽－資訊科技組代表隊選訓實施計畫.pdf"
+      ]
+    }
+  ],
+  "alreadySentAnnouncements": [
+    {
+      "title": "【轉知】科學展覽作品屬人類研究作品檢核作業",
+      "publishedDate": "2026/12/28",
+      "updatedDate": "2026/12/28",
+      "category": "公文公告",
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b31ac8df47172395f1b42d4?vector=private&static=false",
+      "firstSentAt": "2026-12-28T06:56:07.842Z",
+      "lastSentAt": "2026-12-28T06:56:07.847Z",
+      "reason": "相同原始公告連結與更新日期已成功寄送"
+    }
+  ],
   "sameVersionDuplicateAnnouncements": [],
   "skippedAnnouncements": [
     {
-      "title": "賀!115學年度校內國語文競賽--演說、朗讀、字音字形、寫字及硬筆書法項目得獎名單",
+      "title": "賀!115學年度校內國語文競賽--演說、朗讀、字音字形、寫字、作文及硬筆書法項目得獎名單",
       "category": "榮譽榜",
       "reason": "未達相關條件"
+    },
+    {
+      "title": "賀!恭喜本校學生參加115年度第48屆中正盃全國溜冰錦標賽榮獲多項佳績!",
+      "category": "榮譽榜",
+      "reason": "未達相關條件"
+    },
+    {
+      "title": "臺北市大安區古亭國民小學115學年度第2學期附設幼兒園代理教師甄選簡章",
+      "category": "校務公告",
+      "reason": "教師／行政等低優先內容"
+    },
+    {
+      "title": "【轉知】臺北市116學年度推動與發展國民中小學戶外教育徵件計畫暨線上說明會",
+      "category": "公文公告",
+      "reason": "未達相關條件"
+    },
+    {
+      "title": "「2027台北燈節」舞臺展演活動",
+      "category": "活動/競賽",
+      "reason": "未達相關條件"
+    },
+    {
+      "title": "臺北市大安區古亭國民小學115學年度第2學期附設幼兒園代理教師甄選簡章",
+      "category": "人事服務",
+      "reason": "教師／行政等低優先內容"
     }
   ],
   "rss": {
@@ -191,7 +735,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Mon, 28 Dec 2026 06:56:04 GMT",
+        "lastBuildDate": "Tue, 29 Dec 2026 07:23:25 GMT",
         "attempts": 1
       },
       {
@@ -201,7 +745,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Mon, 28 Dec 2026 06:56:04 GMT",
+        "lastBuildDate": "Tue, 29 Dec 2026 07:23:25 GMT",
         "attempts": 1
       },
       {
@@ -211,7 +755,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Mon, 28 Dec 2026 06:56:04 GMT",
+        "lastBuildDate": "Tue, 29 Dec 2026 07:23:26 GMT",
         "attempts": 1
       },
       {
@@ -221,7 +765,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Mon, 28 Dec 2026 06:56:04 GMT",
+        "lastBuildDate": "Tue, 29 Dec 2026 07:23:26 GMT",
         "attempts": 1
       },
       {
@@ -231,7 +775,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Mon, 28 Dec 2026 06:56:05 GMT",
+        "lastBuildDate": "Tue, 29 Dec 2026 07:23:27 GMT",
         "attempts": 1
       },
       {
@@ -241,7 +785,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Mon, 28 Dec 2026 06:56:05 GMT",
+        "lastBuildDate": "Tue, 29 Dec 2026 07:23:27 GMT",
         "attempts": 1
       },
       {
@@ -251,7 +795,7 @@
         "success": true,
         "status": 200,
         "itemCount": 100,
-        "lastBuildDate": "Mon, 28 Dec 2026 06:56:05 GMT",
+        "lastBuildDate": "Tue, 29 Dec 2026 07:23:27 GMT",
         "attempts": 1
       },
       {
@@ -261,7 +805,7 @@
         "success": true,
         "status": 200,
         "itemCount": 29,
-        "lastBuildDate": "Mon, 28 Dec 2026 06:56:05 GMT",
+        "lastBuildDate": "Tue, 29 Dec 2026 07:23:27 GMT",
         "attempts": 1
       },
       {
@@ -271,20 +815,20 @@
         "success": true,
         "status": 200,
         "itemCount": 10,
-        "lastBuildDate": "Mon, 28 Dec 2026 06:56:06 GMT",
+        "lastBuildDate": "Tue, 29 Dec 2026 07:23:27 GMT",
         "attempts": 1
       }
     ],
-    "lastBuildDate": "Mon, 28 Dec 2026 06:56:04 GMT",
+    "lastBuildDate": "Tue, 29 Dec 2026 07:23:25 GMT",
     "fallbackUsed": false
   },
   "recovery": {
     "baseLookbackHours": 24,
     "effectiveLookbackHours": 27,
     "catchupApplied": true,
-    "gapHours": 24.95,
+    "gapHours": 24.46,
     "cappedByMaxCatchup": false,
-    "lastSuccessfulScanAt": "2026-12-27T05:58:51.554Z",
+    "lastSuccessfulScanAt": "2026-12-28T06:56:03.060Z",
     "rssFallbackUsed": false
   },
   "email": {
@@ -292,25 +836,25 @@
     "sent": true,
     "attempts": 1,
     "provider": "Gmail SMTP",
-    "response": "250 2.0.0 OK  1798440967 d2e1a72fcca58-8f2462928c5sm19338915b3a.51 - gsmtp"
+    "response": "250 2.0.0 OK  1798529011 5614622812f47-589c14881c7sm15840959b6e.7 - gsmtp"
   },
   "sentState": {
     "path": "state/sent-announcements.json",
     "loadedFromFile": true,
     "safeToSend": true,
     "readError": "",
-    "recordsBeforeImport": 357,
-    "recordsAfterImport": 357,
-    "historicalLogsRead": 140,
-    "historicalSuccessfulLogs": 86,
+    "recordsBeforeImport": 358,
+    "recordsAfterImport": 358,
+    "historicalLogsRead": 141,
+    "historicalSuccessfulLogs": 87,
     "historicalVersionsImported": 0,
-    "historicalVersionsRefreshed": 0,
+    "historicalVersionsRefreshed": 1,
     "historyErrors": [],
-    "markedAfterEmailSuccess": 1,
-    "recordsAfterRun": 358,
-    "contentHashesUpdated": 1,
+    "markedAfterEmailSuccess": 5,
+    "recordsAfterRun": 363,
+    "contentHashesUpdated": 5,
     "contentHashesPruned": 0,
-    "contentHashesTotal": 189,
+    "contentHashesTotal": 197,
     "saved": true,
     "saveError": "",
     "saveNeeded": true,
@@ -330,7 +874,7 @@
     "consecutiveFailures": 0,
     "activeIncident": false,
     "firstFailureAt": "",
-    "lastSuccessfulScanAt": "2026-12-28T06:56:03.060Z",
+    "lastSuccessfulScanAt": "2026-12-29T07:23:24.263Z",
     "stateLoadedFromFile": true,
     "bootstrappedFromLogs": false,
     "stateReadError": "",
@@ -344,7 +888,7 @@
     "reason": "掃描正常且無進行中的異常事件"
   },
   "logFiles": {
-    "archivePath": "/home/runner/work/school-anouncement-notifier/school-anouncement-notifier/logs/2026-12-28/scan-2026-12-28-145603-b16b5924-deef-40cc-8d8f-5b95459bc337.json",
+    "archivePath": "/home/runner/work/school-anouncement-notifier/school-anouncement-notifier/logs/2026-12-29/scan-2026-12-29-152324-7b1e57b8-a767-4695-8036-4cb2bfac42a6.json",
     "latestPath": "/home/runner/work/school-anouncement-notifier/school-anouncement-notifier/logs/latest.json"
   }
 }
