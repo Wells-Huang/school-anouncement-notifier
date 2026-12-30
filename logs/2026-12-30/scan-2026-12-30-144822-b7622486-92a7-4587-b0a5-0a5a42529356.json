@@ -1,0 +1,625 @@
+{
+  "runId": "b7622486-92a7-4587-b0a5-0a5a42529356",
+  "scanMode": "rss",
+  "execution": {
+    "startedAtUtc": "2026-12-30T06:48:22.643Z",
+    "completedAtUtc": "2026-12-30T06:48:28.565Z",
+    "executedAtTaipei": "2026/12/30 14:48:22",
+    "timezone": "Asia/Taipei",
+    "windowStartUtc": "2026-12-29T06:48:22.643Z",
+    "windowEndUtc": "2026-12-30T06:48:22.643Z"
+  },
+  "source": {
+    "pageUrl": "https://www.gtes.tp.edu.tw/nss/p/index"
+  },
+  "methods": [
+    "RSS (9 categories)"
+  ],
+  "page": {
+    "opened": true,
+    "renderedPageSuccess": true,
+    "announcementListSuccess": true,
+    "responseStatus": 200,
+    "loadAttempts": 1,
+    "layoutMode": "rss-9-categories",
+    "jsShellDetected": false,
+    "jsShellSummary": "",
+    "rssUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=sNYL9UH2305&vector=private&static=false",
+    "rssSuccess": true,
+    "rssAnySuccess": true,
+    "rssFeedsRequested": 9,
+    "rssFeedsSucceeded": 9,
+    "rssItemCount": 739,
+    "rssError": "",
+    "searchEngineBackup": null
+  },
+  "categories": {
+    "requested": [
+      "榮譽榜",
+      "校務公告",
+      "獎補助資訊",
+      "公文公告",
+      "活動/競賽",
+      "研習進修",
+      "人事服務",
+      "音樂班聯招",
+      "教師甄選"
+    ],
+    "successful": [
+      "榮譽榜",
+      "校務公告",
+      "獎補助資訊",
+      "公文公告",
+      "活動/競賽",
+      "研習進修",
+      "人事服務",
+      "音樂班聯招",
+      "教師甄選"
+    ],
+    "failed": []
+  },
+  "counts": {
+    "scanned": 739,
+    "recent24h": 10,
+    "contentUpdated": 0,
+    "relevant": 4,
+    "newRelevant": 2,
+    "alreadySent": 2,
+    "sameVersionDuplicates": 0,
+    "skipped": 6,
+    "duplicatesRemoved": 0,
+    "detailAttempts": 0,
+    "detailSuccesses": 0,
+    "detailFailures": 0
+  },
+  "relevantAnnouncements": [
+    {
+      "relevant": true,
+      "bucket": "今天必看",
+      "priority": "高",
+      "title": "北投區桃源國小辦理「116年寒假棒球體驗營」活動",
+      "publishedDate": "2026/12/29",
+      "updatedDate": "2026/12/29",
+      "category": "活動/競賽",
+      "unit": "",
+      "reason": "提到學生；屬於活動、課程，與小五學生或家長的安排有關。",
+      "action": "若女兒有興趣，請查看簡章、資格與期限，再決定是否報名或準備作品。",
+      "deadline": "無明確截止日期",
+      "importantDates": [
+        {
+          "date": "2026/01/25",
+          "context": "暑期棒球體驗營。 二、活動相關資訊如下: (一)活動名稱:寒假棒球體驗營 (二)活動日期:116年 1月 25日(一)至 1月 29日(五) (三)活動時間:每日下午13時50分至18時00分。 (四)"
+        },
+        {
+          "date": "2026/01/25",
+          "context": "驗營。 二、活動相關資訊如下: (一)活動名稱:寒假棒球體驗營 (二)活動日期:116年 1月 25日(一)至 1月 29日(五) (三)活動時間:每日下午13時50分至18時00分。 (四)"
+        },
+        {
+          "date": "2026/01/29",
+          "context": "訊如下: (一)活動名稱:寒假棒球體驗營 (二)活動日期:116年 1月 25日(一)至 1月 29日(五) (三)活動時間:每日下午13時50分至18時00分。 (四)活動地點:本校上操場。"
+        }
+      ],
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b33000caf5063889ec86862?vector=private&static=false",
+      "summary": "一、為推廣基層棒球運動,培養學生良好運動習慣與團隊合作精神,並提供暑期正當休閒活動,本校特辦理暑期棒球體驗營。 二、活動相關資訊如下: (一)活動名稱:寒假棒球體驗營 (二)活動日期:116年 1月 25日(一)至 1月 29日(五) (三)活動時間:每日下午13時50分至18時00分。",
+      "matchedKeywords": [
+        "學生",
+        "報名",
+        "資訊"
+      ],
+      "exclusionMatches": [],
+      "expired": false,
+      "detailRead": true,
+      "datePrecision": "date-only",
+      "contentHash": "60317dbb33524e40a60e8a4900afd6cf5f168b65a7cd63be0bb994ec3d470202",
+      "contentUpdated": false,
+      "attachments": [
+        "招生簡章.pdf"
+      ]
+    },
+    {
+      "relevant": true,
+      "bucket": "今天必看",
+      "priority": "高",
+      "title": "臺北市115學年度科技教育創意實作競賽-資訊科技組代表隊選訓",
+      "publishedDate": "2026/12/29",
+      "updatedDate": "2026/12/29",
+      "category": "活動/競賽",
+      "unit": "",
+      "reason": "提到學生、請假；屬於課程、資訊；涉及請假；有重要日期：2027/01/06，與小五學生或家長的安排有關。",
+      "action": "請留意2027/01/06前的報名、繳費、回覆或收件要求，並依原公告辦理。",
+      "deadline": "2027/01/06",
+      "importantDates": [
+        {
+          "date": "2026/01/06",
+          "context": "僑學校國小部)學生。 (二)報名時間:自115年12月29日(星期二)上午8時起至116年1月6日(星期三)中午12時止,請至 臺北市科技教育網 ,以「臺北市校園單一身分驗證服務」登入後完"
+        },
+        {
+          "date": "2026/01/08",
+          "context": "市科技教育網 ,以「臺北市校園單一身分驗證服務」登入後完成線上報名,報名成功名單於116年1月8日(星期五)公告於臺北市科技教育網。 (三)第二階段錄取學生應全程參與培訓課程及相關測驗,培"
+        },
+        {
+          "date": "2026/02/01",
+          "context": "超過3次,逾者取消培訓資格,指導老師入課至少1至2次。 (四)本階段報名參訓學生以116年2月1日(星期一)辦理之代表隊徵選測驗成績為選拔依據,依成績高低排序,錄取前6名學生組成2隊,代表"
+        },
+        {
+          "date": "2026/12/29",
+          "context": "對象:本市公私立國民小學(含非學校型態實驗教育及外僑學校國小部)學生。 (二)報名時間:自115年12月29日(星期二)上午8時起至116年1月6日(星期三)中午12時止,請至 臺北市科技教育網 ,以"
+        },
+        {
+          "date": "2026/12/29",
+          "context": "市公私立國民小學(含非學校型態實驗教育及外僑學校國小部)學生。 (二)報名時間:自115年12月29日(星期二)上午8時起至116年1月6日(星期三)中午12時止,請至 臺北市科技教育網 ,以"
+        },
+        {
+          "date": "2027/01/06",
+          "context": "教育及外僑學校國小部)學生。 (二)報名時間:自115年12月29日(星期二)上午8時起至116年1月6日(星期三)中午12時止,請至 臺北市科技教育網 ,以「臺北市校園單一身分驗證服務」登入後完"
+        },
+        {
+          "date": "2027/01/08",
+          "context": "至 臺北市科技教育網 ,以「臺北市校園單一身分驗證服務」登入後完成線上報名,報名成功名單於116年1月8日(星期五)公告於臺北市科技教育網。 (三)第二階段錄取學生應全程參與培訓課程及相關測驗,培"
+        },
+        {
+          "date": "2027/02/01",
+          "context": "累計不得超過3次,逾者取消培訓資格,指導老師入課至少1至2次。 (四)本階段報名參訓學生以116年2月1日(星期一)辦理之代表隊徵選測驗成績為選拔依據,依成績高低排序,錄取前6名學生組成2隊,代表"
+        }
+      ],
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b3329faad8db3926b65be69?vector=private&static=false",
+      "summary": "一、依據「臺北市115學年度科技教育創意實作競賽-資訊科技組代表隊選訓實施計畫」辦理。 二、為培養學生運算思維、程式設計及問題解決能力,擴大學生參與培訓機會,並發掘具資訊科技潛能之學生,遴選優秀選手代表本市參加全國賽,爰增開旨揭計畫國小組第二階段報名。",
+      "matchedKeywords": [
+        "學生",
+        "報名",
+        "資訊",
+        "請假"
+      ],
+      "exclusionMatches": [],
+      "expired": false,
+      "detailRead": true,
+      "datePrecision": "date-only",
+      "contentHash": "e4353c016e08d94874bb6c6f6762a38868f6076c79aad2fb8bc41d69625049d7",
+      "contentUpdated": false,
+      "attachments": [
+        "臺北市115學年度科技教育創意實作競賽－資訊科技組代表隊選訓實施計畫.pdf"
+      ]
+    },
+    {
+      "relevant": true,
+      "bucket": "適合女兒參加",
+      "priority": "中",
+      "title": "【轉知】115學年度第2學期國民教育中央輔導團跨域教學分團輔導員入校諮詢輔導開放申請",
+      "publishedDate": "2026/12/29",
+      "updatedDate": "2026/12/29",
+      "category": "公文公告",
+      "unit": "",
+      "reason": "提到交通；屬於活動、課程；涉及交通；有重要日期：2027/02/11，與小五學生或家長的安排有關。",
+      "action": "請留意2027/02/11前的報名、繳費、回覆或收件要求，並依原公告辦理。",
+      "deadline": "2027/02/11",
+      "importantDates": [
+        {
+          "date": "2026/01/05",
+          "context": "期間116年2月11日起至116年6月30日止。 (二)申請期程 1、第1梯次:自116年1月5日至1月18日止。 2、第2梯次:自116年2月22日至3月1日止。 (三)申請程序 1、學"
+        },
+        {
+          "date": "2026/01/18",
+          "context": "年2月11日起至116年6月30日止。 (二)申請期程 1、第1梯次:自116年1月5日至1月18日止。 2、第2梯次:自116年2月22日至3月1日止。 (三)申請程序 1、學校無須另提計"
+        },
+        {
+          "date": "2026/02/11",
+          "context": "入校諮詢輔導服務,申請事宜摘要如下: (一)115學年度第2學期輔導員到校服務期間116年2月11日起至116年6月30日止。 (二)申請期程 1、第1梯次:自116年1月5日至1月18日止"
+        },
+        {
+          "date": "2026/02/22",
+          "context": "(二)申請期程 1、第1梯次:自116年1月5日至1月18日止。 2、第2梯次:自116年2月22日至3月1日止。 (三)申請程序 1、學校無須另提計畫及申請經費,僅須登入國教署「 國民教育"
+        },
+        {
+          "date": "2026/03/01",
+          "context": "程 1、第1梯次:自116年1月5日至1月18日止。 2、第2梯次:自116年2月22日至3月1日止。 (三)申請程序 1、學校無須另提計畫及申請經費,僅須登入國教署「 國民教育中央輔導團"
+        },
+        {
+          "date": "2026/06/30",
+          "context": "事宜摘要如下: (一)115學年度第2學期輔導員到校服務期間116年2月11日起至116年6月30日止。 (二)申請期程 1、第1梯次:自116年1月5日至1月18日止。 2、第2梯次:自1"
+        },
+        {
+          "date": "2026/12/28",
+          "context": "期國民教育中央輔導團跨域教學分團輔導員入校諮詢輔導開放申請 一、依據教育部國民及學前教育署115年12月28日臺教國署國字第1155505971號函辦理。 二、教育部國民及學前教育署(以下簡稱國教署)"
+        },
+        {
+          "date": "2026/12/28",
+          "context": "育中央輔導團跨域教學分團輔導員入校諮詢輔導開放申請 一、依據教育部國民及學前教育署115年12月28日臺教國署國字第1155505971號函辦理。 二、教育部國民及學前教育署(以下簡稱國教署)"
+        },
+        {
+          "date": "2027/01/05",
+          "context": "到校服務期間116年2月11日起至116年6月30日止。 (二)申請期程 1、第1梯次:自116年1月5日至1月18日止。 2、第2梯次:自116年2月22日至3月1日止。 (三)申請程序 1、學"
+        },
+        {
+          "date": "2027/02/11",
+          "context": "學輔導員入校諮詢輔導服務,申請事宜摘要如下: (一)115學年度第2學期輔導員到校服務期間116年2月11日起至116年6月30日止。 (二)申請期程 1、第1梯次:自116年1月5日至1月18日止"
+        },
+        {
+          "date": "2027/02/22",
+          "context": "日止。 (二)申請期程 1、第1梯次:自116年1月5日至1月18日止。 2、第2梯次:自116年2月22日至3月1日止。 (三)申請程序 1、學校無須另提計畫及申請經費,僅須登入國教署「 國民教育"
+        },
+        {
+          "date": "2027/06/30",
+          "context": "務,申請事宜摘要如下: (一)115學年度第2學期輔導員到校服務期間116年2月11日起至116年6月30日止。 (二)申請期程 1、第1梯次:自116年1月5日至1月18日止。 2、第2梯次:自1"
+        }
+      ],
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b3371bde93970a3964c5d2c?vector=private&static=false",
+      "summary": "一、依據教育部國民及學前教育署115年12月28日臺教國署國字第1155505971號函辦理。 二、教育部國民及學前教育署(以下簡稱國教署)提供國民中小學輔導員入校諮詢輔導服務,申請事宜摘要如下: (一)115學年度第2學期輔導員到校服務期間116年2月11日起至116年6月30日止。",
+      "matchedKeywords": [
+        "交通"
+      ],
+      "exclusionMatches": [],
+      "expired": false,
+      "detailRead": true,
+      "datePrecision": "timestamp",
+      "contentHash": "13326d24f0f3abed69c76507faf6b8100e5dc018b7b458be74c2c192af11f527",
+      "contentUpdated": false,
+      "attachments": []
+    },
+    {
+      "relevant": true,
+      "bucket": "適合女兒參加",
+      "priority": "中",
+      "title": "【轉知】教育局出版第43期「品德報」預計於115年12月31日刊登至「臺北市品德教育網」,請踴躍參閱",
+      "publishedDate": "2026/12/29",
+      "updatedDate": "2026/12/29",
+      "category": "公文公告",
+      "unit": "",
+      "reason": "提到學生；屬於活動、課程，與小五學生或家長的安排有關。",
+      "action": "若女兒有興趣，請查看簡章、資格與期限，再決定是否報名或準備作品。",
+      "deadline": "無明確截止日期",
+      "importantDates": [
+        {
+          "date": "2026/12/31",
+          "context": "【轉知】教育局出版第43期「品德報」預計於115年12月31日刊登至「臺北市品德教育網」,請踴躍參閱 一、依據本市國民小學品德報實施計畫辦理。 二、本期"
+        }
+      ],
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b336373a94cee9e73b8ba22?vector=private&static=false",
+      "summary": "一、依據本市國民小學品德報實施計畫辦理。 二、本期(第43期)「品德報」內容豐富精彩,涵蓋品格習慣養成、感恩與誠實故事、創意書籤特優作品、總統教育獎生命故事,以及校園歲末感恩與孝親尊長實踐活動等,極具教育與啟發意義。",
+      "matchedKeywords": [
+        "學生",
+        "閱讀"
+      ],
+      "exclusionMatches": [],
+      "expired": false,
+      "detailRead": true,
+      "datePrecision": "timestamp",
+      "contentHash": "2716de1cf923edc09b0ba6d32a6476ebefd2f3b2a18eacfeebd6ceb88108b576",
+      "contentUpdated": false,
+      "attachments": []
+    }
+  ],
+  "emailAnnouncements": [
+    {
+      "relevant": true,
+      "bucket": "適合女兒參加",
+      "priority": "中",
+      "title": "【轉知】115學年度第2學期國民教育中央輔導團跨域教學分團輔導員入校諮詢輔導開放申請",
+      "publishedDate": "2026/12/29",
+      "updatedDate": "2026/12/29",
+      "category": "公文公告",
+      "unit": "",
+      "reason": "提到交通；屬於活動、課程；涉及交通；有重要日期：2027/02/11，與小五學生或家長的安排有關。",
+      "action": "請留意2027/02/11前的報名、繳費、回覆或收件要求，並依原公告辦理。",
+      "deadline": "2027/02/11",
+      "importantDates": [
+        {
+          "date": "2026/01/05",
+          "context": "期間116年2月11日起至116年6月30日止。 (二)申請期程 1、第1梯次:自116年1月5日至1月18日止。 2、第2梯次:自116年2月22日至3月1日止。 (三)申請程序 1、學"
+        },
+        {
+          "date": "2026/01/18",
+          "context": "年2月11日起至116年6月30日止。 (二)申請期程 1、第1梯次:自116年1月5日至1月18日止。 2、第2梯次:自116年2月22日至3月1日止。 (三)申請程序 1、學校無須另提計"
+        },
+        {
+          "date": "2026/02/11",
+          "context": "入校諮詢輔導服務,申請事宜摘要如下: (一)115學年度第2學期輔導員到校服務期間116年2月11日起至116年6月30日止。 (二)申請期程 1、第1梯次:自116年1月5日至1月18日止"
+        },
+        {
+          "date": "2026/02/22",
+          "context": "(二)申請期程 1、第1梯次:自116年1月5日至1月18日止。 2、第2梯次:自116年2月22日至3月1日止。 (三)申請程序 1、學校無須另提計畫及申請經費,僅須登入國教署「 國民教育"
+        },
+        {
+          "date": "2026/03/01",
+          "context": "程 1、第1梯次:自116年1月5日至1月18日止。 2、第2梯次:自116年2月22日至3月1日止。 (三)申請程序 1、學校無須另提計畫及申請經費,僅須登入國教署「 國民教育中央輔導團"
+        },
+        {
+          "date": "2026/06/30",
+          "context": "事宜摘要如下: (一)115學年度第2學期輔導員到校服務期間116年2月11日起至116年6月30日止。 (二)申請期程 1、第1梯次:自116年1月5日至1月18日止。 2、第2梯次:自1"
+        },
+        {
+          "date": "2026/12/28",
+          "context": "期國民教育中央輔導團跨域教學分團輔導員入校諮詢輔導開放申請 一、依據教育部國民及學前教育署115年12月28日臺教國署國字第1155505971號函辦理。 二、教育部國民及學前教育署(以下簡稱國教署)"
+        },
+        {
+          "date": "2026/12/28",
+          "context": "育中央輔導團跨域教學分團輔導員入校諮詢輔導開放申請 一、依據教育部國民及學前教育署115年12月28日臺教國署國字第1155505971號函辦理。 二、教育部國民及學前教育署(以下簡稱國教署)"
+        },
+        {
+          "date": "2027/01/05",
+          "context": "到校服務期間116年2月11日起至116年6月30日止。 (二)申請期程 1、第1梯次:自116年1月5日至1月18日止。 2、第2梯次:自116年2月22日至3月1日止。 (三)申請程序 1、學"
+        },
+        {
+          "date": "2027/02/11",
+          "context": "學輔導員入校諮詢輔導服務,申請事宜摘要如下: (一)115學年度第2學期輔導員到校服務期間116年2月11日起至116年6月30日止。 (二)申請期程 1、第1梯次:自116年1月5日至1月18日止"
+        },
+        {
+          "date": "2027/02/22",
+          "context": "日止。 (二)申請期程 1、第1梯次:自116年1月5日至1月18日止。 2、第2梯次:自116年2月22日至3月1日止。 (三)申請程序 1、學校無須另提計畫及申請經費,僅須登入國教署「 國民教育"
+        },
+        {
+          "date": "2027/06/30",
+          "context": "務,申請事宜摘要如下: (一)115學年度第2學期輔導員到校服務期間116年2月11日起至116年6月30日止。 (二)申請期程 1、第1梯次:自116年1月5日至1月18日止。 2、第2梯次:自1"
+        }
+      ],
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b3371bde93970a3964c5d2c?vector=private&static=false",
+      "summary": "一、依據教育部國民及學前教育署115年12月28日臺教國署國字第1155505971號函辦理。 二、教育部國民及學前教育署(以下簡稱國教署)提供國民中小學輔導員入校諮詢輔導服務,申請事宜摘要如下: (一)115學年度第2學期輔導員到校服務期間116年2月11日起至116年6月30日止。",
+      "matchedKeywords": [
+        "交通"
+      ],
+      "exclusionMatches": [],
+      "expired": false,
+      "detailRead": true,
+      "datePrecision": "timestamp",
+      "contentHash": "13326d24f0f3abed69c76507faf6b8100e5dc018b7b458be74c2c192af11f527",
+      "contentUpdated": false,
+      "attachments": []
+    },
+    {
+      "relevant": true,
+      "bucket": "適合女兒參加",
+      "priority": "中",
+      "title": "【轉知】教育局出版第43期「品德報」預計於115年12月31日刊登至「臺北市品德教育網」,請踴躍參閱",
+      "publishedDate": "2026/12/29",
+      "updatedDate": "2026/12/29",
+      "category": "公文公告",
+      "unit": "",
+      "reason": "提到學生；屬於活動、課程，與小五學生或家長的安排有關。",
+      "action": "若女兒有興趣，請查看簡章、資格與期限，再決定是否報名或準備作品。",
+      "deadline": "無明確截止日期",
+      "importantDates": [
+        {
+          "date": "2026/12/31",
+          "context": "【轉知】教育局出版第43期「品德報」預計於115年12月31日刊登至「臺北市品德教育網」,請踴躍參閱 一、依據本市國民小學品德報實施計畫辦理。 二、本期"
+        }
+      ],
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b336373a94cee9e73b8ba22?vector=private&static=false",
+      "summary": "一、依據本市國民小學品德報實施計畫辦理。 二、本期(第43期)「品德報」內容豐富精彩,涵蓋品格習慣養成、感恩與誠實故事、創意書籤特優作品、總統教育獎生命故事,以及校園歲末感恩與孝親尊長實踐活動等,極具教育與啟發意義。",
+      "matchedKeywords": [
+        "學生",
+        "閱讀"
+      ],
+      "exclusionMatches": [],
+      "expired": false,
+      "detailRead": true,
+      "datePrecision": "timestamp",
+      "contentHash": "2716de1cf923edc09b0ba6d32a6476ebefd2f3b2a18eacfeebd6ceb88108b576",
+      "contentUpdated": false,
+      "attachments": []
+    }
+  ],
+  "alreadySentAnnouncements": [
+    {
+      "title": "北投區桃源國小辦理「116年寒假棒球體驗營」活動",
+      "publishedDate": "2026/12/29",
+      "updatedDate": "2026/12/29",
+      "category": "活動/競賽",
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b33000caf5063889ec86862?vector=private&static=false",
+      "firstSentAt": "2026-12-29T07:23:31.594Z",
+      "lastSentAt": "2026-12-29T07:23:31.600Z",
+      "reason": "相同原始公告連結與更新日期已成功寄送"
+    },
+    {
+      "title": "臺北市115學年度科技教育創意實作競賽-資訊科技組代表隊選訓",
+      "publishedDate": "2026/12/29",
+      "updatedDate": "2026/12/29",
+      "category": "活動/競賽",
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b3329faad8db3926b65be69?vector=private&static=false",
+      "firstSentAt": "2026-12-29T07:23:31.594Z",
+      "lastSentAt": "2026-12-29T07:23:31.600Z",
+      "reason": "相同原始公告連結與更新日期已成功寄送"
+    }
+  ],
+  "sameVersionDuplicateAnnouncements": [],
+  "skippedAnnouncements": [
+    {
+      "title": "賀!恭喜四年七班林彥博參加115年十一月IGOLF聯誼賽榮獲男D組第五名!",
+      "category": "榮譽榜",
+      "reason": "未達相關條件"
+    },
+    {
+      "title": "賀!恭喜二年一班蕭宇辰參加115年臺北市中正盃全國體操錦標賽榮獲一般國小二年級男子組 單項成績地板金牌獎、一般國小二年級男子組 全能成績 銅牌獎!",
+      "category": "榮譽榜",
+      "reason": "未達相關條件"
+    },
+    {
+      "title": "賀!恭喜五年四班李易宸參加臺北市115年「臺北GO健康校園挑戰賽」-我的健康「畫」題四格漫畫徵選活動榮獲國小4-6年級組佳作!",
+      "category": "榮譽榜",
+      "reason": "未達相關條件"
+    },
+    {
+      "title": "賀!恭喜本校學生參加臺北市115學年度教育盃中小學滑輪溜冰錦標賽榮獲多項佳績!",
+      "category": "榮譽榜",
+      "reason": "未達相關條件"
+    },
+    {
+      "title": "賀!恭喜本校學生參加115年臺北市全民盃暨全國跆拳道錦標賽榮獲多項佳績!",
+      "category": "榮譽榜",
+      "reason": "未達相關條件"
+    },
+    {
+      "title": "116年臺北市C級田徑裁判及教練講習會",
+      "category": "研習進修",
+      "reason": "未達相關條件"
+    }
+  ],
+  "rss": {
+    "success": true,
+    "sourceUrl": "9 category RSS feeds",
+    "itemCount": 739,
+    "feedsRequested": 9,
+    "feedsSucceeded": 9,
+    "feeds": [
+      {
+        "category": "榮譽榜",
+        "feedId": "sNYL9UH2305",
+        "sourceUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=sNYL9UH2305&vector=private&static=false",
+        "success": true,
+        "status": 200,
+        "itemCount": 100,
+        "lastBuildDate": "Wed, 30 Dec 2026 06:48:23 GMT",
+        "attempts": 1
+      },
+      {
+        "category": "校務公告",
+        "feedId": "95PXGjq3979",
+        "sourceUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=95PXGjq3979&vector=private&static=false",
+        "success": true,
+        "status": 200,
+        "itemCount": 100,
+        "lastBuildDate": "Wed, 30 Dec 2026 06:48:24 GMT",
+        "attempts": 1
+      },
+      {
+        "category": "獎補助資訊",
+        "feedId": "Vm6nnlI2161",
+        "sourceUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=Vm6nnlI2161&vector=private&static=false",
+        "success": true,
+        "status": 200,
+        "itemCount": 100,
+        "lastBuildDate": "Wed, 30 Dec 2026 06:48:24 GMT",
+        "attempts": 1
+      },
+      {
+        "category": "公文公告",
+        "feedId": "Hu8gUdk3979",
+        "sourceUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=Hu8gUdk3979&vector=private&static=false",
+        "success": true,
+        "status": 200,
+        "itemCount": 100,
+        "lastBuildDate": "Wed, 30 Dec 2026 06:48:24 GMT",
+        "attempts": 1
+      },
+      {
+        "category": "活動/競賽",
+        "feedId": "kXDwJ9n3979",
+        "sourceUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=kXDwJ9n3979&vector=private&static=false",
+        "success": true,
+        "status": 200,
+        "itemCount": 100,
+        "lastBuildDate": "Wed, 30 Dec 2026 06:48:25 GMT",
+        "attempts": 1
+      },
+      {
+        "category": "研習進修",
+        "feedId": "aat9lsX3979",
+        "sourceUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=aat9lsX3979&vector=private&static=false",
+        "success": true,
+        "status": 200,
+        "itemCount": 100,
+        "lastBuildDate": "Wed, 30 Dec 2026 06:48:25 GMT",
+        "attempts": 1
+      },
+      {
+        "category": "人事服務",
+        "feedId": "81zyXD27774",
+        "sourceUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=81zyXD27774&vector=private&static=false",
+        "success": true,
+        "status": 200,
+        "itemCount": 100,
+        "lastBuildDate": "Wed, 30 Dec 2026 06:48:25 GMT",
+        "attempts": 1
+      },
+      {
+        "category": "音樂班聯招",
+        "feedId": "UJ1gWuT7619",
+        "sourceUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=UJ1gWuT7619&vector=private&static=false",
+        "success": true,
+        "status": 200,
+        "itemCount": 29,
+        "lastBuildDate": "Wed, 30 Dec 2026 06:48:25 GMT",
+        "attempts": 1
+      },
+      {
+        "category": "教師甄選",
+        "feedId": "aX20QyZ5090",
+        "sourceUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=aX20QyZ5090&vector=private&static=false",
+        "success": true,
+        "status": 200,
+        "itemCount": 10,
+        "lastBuildDate": "Wed, 30 Dec 2026 06:48:26 GMT",
+        "attempts": 1
+      }
+    ],
+    "lastBuildDate": "Wed, 30 Dec 2026 06:48:23 GMT",
+    "fallbackUsed": false
+  },
+  "recovery": {
+    "baseLookbackHours": 24,
+    "effectiveLookbackHours": 24,
+    "catchupApplied": false,
+    "gapHours": 23.42,
+    "cappedByMaxCatchup": false,
+    "lastSuccessfulScanAt": "2026-12-29T07:23:24.263Z",
+    "rssFallbackUsed": false
+  },
+  "email": {
+    "attempted": true,
+    "sent": true,
+    "attempts": 1,
+    "provider": "Gmail SMTP",
+    "response": "250 2.0.0 OK  1798613308 586e51a60fabf-5278f2e76c0sm12640713fac.6 - gsmtp"
+  },
+  "sentState": {
+    "path": "state/sent-announcements.json",
+    "loadedFromFile": true,
+    "safeToSend": true,
+    "readError": "",
+    "recordsBeforeImport": 363,
+    "recordsAfterImport": 363,
+    "historicalLogsRead": 142,
+    "historicalSuccessfulLogs": 88,
+    "historicalVersionsImported": 0,
+    "historicalVersionsRefreshed": 6,
+    "historyErrors": [],
+    "markedAfterEmailSuccess": 2,
+    "recordsAfterRun": 365,
+    "contentHashesUpdated": 6,
+    "contentHashesPruned": 0,
+    "contentHashesTotal": 205,
+    "saved": true,
+    "saveError": "",
+    "saveNeeded": true,
+    "saveReason": "已儲存已寄送狀態"
+  },
+  "status": "relevant_found",
+  "noEmailReason": "",
+  "failureReason": "",
+  "health": {
+    "healthy": true,
+    "degraded": false,
+    "domChangedSuspected": false,
+    "failureSignature": "",
+    "summary": "掃描正常完成",
+    "issues": [],
+    "warnings": [],
+    "consecutiveFailures": 0,
+    "activeIncident": false,
+    "firstFailureAt": "",
+    "lastSuccessfulScanAt": "2026-12-30T06:48:22.643Z",
+    "stateLoadedFromFile": true,
+    "bootstrappedFromLogs": false,
+    "stateReadError": "",
+    "stateSaved": true,
+    "stateSaveError": ""
+  },
+  "alert": {
+    "action": "none",
+    "attempted": false,
+    "sent": false,
+    "reason": "掃描正常且無進行中的異常事件"
+  },
+  "logFiles": {
+    "archivePath": "/home/runner/work/school-anouncement-notifier/school-anouncement-notifier/logs/2026-12-30/scan-2026-12-30-144822-b7622486-92a7-4587-b0a5-0a5a42529356.json",
+    "latestPath": "/home/runner/work/school-anouncement-notifier/school-anouncement-notifier/logs/latest.json"
+  }
+}
