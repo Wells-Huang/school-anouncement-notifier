@@ -1,0 +1,606 @@
+{
+  "runId": "fd18be2a-5241-4273-b17b-a32acf95aef0",
+  "scanMode": "rss",
+  "execution": {
+    "startedAtUtc": "2026-12-31T06:48:31.303Z",
+    "completedAtUtc": "2026-12-31T06:48:35.550Z",
+    "executedAtTaipei": "2026/12/31 14:48:31",
+    "timezone": "Asia/Taipei",
+    "windowStartUtc": "2026-12-30T03:48:31.303Z",
+    "windowEndUtc": "2026-12-31T06:48:31.303Z"
+  },
+  "source": {
+    "pageUrl": "https://www.gtes.tp.edu.tw/nss/p/index"
+  },
+  "methods": [
+    "RSS (9 categories)"
+  ],
+  "page": {
+    "opened": true,
+    "renderedPageSuccess": true,
+    "announcementListSuccess": true,
+    "responseStatus": 200,
+    "loadAttempts": 1,
+    "layoutMode": "rss-9-categories",
+    "jsShellDetected": false,
+    "jsShellSummary": "",
+    "rssUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=sNYL9UH2305&vector=private&static=false",
+    "rssSuccess": true,
+    "rssAnySuccess": true,
+    "rssFeedsRequested": 9,
+    "rssFeedsSucceeded": 9,
+    "rssItemCount": 739,
+    "rssError": "",
+    "searchEngineBackup": null
+  },
+  "categories": {
+    "requested": [
+      "榮譽榜",
+      "校務公告",
+      "獎補助資訊",
+      "公文公告",
+      "活動/競賽",
+      "研習進修",
+      "人事服務",
+      "音樂班聯招",
+      "教師甄選"
+    ],
+    "successful": [
+      "榮譽榜",
+      "校務公告",
+      "獎補助資訊",
+      "公文公告",
+      "活動/競賽",
+      "研習進修",
+      "人事服務",
+      "音樂班聯招",
+      "教師甄選"
+    ],
+    "failed": []
+  },
+  "counts": {
+    "scanned": 739,
+    "recent24h": 6,
+    "contentUpdated": 0,
+    "relevant": 3,
+    "newRelevant": 3,
+    "alreadySent": 0,
+    "sameVersionDuplicates": 0,
+    "skipped": 3,
+    "duplicatesRemoved": 0,
+    "detailAttempts": 0,
+    "detailSuccesses": 0,
+    "detailFailures": 0
+  },
+  "relevantAnnouncements": [
+    {
+      "relevant": true,
+      "bucket": "今天必看",
+      "priority": "高",
+      "title": "【轉知】私立靜修高中國中部招生說明會",
+      "publishedDate": "2026/12/31",
+      "updatedDate": "2026/12/31",
+      "category": "公文公告",
+      "unit": "",
+      "reason": "提到學生、家長；屬於課程、資訊，與小五學生或家長的安排有關。",
+      "action": "若女兒有興趣，請查看簡章、資格與期限，再決定是否報名或準備作品。",
+      "deadline": "無明確截止日期",
+      "importantDates": [
+        {
+          "date": "2026/01/24",
+          "context": ",舉辦招生說明會,如下列,鼓勵對課程有興趣之 親師生參加。 (一) 第二場說明會:116年01月24日(日)上午09:20-11: 20。 (二) 第三場說明會:116年03月07日(日)上午"
+        },
+        {
+          "date": "2026/03/07",
+          "context": ":116年01月24日(日)上午09:20-11: 20。 (二) 第三場說明會:116年03月07日(日)上午09:20-11: 20。 二、國中部招生說明會地點:臺北市大同區寧夏路72號。"
+        },
+        {
+          "date": "2027/01/24",
+          "context": "入學資訊,舉辦招生說明會,如下列,鼓勵對課程有興趣之 親師生參加。 (一) 第二場說明會:116年01月24日(日)上午09:20-11: 20。 (二) 第三場說明會:116年03月07日(日)上午"
+        },
+        {
+          "date": "2027/03/07",
+          "context": "場說明會:116年01月24日(日)上午09:20-11: 20。 (二) 第三場說明會:116年03月07日(日)上午09:20-11: 20。 二、國中部招生說明會地點:臺北市大同區寧夏路72號。"
+        }
+      ],
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b35d413a8f9333712371e8d?vector=private&static=false",
+      "summary": "一、為使家長與學生充分了解本校國中部加拿大ESL雙語課程、全人菁英課程之入學資訊,舉辦招生說明會,如下列,鼓勵對課程有興趣之 親師生參加。 (一) 第二場說明會:116年01月24日(日)上午09:20-11: 20。",
+      "matchedKeywords": [
+        "學生",
+        "家長",
+        "報名",
+        "資訊"
+      ],
+      "exclusionMatches": [],
+      "expired": false,
+      "detailRead": true,
+      "datePrecision": "timestamp",
+      "contentHash": "bf05c3f127026da9d7be722ddb9641ef2c9aca8d4265a5a6e741013bb0a40c35",
+      "contentUpdated": false,
+      "attachments": []
+    },
+    {
+      "relevant": true,
+      "bucket": "今天必看",
+      "priority": "高",
+      "title": "臺中國家歌劇院「2027藝起進劇場—戲劇篇」",
+      "publishedDate": "2026/12/31",
+      "updatedDate": "2026/12/31",
+      "category": "活動/競賽",
+      "unit": "",
+      "reason": "提到三至六年級、學生、家長；屬於活動、資訊；涉及交通；有重要日期：2027/01/15，與小五學生或家長的安排有關。",
+      "action": "請留意2027/01/15前的報名、繳費、回覆或收件要求，並依原公告辦理。",
+      "deadline": "2027/01/15",
+      "importantDates": [
+        {
+          "date": "2026/01/15",
+          "context": "計4場次。 三、參加對象:國小三至六年級、國中師生及家長。 四、報名時間:即日起至116年1月15日(五)中午12時止,額滿為止。 五、報名方式:以學校為單位提出申請,相關活動資訊及報名表單"
+        },
+        {
+          "date": "2026/01/27",
+          "context": "訊及報名表單請至 臺中國家歌劇院官方網站 查詢。 六、錄取通知:正取及候補名單將於116年1月27日(三)前,以電子郵件通知各校承辦人員。 七、注意事項: (一)每班須安排1至2位隨隊教師,"
+        },
+        {
+          "date": "2026/03/17",
+          "context": "至多80名。 (二)參加學校須自行安排交通、學生用餐及保險等相關事宜。 (三)參加116年3月17日(三)教師工作坊之學校,得優先獲得活動參與機會。 八、活動聯絡資訊: 臺中國家歌劇院藝術教"
+        },
+        {
+          "date": "2026/04/28",
+          "context": ":臺中國家歌劇院中劇院(臺中市西屯區惠來路2段101號)。 二、演出日期及場次: 116年4月28日(三)上午10時30分、下午2時。 116年4月29日(四)上午10時30分、下午2時。"
+        },
+        {
+          "date": "2026/04/29",
+          "context": ")。 二、演出日期及場次: 116年4月28日(三)上午10時30分、下午2時。 116年4月29日(四)上午10時30分、下午2時。 共計4場次。 三、參加對象:國小三至六年級、國中師生及"
+        },
+        {
+          "date": "2027/01/15",
+          "context": "時。 共計4場次。 三、參加對象:國小三至六年級、國中師生及家長。 四、報名時間:即日起至116年1月15日(五)中午12時止,額滿為止。 五、報名方式:以學校為單位提出申請,相關活動資訊及報名表單"
+        },
+        {
+          "date": "2027/01/27",
+          "context": "關活動資訊及報名表單請至 臺中國家歌劇院官方網站 查詢。 六、錄取通知:正取及候補名單將於116年1月27日(三)前,以電子郵件通知各校承辦人員。 七、注意事項: (一)每班須安排1至2位隨隊教師,"
+        },
+        {
+          "date": "2027/03/17",
+          "context": "師及家長至多80名。 (二)參加學校須自行安排交通、學生用餐及保險等相關事宜。 (三)參加116年3月17日(三)教師工作坊之學校,得優先獲得活動參與機會。 八、活動聯絡資訊: 臺中國家歌劇院藝術教"
+        },
+        {
+          "date": "2027/04/28",
+          "context": "演出地點:臺中國家歌劇院中劇院(臺中市西屯區惠來路2段101號)。 二、演出日期及場次: 116年4月28日(三)上午10時30分、下午2時。 116年4月29日(四)上午10時30分、下午2時。"
+        },
+        {
+          "date": "2027/04/29",
+          "context": "101號)。 二、演出日期及場次: 116年4月28日(三)上午10時30分、下午2時。 116年4月29日(四)上午10時30分、下午2時。 共計4場次。 三、參加對象:國小三至六年級、國中師生及"
+        }
+      ],
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b35bf3e2ab82631ffdd1130?vector=private&static=false",
+      "summary": "國家表演藝術中心臺中國家歌劇院辦理「2027藝起進劇場—戲劇篇」活動,邀請學校師生到訪專業劇場,從演前影片教學、現場示範演出到演後活動學習單,以系統性的演出欣賞歷程,提升學習深度與連結。 本活動邀請複象公場以作品《回家》,帶領學生探索空間、物件、肢體、光影與聲音如何轉化為不同的場景與故事,認識劇場豐富的表現形式,並從作品中思考戰爭、分離與重新連結的意義。",
+      "matchedKeywords": [
+        "三至六年級",
+        "學生",
+        "家長",
+        "報名",
+        "注意事項",
+        "資訊",
+        "交通"
+      ],
+      "exclusionMatches": [],
+      "expired": false,
+      "detailRead": true,
+      "datePrecision": "timestamp",
+      "contentHash": "ec351fd32a7cde74700e04bb70aa9a926affdf32cd22b622f48af8fd1f401567",
+      "contentUpdated": false,
+      "attachments": [
+        "簡章.pdf"
+      ]
+    },
+    {
+      "relevant": true,
+      "bucket": "今天必看",
+      "priority": "高",
+      "title": "臺北市115 學年度國民中小學全民原教一日Podcast體驗營",
+      "publishedDate": "2026/12/31",
+      "updatedDate": "2026/12/31",
+      "category": "活動/競賽",
+      "unit": "",
+      "reason": "提到學生；屬於活動、營隊；有重要日期：2027/01/07，與小五學生或家長的安排有關。",
+      "action": "請留意2027/01/07前的報名、繳費、回覆或收件要求，並依原公告辦理。",
+      "deadline": "2027/01/07",
+      "importantDates": [
+        {
+          "date": "2026/01/07",
+          "context": "預先辦理租借,倘若報名人數不足10人,本活動將暫不辦理。 (四)報名方式:即日起至116年1月7日(星期四)下午4時止,填寫並繳交完成報名資料(附件1、2)。 四、檢附旨揭營隊實施計畫1份"
+        },
+        {
+          "date": "2026/01/21",
+          "context": "認識廣播與數位聲音製作,特辦理旨揭營隊。 三、旨案營隊資訊簡述如下: (一)時間:116年1月21日(星期四)上午9時至下午4時10分。 (二)地點:臺北市南港區東新國小及南港區錄音室。 ("
+        },
+        {
+          "date": "2027/01/07",
+          "context": "業場地需預先辦理租借,倘若報名人數不足10人,本活動將暫不辦理。 (四)報名方式:即日起至116年1月7日(星期四)下午4時止,填寫並繳交完成報名資料(附件1、2)。 四、檢附旨揭營隊實施計畫1份"
+        },
+        {
+          "date": "2027/01/21",
+          "context": "實作體驗認識廣播與數位聲音製作,特辦理旨揭營隊。 三、旨案營隊資訊簡述如下: (一)時間:116年1月21日(星期四)上午9時至下午4時10分。 (二)地點:臺北市南港區東新國小及南港區錄音室。 ("
+        }
+      ],
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b35c5745aa96f33f42a5654?vector=private&static=false",
+      "summary": "一、依據臺北市政府原住民族教育方案及臺北市原住民族教育資源中心推廣計畫辦理。 二、為積極推動本市之全民原教,實踐以學生為主體之教育目標,以全民原教議題為主軸,培養學生口語表達能力與媒體素養,透過實作體驗認識廣播與數位聲音製作,特辦理旨揭營隊。",
+      "matchedKeywords": [
+        "學生",
+        "報名",
+        "營隊",
+        "資訊"
+      ],
+      "exclusionMatches": [],
+      "expired": false,
+      "detailRead": true,
+      "datePrecision": "timestamp",
+      "contentHash": "587e08fb6bddb0e2f91d104d4c1548476f0340a1a74b671ac66d0f1b51fc1c74",
+      "contentUpdated": false,
+      "attachments": [
+        "計畫.pdf"
+      ]
+    }
+  ],
+  "emailAnnouncements": [
+    {
+      "relevant": true,
+      "bucket": "今天必看",
+      "priority": "高",
+      "title": "【轉知】私立靜修高中國中部招生說明會",
+      "publishedDate": "2026/12/31",
+      "updatedDate": "2026/12/31",
+      "category": "公文公告",
+      "unit": "",
+      "reason": "提到學生、家長；屬於課程、資訊，與小五學生或家長的安排有關。",
+      "action": "若女兒有興趣，請查看簡章、資格與期限，再決定是否報名或準備作品。",
+      "deadline": "無明確截止日期",
+      "importantDates": [
+        {
+          "date": "2026/01/24",
+          "context": ",舉辦招生說明會,如下列,鼓勵對課程有興趣之 親師生參加。 (一) 第二場說明會:116年01月24日(日)上午09:20-11: 20。 (二) 第三場說明會:116年03月07日(日)上午"
+        },
+        {
+          "date": "2026/03/07",
+          "context": ":116年01月24日(日)上午09:20-11: 20。 (二) 第三場說明會:116年03月07日(日)上午09:20-11: 20。 二、國中部招生說明會地點:臺北市大同區寧夏路72號。"
+        },
+        {
+          "date": "2027/01/24",
+          "context": "入學資訊,舉辦招生說明會,如下列,鼓勵對課程有興趣之 親師生參加。 (一) 第二場說明會:116年01月24日(日)上午09:20-11: 20。 (二) 第三場說明會:116年03月07日(日)上午"
+        },
+        {
+          "date": "2027/03/07",
+          "context": "場說明會:116年01月24日(日)上午09:20-11: 20。 (二) 第三場說明會:116年03月07日(日)上午09:20-11: 20。 二、國中部招生說明會地點:臺北市大同區寧夏路72號。"
+        }
+      ],
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b35d413a8f9333712371e8d?vector=private&static=false",
+      "summary": "一、為使家長與學生充分了解本校國中部加拿大ESL雙語課程、全人菁英課程之入學資訊,舉辦招生說明會,如下列,鼓勵對課程有興趣之 親師生參加。 (一) 第二場說明會:116年01月24日(日)上午09:20-11: 20。",
+      "matchedKeywords": [
+        "學生",
+        "家長",
+        "報名",
+        "資訊"
+      ],
+      "exclusionMatches": [],
+      "expired": false,
+      "detailRead": true,
+      "datePrecision": "timestamp",
+      "contentHash": "bf05c3f127026da9d7be722ddb9641ef2c9aca8d4265a5a6e741013bb0a40c35",
+      "contentUpdated": false,
+      "attachments": []
+    },
+    {
+      "relevant": true,
+      "bucket": "今天必看",
+      "priority": "高",
+      "title": "臺中國家歌劇院「2027藝起進劇場—戲劇篇」",
+      "publishedDate": "2026/12/31",
+      "updatedDate": "2026/12/31",
+      "category": "活動/競賽",
+      "unit": "",
+      "reason": "提到三至六年級、學生、家長；屬於活動、資訊；涉及交通；有重要日期：2027/01/15，與小五學生或家長的安排有關。",
+      "action": "請留意2027/01/15前的報名、繳費、回覆或收件要求，並依原公告辦理。",
+      "deadline": "2027/01/15",
+      "importantDates": [
+        {
+          "date": "2026/01/15",
+          "context": "計4場次。 三、參加對象:國小三至六年級、國中師生及家長。 四、報名時間:即日起至116年1月15日(五)中午12時止,額滿為止。 五、報名方式:以學校為單位提出申請,相關活動資訊及報名表單"
+        },
+        {
+          "date": "2026/01/27",
+          "context": "訊及報名表單請至 臺中國家歌劇院官方網站 查詢。 六、錄取通知:正取及候補名單將於116年1月27日(三)前,以電子郵件通知各校承辦人員。 七、注意事項: (一)每班須安排1至2位隨隊教師,"
+        },
+        {
+          "date": "2026/03/17",
+          "context": "至多80名。 (二)參加學校須自行安排交通、學生用餐及保險等相關事宜。 (三)參加116年3月17日(三)教師工作坊之學校,得優先獲得活動參與機會。 八、活動聯絡資訊: 臺中國家歌劇院藝術教"
+        },
+        {
+          "date": "2026/04/28",
+          "context": ":臺中國家歌劇院中劇院(臺中市西屯區惠來路2段101號)。 二、演出日期及場次: 116年4月28日(三)上午10時30分、下午2時。 116年4月29日(四)上午10時30分、下午2時。"
+        },
+        {
+          "date": "2026/04/29",
+          "context": ")。 二、演出日期及場次: 116年4月28日(三)上午10時30分、下午2時。 116年4月29日(四)上午10時30分、下午2時。 共計4場次。 三、參加對象:國小三至六年級、國中師生及"
+        },
+        {
+          "date": "2027/01/15",
+          "context": "時。 共計4場次。 三、參加對象:國小三至六年級、國中師生及家長。 四、報名時間:即日起至116年1月15日(五)中午12時止,額滿為止。 五、報名方式:以學校為單位提出申請,相關活動資訊及報名表單"
+        },
+        {
+          "date": "2027/01/27",
+          "context": "關活動資訊及報名表單請至 臺中國家歌劇院官方網站 查詢。 六、錄取通知:正取及候補名單將於116年1月27日(三)前,以電子郵件通知各校承辦人員。 七、注意事項: (一)每班須安排1至2位隨隊教師,"
+        },
+        {
+          "date": "2027/03/17",
+          "context": "師及家長至多80名。 (二)參加學校須自行安排交通、學生用餐及保險等相關事宜。 (三)參加116年3月17日(三)教師工作坊之學校,得優先獲得活動參與機會。 八、活動聯絡資訊: 臺中國家歌劇院藝術教"
+        },
+        {
+          "date": "2027/04/28",
+          "context": "演出地點:臺中國家歌劇院中劇院(臺中市西屯區惠來路2段101號)。 二、演出日期及場次: 116年4月28日(三)上午10時30分、下午2時。 116年4月29日(四)上午10時30分、下午2時。"
+        },
+        {
+          "date": "2027/04/29",
+          "context": "101號)。 二、演出日期及場次: 116年4月28日(三)上午10時30分、下午2時。 116年4月29日(四)上午10時30分、下午2時。 共計4場次。 三、參加對象:國小三至六年級、國中師生及"
+        }
+      ],
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b35bf3e2ab82631ffdd1130?vector=private&static=false",
+      "summary": "國家表演藝術中心臺中國家歌劇院辦理「2027藝起進劇場—戲劇篇」活動,邀請學校師生到訪專業劇場,從演前影片教學、現場示範演出到演後活動學習單,以系統性的演出欣賞歷程,提升學習深度與連結。 本活動邀請複象公場以作品《回家》,帶領學生探索空間、物件、肢體、光影與聲音如何轉化為不同的場景與故事,認識劇場豐富的表現形式,並從作品中思考戰爭、分離與重新連結的意義。",
+      "matchedKeywords": [
+        "三至六年級",
+        "學生",
+        "家長",
+        "報名",
+        "注意事項",
+        "資訊",
+        "交通"
+      ],
+      "exclusionMatches": [],
+      "expired": false,
+      "detailRead": true,
+      "datePrecision": "timestamp",
+      "contentHash": "ec351fd32a7cde74700e04bb70aa9a926affdf32cd22b622f48af8fd1f401567",
+      "contentUpdated": false,
+      "attachments": [
+        "簡章.pdf"
+      ]
+    },
+    {
+      "relevant": true,
+      "bucket": "今天必看",
+      "priority": "高",
+      "title": "臺北市115 學年度國民中小學全民原教一日Podcast體驗營",
+      "publishedDate": "2026/12/31",
+      "updatedDate": "2026/12/31",
+      "category": "活動/競賽",
+      "unit": "",
+      "reason": "提到學生；屬於活動、營隊；有重要日期：2027/01/07，與小五學生或家長的安排有關。",
+      "action": "請留意2027/01/07前的報名、繳費、回覆或收件要求，並依原公告辦理。",
+      "deadline": "2027/01/07",
+      "importantDates": [
+        {
+          "date": "2026/01/07",
+          "context": "預先辦理租借,倘若報名人數不足10人,本活動將暫不辦理。 (四)報名方式:即日起至116年1月7日(星期四)下午4時止,填寫並繳交完成報名資料(附件1、2)。 四、檢附旨揭營隊實施計畫1份"
+        },
+        {
+          "date": "2026/01/21",
+          "context": "認識廣播與數位聲音製作,特辦理旨揭營隊。 三、旨案營隊資訊簡述如下: (一)時間:116年1月21日(星期四)上午9時至下午4時10分。 (二)地點:臺北市南港區東新國小及南港區錄音室。 ("
+        },
+        {
+          "date": "2027/01/07",
+          "context": "業場地需預先辦理租借,倘若報名人數不足10人,本活動將暫不辦理。 (四)報名方式:即日起至116年1月7日(星期四)下午4時止,填寫並繳交完成報名資料(附件1、2)。 四、檢附旨揭營隊實施計畫1份"
+        },
+        {
+          "date": "2027/01/21",
+          "context": "實作體驗認識廣播與數位聲音製作,特辦理旨揭營隊。 三、旨案營隊資訊簡述如下: (一)時間:116年1月21日(星期四)上午9時至下午4時10分。 (二)地點:臺北市南港區東新國小及南港區錄音室。 ("
+        }
+      ],
+      "originalUrl": "https://www.gtes.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/T5NtG6S4123/6b35c5745aa96f33f42a5654?vector=private&static=false",
+      "summary": "一、依據臺北市政府原住民族教育方案及臺北市原住民族教育資源中心推廣計畫辦理。 二、為積極推動本市之全民原教,實踐以學生為主體之教育目標,以全民原教議題為主軸,培養學生口語表達能力與媒體素養,透過實作體驗認識廣播與數位聲音製作,特辦理旨揭營隊。",
+      "matchedKeywords": [
+        "學生",
+        "報名",
+        "營隊",
+        "資訊"
+      ],
+      "exclusionMatches": [],
+      "expired": false,
+      "detailRead": true,
+      "datePrecision": "timestamp",
+      "contentHash": "587e08fb6bddb0e2f91d104d4c1548476f0340a1a74b671ac66d0f1b51fc1c74",
+      "contentUpdated": false,
+      "attachments": [
+        "計畫.pdf"
+      ]
+    }
+  ],
+  "alreadySentAnnouncements": [],
+  "sameVersionDuplicateAnnouncements": [],
+  "skippedAnnouncements": [
+    {
+      "title": "【轉知】爆竹煙火施放安全宣導",
+      "category": "公文公告",
+      "reason": "未達相關條件"
+    },
+    {
+      "title": "16年度客語能力認證",
+      "category": "活動/競賽",
+      "reason": "未達相關條件"
+    },
+    {
+      "title": "116年臺北市C級田徑裁判及教練講習會",
+      "category": "研習進修",
+      "reason": "未達相關條件"
+    }
+  ],
+  "rss": {
+    "success": true,
+    "sourceUrl": "9 category RSS feeds",
+    "itemCount": 739,
+    "feedsRequested": 9,
+    "feedsSucceeded": 9,
+    "feeds": [
+      {
+        "category": "榮譽榜",
+        "feedId": "sNYL9UH2305",
+        "sourceUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=sNYL9UH2305&vector=private&static=false",
+        "success": true,
+        "status": 200,
+        "itemCount": 100,
+        "lastBuildDate": "Thu, 31 Dec 2026 06:48:31 GMT",
+        "attempts": 1
+      },
+      {
+        "category": "校務公告",
+        "feedId": "95PXGjq3979",
+        "sourceUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=95PXGjq3979&vector=private&static=false",
+        "success": true,
+        "status": 200,
+        "itemCount": 100,
+        "lastBuildDate": "Thu, 31 Dec 2026 06:48:32 GMT",
+        "attempts": 1
+      },
+      {
+        "category": "獎補助資訊",
+        "feedId": "Vm6nnlI2161",
+        "sourceUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=Vm6nnlI2161&vector=private&static=false",
+        "success": true,
+        "status": 200,
+        "itemCount": 100,
+        "lastBuildDate": "Thu, 31 Dec 2026 06:48:32 GMT",
+        "attempts": 1
+      },
+      {
+        "category": "公文公告",
+        "feedId": "Hu8gUdk3979",
+        "sourceUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=Hu8gUdk3979&vector=private&static=false",
+        "success": true,
+        "status": 200,
+        "itemCount": 100,
+        "lastBuildDate": "Thu, 31 Dec 2026 06:48:32 GMT",
+        "attempts": 1
+      },
+      {
+        "category": "活動/競賽",
+        "feedId": "kXDwJ9n3979",
+        "sourceUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=kXDwJ9n3979&vector=private&static=false",
+        "success": true,
+        "status": 200,
+        "itemCount": 100,
+        "lastBuildDate": "Thu, 31 Dec 2026 06:48:33 GMT",
+        "attempts": 1
+      },
+      {
+        "category": "研習進修",
+        "feedId": "aat9lsX3979",
+        "sourceUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=aat9lsX3979&vector=private&static=false",
+        "success": true,
+        "status": 200,
+        "itemCount": 100,
+        "lastBuildDate": "Thu, 31 Dec 2026 06:48:33 GMT",
+        "attempts": 1
+      },
+      {
+        "category": "人事服務",
+        "feedId": "81zyXD27774",
+        "sourceUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=81zyXD27774&vector=private&static=false",
+        "success": true,
+        "status": 200,
+        "itemCount": 100,
+        "lastBuildDate": "Thu, 31 Dec 2026 06:48:33 GMT",
+        "attempts": 1
+      },
+      {
+        "category": "音樂班聯招",
+        "feedId": "UJ1gWuT7619",
+        "sourceUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=UJ1gWuT7619&vector=private&static=false",
+        "success": true,
+        "status": 200,
+        "itemCount": 29,
+        "lastBuildDate": "Thu, 31 Dec 2026 06:48:33 GMT",
+        "attempts": 1
+      },
+      {
+        "category": "教師甄選",
+        "feedId": "aX20QyZ5090",
+        "sourceUrl": "https://www.gtes.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/T5NtG6S4123?f=normal&%240=aX20QyZ5090&vector=private&static=false",
+        "success": true,
+        "status": 200,
+        "itemCount": 10,
+        "lastBuildDate": "Thu, 31 Dec 2026 06:48:33 GMT",
+        "attempts": 1
+      }
+    ],
+    "lastBuildDate": "Thu, 31 Dec 2026 06:48:31 GMT",
+    "fallbackUsed": false
+  },
+  "recovery": {
+    "baseLookbackHours": 24,
+    "effectiveLookbackHours": 27,
+    "catchupApplied": true,
+    "gapHours": 24,
+    "cappedByMaxCatchup": false,
+    "lastSuccessfulScanAt": "2026-12-30T06:48:22.643Z",
+    "rssFallbackUsed": false
+  },
+  "email": {
+    "attempted": true,
+    "sent": true,
+    "attempts": 1,
+    "provider": "Gmail SMTP",
+    "response": "250 2.0.0 OK  1798699715 d2e1a72fcca58-8f24628b576sm26573559b3a.44 - gsmtp"
+  },
+  "sentState": {
+    "path": "state/sent-announcements.json",
+    "loadedFromFile": true,
+    "safeToSend": true,
+    "readError": "",
+    "recordsBeforeImport": 365,
+    "recordsAfterImport": 365,
+    "historicalLogsRead": 143,
+    "historicalSuccessfulLogs": 89,
+    "historicalVersionsImported": 0,
+    "historicalVersionsRefreshed": 4,
+    "historyErrors": [],
+    "markedAfterEmailSuccess": 3,
+    "recordsAfterRun": 368,
+    "contentHashesUpdated": 2,
+    "contentHashesPruned": 0,
+    "contentHashesTotal": 210,
+    "saved": true,
+    "saveError": "",
+    "saveNeeded": true,
+    "saveReason": "已儲存已寄送狀態"
+  },
+  "status": "relevant_found",
+  "noEmailReason": "",
+  "failureReason": "",
+  "health": {
+    "healthy": true,
+    "degraded": false,
+    "domChangedSuspected": false,
+    "failureSignature": "",
+    "summary": "掃描正常完成",
+    "issues": [],
+    "warnings": [],
+    "consecutiveFailures": 0,
+    "activeIncident": false,
+    "firstFailureAt": "",
+    "lastSuccessfulScanAt": "2026-12-31T06:48:31.303Z",
+    "stateLoadedFromFile": true,
+    "bootstrappedFromLogs": false,
+    "stateReadError": "",
+    "stateSaved": true,
+    "stateSaveError": ""
+  },
+  "alert": {
+    "action": "none",
+    "attempted": false,
+    "sent": false,
+    "reason": "掃描正常且無進行中的異常事件"
+  },
+  "logFiles": {
+    "archivePath": "/home/runner/work/school-anouncement-notifier/school-anouncement-notifier/logs/2026-12-31/scan-2026-12-31-144831-fd18be2a-5241-4273-b17b-a32acf95aef0.json",
+    "latestPath": "/home/runner/work/school-anouncement-notifier/school-anouncement-notifier/logs/latest.json"
+  }
+}
